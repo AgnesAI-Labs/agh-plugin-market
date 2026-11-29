@@ -2,8 +2,11 @@
 # Each repository holds one AGH plugin package at its root, releases with vX.Y.Z tags
 # and carries the GitHub topic agh-plugin.
 https://github.com/AgnesAI-Labs/agh-app-devboard
+# pin: https://github.com/AgnesAI-Labs/agh-app-devboard 3.8.1 3aaa62f0c3193c5c965ac92d4f715f7f5cd9b885
 https://github.com/AgnesAI-Labs/agh-app-pharma-gmp
+# pin: https://github.com/AgnesAI-Labs/agh-app-pharma-gmp 1.2.6 948aaf1ef760447c876e202b5a77e0b63151b625
 https://github.com/AgnesAI-Labs/agh-app-aerospace-quality
+# pin: https://github.com/AgnesAI-Labs/agh-app-aerospace-quality 1.1.5 95603365b3f40a01a79a528067dabf63a446ae06
 https://github.com/lzc970718/agh-plugin-dingtalk
 https://github.com/lzc970718/agh-plugin-feishu
 https://github.com/lzc970718/agh-plugin-wechat

@@ -42,6 +42,19 @@
       },
       "versions": [
         {
+          "version": "3.8.1",
+          "publishTimestamp": 1795953323,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-app-devboard",
+            "commit": "3aaa62f0c3193c5c965ac92d4f715f7f5cd9b885"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": ["tool","ui","bundle","skills"]
+        },
+        {
           "version": "3.8.0",
           "publishTimestamp": 1793769011,
           "source": {
@@ -88,6 +101,19 @@
       },
       "versions": [
         {
+          "version": "1.2.6",
+          "publishTimestamp": 1795953323,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-app-pharma-gmp",
+            "commit": "948aaf1ef760447c876e202b5a77e0b63151b625"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": ["tool","ui","bundle","skills","service"]
+        },
+        {
           "version": "1.2.5",
           "publishTimestamp": 1793769290,
           "source": {
@@ -133,6 +159,19 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "1.1.5",
+          "publishTimestamp": 1795953323,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-app-aerospace-quality",
+            "commit": "95603365b3f40a01a79a528067dabf63a446ae06"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": ["tool","ui","bundle","skills"]
+        },
         {
           "version": "1.1.4",
           "publishTimestamp": 1793769547,

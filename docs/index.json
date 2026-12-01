@@ -902,6 +902,51 @@
           "provides": ["skills","bundle"]
         }
       ]
+    },
+    {
+      "name": "@2444962316-png/clipnote",
+      "title": {
+        "en": "ClipNote",
+        "zh-cn": "ClipNote 随手记"
+      },
+      "description": {
+        "en": "Local notes for the Agnes Harness workbench, Chrome and Edge, with search, categories, favorites and JSON backup.",
+        "zh-cn": "支持 Agnes Harness 工作台、Chrome 和 Edge 的本地便签，提供搜索、分类、收藏及 JSON 备份。"
+      },
+      "author": "2444962316-png",
+      "homepage": "https://github.com/2444962316-png/clipnote-browser-extension",
+      "repository": {
+        "url": "https://github.com/2444962316-png/clipnote-browser-extension"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "clipnote",
+          "notes",
+          "chrome",
+          "edge",
+          "sidebar"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.1.2",
+          "publishTimestamp": 1796090091,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/2444962316-png/clipnote-browser-extension",
+            "commit": "53691e5478f59d05464c5e6205c8205264bbf823"
+          },
+          "engines": {
+            "agh": "0.1.0"
+          },
+          "provides": [
+            "ui"
+          ]
+        }
+      ]
     }
   ]
 }

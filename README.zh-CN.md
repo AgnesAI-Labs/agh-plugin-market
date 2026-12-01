@@ -119,6 +119,6 @@
 | [视频剪辑台](https://github.com/wblxr408/agh-video-editing-studio) | `@wblxr408/video-editing-studio` | `2.0.0` |
 | [Reactive Resume](https://github.com/yuhe520521/agh-plugin-reactive-resume) | `@yuhe520521/reactive-resume` | `0.2.0` |
 | [BugX 自主代码审查](https://github.com/Bencibr/agh-plugin-bugx) | `@bencibr/bugx` | `0.1.4` |
-| [ClipNote 随手记](https://github.com/2444962316-png/clipnote-browser-extension) | `@2444962316-png/clipnote` | `1.1.2` |
+| [ClipNote 随手记](https://github.com/gulimaoxkxin/clipnote-browser-extension) | `@gulimaoxkxin/clipnote` | `1.1.3` |
 
 <!-- market-catalog:end -->

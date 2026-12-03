@@ -932,12 +932,12 @@
       },
       "versions": [
         {
-          "version": "1.1.4",
-          "publishTimestamp": 1796262216,
+          "version": "1.1.5",
+          "publishTimestamp": 1796264871,
           "source": {
             "type": "git",
             "url": "https://github.com/gulimaoxkxin/clipnote-browser-extension",
-            "commit": "df0a5a16dfefe69d4ab6e14e7c5332e684de9a71"
+            "commit": "004884b9bad324d118862362f2104938cc2a3cd7"
           },
           "engines": {
             "agh": ">=0.1.0 <0.2.0"

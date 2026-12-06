@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@yuhe520521/blackhole","repository":{"url":"https://github.com/yuhe520521/agh-blackhole"},"versions":[{"version":"0.3.0","publishTimestamp":1796571605,"source":{"type":"git","url":"https://github.com/yuhe520521/agh-blackhole","commit":"77b46604519abfab4ec189bb1c91ee108e8a5754"},"provides":["tool"],"engines":{"agh":"^5.0.0"}}],"author":"yuhe520521","homepage":"https://github.com/yuhe520521/agh-blackhole"}]
 }

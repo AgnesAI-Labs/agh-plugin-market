@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@yuhe520521/composio-plugin","repository":{"url":"https://github.com/yuhe520521/agh-composio-plugin"},"versions":[{"version":"0.0.12","publishTimestamp":1796573874,"source":{"type":"git","url":"https://github.com/yuhe520521/agh-composio-plugin","commit":"511495d7c330adac47007fac13f84f3fca97e0cc"},"provides":["tool"],"engines":{"agh":"^5.0.0"}}],"author":"yuhe520521","homepage":"https://github.com/yuhe520521/agh-composio-plugin"}]
 }

@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@yuhe520521/meow-memory","repository":{"url":"https://github.com/yuhe520521/agh-meow-memory"},"versions":[{"version":"0.33.6","publishTimestamp":1796573625,"source":{"type":"git","url":"https://github.com/yuhe520521/agh-meow-memory","commit":"17420fc6472dedaf4b12e8eae86876842fe9d74a"},"provides":["tool"],"engines":{"agh":"^5.0.0"}}],"author":"yuhe520521","homepage":"https://github.com/yuhe520521/agh-meow-memory"}]
 }

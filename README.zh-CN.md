@@ -97,7 +97,7 @@
 | [DevBoard 研发全流程工作台](https://github.com/AgnesAI-Labs/agh-app-devboard) | `@agnes-showcase/devboard` | `3.8.1` |
 | [沙叶 GMP 质量中枢](https://github.com/AgnesAI-Labs/agh-app-pharma-gmp) | `@agnes-showcase/pharma-gmp` | `1.2.6` |
 | [航天研制质量应用](https://github.com/AgnesAI-Labs/agh-app-aerospace-quality) | `@agnes-showcase/aerospace-quality` | `1.1.5` |
-| [钉钉渠道](https://github.com/lzc970718/agh-plugin-dingtalk) | `@agnes/channel-dingtalk` | `0.3.8` |
+| [钉钉渠道](https://github.com/yuzigewmy/agh-plugin-dingtalk) | `@yuzigewmy/channel-dingtalk` | `0.3.13` |
 | [飞书渠道](https://github.com/lzc970718/agh-plugin-feishu) | `@agnes/channel-feishu` | `0.1.3` |
 | [微信渠道](https://github.com/lzc970718/agh-plugin-wechat) | `@agnes/channel-wechat` | `0.1.3` |
 | [共享工程知识库](https://github.com/wblxr408/agh-engineering-memory) | `@wblxr408/engineering-memory` | `0.2.0` |

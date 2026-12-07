@@ -185,46 +185,33 @@
       ]
     },
     {
-      "name": "@agnes/channel-dingtalk",
+      "name": "@yuzigewmy/channel-dingtalk",
       "title": {
         "en": "DingTalk channel",
         "zh-cn": "钉钉渠道"
       },
       "description": {
-        "en": "DingTalk Stream channel using the AGH channel bridge.",
-        "zh-cn": "独立钉钉 Stream 渠道，使用 AGH 统一渠道桥接。"
+        "en": "DingTalk Stream channel with private-chat pairing and attachment delivery.",
+        "zh-cn": "通过钉钉 Stream 绑定私聊会话并发送附件。"
       },
-      "author": "JoyfulDoge",
-      "homepage": "https://github.com/lzc970718/agh-plugin-dingtalk",
+      "author": "yuzigewmy",
+      "homepage": "https://github.com/yuzigewmy/agh-plugin-dingtalk",
       "repository": {
-        "url": "https://github.com/lzc970718/agh-plugin-dingtalk"
-      },
-      "metadata": {
-        "keywords": [
-          "agh-plugin",
-          "agnes-harness",
-          "channel",
-          "im",
-          "dingtalk"
-        ],
-        "labels": [],
-        "sortKeys": {}
+        "url": "https://github.com/yuzigewmy/agh-plugin-dingtalk"
       },
       "versions": [
         {
-          "version": "0.3.8",
-          "publishTimestamp": 1794191972,
+          "version": "0.3.13",
+          "publishTimestamp": 1796608800,
           "source": {
             "type": "git",
-            "url": "https://github.com/lzc970718/agh-plugin-dingtalk",
-            "commit": "ead75db43e63c309baa786932e5a0f3bc6d168f8"
+            "url": "https://github.com/yuzigewmy/agh-plugin-dingtalk",
+            "commit": "905147d6710d36d73a81a976ac530805c3f3b392"
           },
           "engines": {
             "agh": ">=0.1.0"
           },
-          "provides": [
-            "service"
-          ]
+          "provides": ["service"]
         }
       ]
     },

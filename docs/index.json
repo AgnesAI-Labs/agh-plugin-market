@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@leozhang325/fact-memory","repository":{"url":"https://github.com/leozhang325/agh-fact-memory"},"versions":[{"version":"0.11.0","publishTimestamp":1796637962,"source":{"type":"git","url":"https://github.com/leozhang325/agh-fact-memory","commit":"9202a8a759ba27792760145df49a1e889c660bdf"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"leozhang325","homepage":"https://github.com/leozhang325/agh-fact-memory"}]
 }

@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@leozhang325/image-gen","repository":{"url":"https://github.com/leozhang325/agh-image-gen"},"versions":[{"version":"0.12.5","publishTimestamp":1796637992,"source":{"type":"git","url":"https://github.com/leozhang325/agh-image-gen","commit":"42390655544b32870cd7459ef45fe4486ab548a1"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"leozhang325","homepage":"https://github.com/leozhang325/agh-image-gen"}]
 }

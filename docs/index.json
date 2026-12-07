@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@leozhang325/tui","repository":{"url":"https://github.com/leozhang325/agh-tui"},"versions":[{"version":"0.20.2","publishTimestamp":1796631894,"source":{"type":"git","url":"https://github.com/leozhang325/agh-tui","commit":"d7f2c67620c9cc037ef20cf7f140a8b7baf185ff"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"leozhang325","homepage":"https://github.com/leozhang325/agh-tui"}]
 }

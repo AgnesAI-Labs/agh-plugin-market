@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@leozhang325/blender-plugin","repository":{"url":"https://github.com/leozhang325/agh-blender-plugin"},"versions":[{"version":"3.1.0","publishTimestamp":1796634703,"source":{"type":"git","url":"https://github.com/leozhang325/agh-blender-plugin","commit":"10436d4e2371db78b086249725b2c62a259143ed"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"leozhang325","homepage":"https://github.com/leozhang325/agh-blender-plugin"}]
 }

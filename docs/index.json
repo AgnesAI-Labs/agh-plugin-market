@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@leozhang325/deja","repository":{"url":"https://github.com/leozhang325/agh-deja"},"versions":[{"version":"0.25.3","publishTimestamp":1796637948,"source":{"type":"git","url":"https://github.com/leozhang325/agh-deja","commit":"6f5e21c7c2691157aa4e4fb7d77abf9d4dbeaa60"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"leozhang325","homepage":"https://github.com/leozhang325/agh-deja"}]
 }

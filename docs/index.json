@@ -229,46 +229,33 @@
       ]
     },
     {
-      "name": "@agnes/channel-feishu",
+      "name": "@yuzigewmy/channel-feishu",
       "title": {
         "en": "Feishu channel",
         "zh-cn": "飞书渠道"
       },
       "description": {
-        "en": "Feishu and Lark WebSocket channel using the AGH channel bridge.",
-        "zh-cn": "独立飞书与 Lark 长连接渠道，使用 AGH 统一渠道桥接。"
+        "en": "Feishu and Lark long connections with QR binding to an AGH conversation.",
+        "zh-cn": "通过飞书或 Lark 长连接扫码绑定 AGH 会话。"
       },
-      "author": "JoyfulDoge",
-      "homepage": "https://github.com/lzc970718/agh-plugin-feishu",
+      "author": "yuzigewmy",
+      "homepage": "https://github.com/yuzigewmy/agh-plugin-feishu",
       "repository": {
-        "url": "https://github.com/lzc970718/agh-plugin-feishu"
-      },
-      "metadata": {
-        "keywords": [
-          "agh-plugin",
-          "agnes-harness",
-          "channel",
-          "im",
-          "feishu"
-        ],
-        "labels": [],
-        "sortKeys": {}
+        "url": "https://github.com/yuzigewmy/agh-plugin-feishu"
       },
       "versions": [
         {
-          "version": "0.1.3",
-          "publishTimestamp": 1794191972,
+          "version": "0.1.13",
+          "publishTimestamp": 1796608800,
           "source": {
             "type": "git",
-            "url": "https://github.com/lzc970718/agh-plugin-feishu",
-            "commit": "391b29f40006c4ed74f879590694076b4b909b48"
+            "url": "https://github.com/yuzigewmy/agh-plugin-feishu",
+            "commit": "506ef5863dc19b67812c411ca61ba2fd6b371cb2"
           },
           "engines": {
             "agh": ">=0.1.0"
           },
-          "provides": [
-            "service"
-          ]
+          "provides": ["service"]
         }
       ]
     },

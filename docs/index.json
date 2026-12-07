@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@leozhang325/flash-presets","repository":{"url":"https://github.com/leozhang325/agh-flash-presets"},"versions":[{"version":"0.3.5","publishTimestamp":1796637977,"source":{"type":"git","url":"https://github.com/leozhang325/agh-flash-presets","commit":"de9eb1e01568cb59fab45fad48bacfe9da92a85c"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"leozhang325","homepage":"https://github.com/leozhang325/agh-flash-presets"}]
 }

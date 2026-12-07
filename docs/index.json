@@ -947,6 +947,37 @@
           ]
         }
       ]
+    },
+    {
+      "name": "@yuzigewmy/channel-wecom",
+      "title": {
+        "en": "WeCom channel",
+        "zh-cn": "企业微信渠道"
+      },
+      "description": {
+        "en": "WeCom Smart Bot channel with QR authorization and first-private-message binding.",
+        "zh-cn": "企业微信智能机器人渠道，支持扫码授权和首条私聊绑定。"
+      },
+      "author": "yuzigewmy",
+      "homepage": "https://github.com/yuzigewmy/agh-plugin-wecom",
+      "repository": {
+        "url": "https://github.com/yuzigewmy/agh-plugin-wecom"
+      },
+      "versions": [
+        {
+          "version": "0.1.2",
+          "publishTimestamp": 1796608800,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/yuzigewmy/agh-plugin-wecom",
+            "commit": "9c7e80a4d2f5ade94c11a1ba835ed72f639ef082"
+          },
+          "engines": {
+            "agh": ">=0.1.0"
+          },
+          "provides": ["service"]
+        }
+      ]
     }
   ]
 }

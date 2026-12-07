@@ -947,6 +947,37 @@
           ]
         }
       ]
+    },
+    {
+      "name": "@yuzigewmy/channel-qqbot",
+      "title": {
+        "en": "QQ Bot channel",
+        "zh-cn": "QQ 机器人渠道"
+      },
+      "description": {
+        "en": "QQ Bot channel with QR onboarding and direct conversation replies.",
+        "zh-cn": "QQ 机器人渠道，支持扫码绑定和私聊回复。"
+      },
+      "author": "yuzigewmy",
+      "homepage": "https://github.com/yuzigewmy/agh-plugin-qqbot",
+      "repository": {
+        "url": "https://github.com/yuzigewmy/agh-plugin-qqbot"
+      },
+      "versions": [
+        {
+          "version": "0.1.4",
+          "publishTimestamp": 1796608800,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/yuzigewmy/agh-plugin-qqbot",
+            "commit": "d3e84e048ed53efa5e37aa8a5cd44a57e73e47a2"
+          },
+          "engines": {
+            "agh": ">=0.1.0"
+          },
+          "provides": ["service"]
+        }
+      ]
     }
   ]
 }

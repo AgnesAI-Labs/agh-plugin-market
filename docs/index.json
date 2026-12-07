@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@leozhang325/deepseek-harness-desktop","repository":{"url":"https://github.com/leozhang325/agh-deepseek-harness-desktop"},"versions":[{"version":"0.0.0","publishTimestamp":1796631872,"source":{"type":"git","url":"https://github.com/leozhang325/agh-deepseek-harness-desktop","commit":"efb6863c0ad92058b0ca1af196e83697dda0759d"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"leozhang325","homepage":"https://github.com/leozhang325/agh-deepseek-harness-desktop"}]
 }

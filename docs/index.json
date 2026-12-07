@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@leozhang325/cc-safety-net","repository":{"url":"https://github.com/leozhang325/agh-cc-safety-net"},"versions":[{"version":"2.9.0","publishTimestamp":1796631148,"source":{"type":"git","url":"https://github.com/leozhang325/agh-cc-safety-net","commit":"9be5232b39333a103ac40b4d1e801c9d15428d0b"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"leozhang325","homepage":"https://github.com/leozhang325/agh-cc-safety-net"}]
 }

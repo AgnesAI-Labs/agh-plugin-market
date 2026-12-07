@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@leozhang325/opencode-go","repository":{"url":"https://github.com/leozhang325/agh-opencode-go"},"versions":[{"version":"0.5.5","publishTimestamp":1796638035,"source":{"type":"git","url":"https://github.com/leozhang325/agh-opencode-go","commit":"4f40593b5669733e283576a1f5e69db37cffc982"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"leozhang325","homepage":"https://github.com/leozhang325/agh-opencode-go"}]
 }

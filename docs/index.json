@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@leozhang325/media-desk","repository":{"url":"https://github.com/leozhang325/agh-media-desk"},"versions":[{"version":"2.7.2","publishTimestamp":1796638006,"source":{"type":"git","url":"https://github.com/leozhang325/agh-media-desk","commit":"ab7321aabd4a52511e119feb71d38475b599a81c"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"leozhang325","homepage":"https://github.com/leozhang325/agh-media-desk"}]
 }

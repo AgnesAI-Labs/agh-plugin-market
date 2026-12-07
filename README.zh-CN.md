@@ -120,5 +120,6 @@
 | [Reactive Resume](https://github.com/yuhe520521/agh-plugin-reactive-resume) | `@yuhe520521/reactive-resume` | `0.2.0` |
 | [BugX 自主代码审查](https://github.com/Bencibr/agh-plugin-bugx) | `@bencibr/bugx` | `0.1.4` |
 | [ClipNote 随手记](https://github.com/gulimaoxkxin/clipnote-browser-extension) | `@gulimaoxkxin/clipnote` | `1.1.5` |
+| [&#64;leozhang325&#47;ocs&#45;bridge](https://github.com/leozhang325/agh-ocs-bridge) | `@leozhang325/ocs-bridge` | `1.4.3` |
 
 <!-- market-catalog:end -->

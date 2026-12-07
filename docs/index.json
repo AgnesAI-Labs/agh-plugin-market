@@ -273,46 +273,33 @@
       ]
     },
     {
-      "name": "@agnes/channel-wechat",
+      "name": "@yuzigewmy/channel-wechat",
       "title": {
         "en": "WeChat channel",
         "zh-cn": "微信渠道"
       },
       "description": {
-        "en": "Personal WeChat iLink channel with a local QR login helper. Not WeCom.",
-        "zh-cn": "个人微信 iLink 渠道，提供本机扫码工具；不是企业微信。"
+        "en": "Personal WeChat iLink bot channel with QR binding and attachment delivery.",
+        "zh-cn": "个人微信 iLink 机器人渠道，支持扫码绑定和附件发送。"
       },
-      "author": "JoyfulDoge",
-      "homepage": "https://github.com/lzc970718/agh-plugin-wechat",
+      "author": "yuzigewmy",
+      "homepage": "https://github.com/yuzigewmy/agh-plugin-wechat",
       "repository": {
-        "url": "https://github.com/lzc970718/agh-plugin-wechat"
-      },
-      "metadata": {
-        "keywords": [
-          "agh-plugin",
-          "agnes-harness",
-          "channel",
-          "im",
-          "wechat"
-        ],
-        "labels": [],
-        "sortKeys": {}
+        "url": "https://github.com/yuzigewmy/agh-plugin-wechat"
       },
       "versions": [
         {
-          "version": "0.1.3",
-          "publishTimestamp": 1794191973,
+          "version": "0.1.8",
+          "publishTimestamp": 1796608800,
           "source": {
             "type": "git",
-            "url": "https://github.com/lzc970718/agh-plugin-wechat",
-            "commit": "25e21fe2813b6c83d6d55cb3bd7c2044472e5b18"
+            "url": "https://github.com/yuzigewmy/agh-plugin-wechat",
+            "commit": "a26ccabd2e757d4e05dd60368e358b12a9b8d3ff"
           },
           "engines": {
             "agh": ">=0.1.0"
           },
-          "provides": [
-            "service"
-          ]
+          "provides": ["service","ui"]
         }
       ]
     },

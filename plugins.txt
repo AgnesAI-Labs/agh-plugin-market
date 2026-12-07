@@ -9,7 +9,7 @@ https://github.com/AgnesAI-Labs/agh-app-aerospace-quality
 # pin: https://github.com/AgnesAI-Labs/agh-app-aerospace-quality 1.1.5 95603365b3f40a01a79a528067dabf63a446ae06
 https://github.com/lzc970718/agh-plugin-dingtalk
 https://github.com/lzc970718/agh-plugin-feishu
-https://github.com/lzc970718/agh-plugin-wechat
+https://github.com/yuzigewmy/agh-plugin-wechat
 https://github.com/wblxr408/agh-engineering-memory
 https://github.com/wblxr408/agh-plugin-startup-animation
 https://github.com/wblxr408/agh-plugin-knowledge-graph

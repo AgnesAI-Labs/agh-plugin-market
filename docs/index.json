@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@leozhang325/browser-skill","repository":{"url":"https://github.com/leozhang325/agh-browser-skill"},"versions":[{"version":"0.0.0","publishTimestamp":1796631123,"source":{"type":"git","url":"https://github.com/leozhang325/agh-browser-skill","commit":"a5540a2907067684c5e7f4ff273a5aff65164239"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"leozhang325","homepage":"https://github.com/leozhang325/agh-browser-skill"}]
 }

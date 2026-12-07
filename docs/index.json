@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@leozhang325/ddtcorex-maestro-skills","repository":{"url":"https://github.com/leozhang325/agh-ddtcorex-maestro-skills"},"versions":[{"version":"5.2.0","publishTimestamp":1796631847,"source":{"type":"git","url":"https://github.com/leozhang325/agh-ddtcorex-maestro-skills","commit":"3582692c54a048bdcb77eb8c170249d480720b27"},"provides":["skills"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"leozhang325","homepage":"https://github.com/leozhang325/agh-ddtcorex-maestro-skills"}]
 }

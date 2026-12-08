@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@leozhang325/game-studio","repository":{"url":"https://github.com/leozhang325/agh-game-studio"},"versions":[{"version":"0.1.0","publishTimestamp":1796702069,"source":{"type":"git","url":"https://github.com/leozhang325/agh-game-studio","commit":"e12075edf10e20e98d7181b6f504a09d1cb62b8f"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"leozhang325","homepage":"https://github.com/leozhang325/agh-game-studio"}]
 }

@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@leozhang325/liustack-modlens","repository":{"url":"https://github.com/leozhang325/agh-liustack-modlens"},"versions":[{"version":"3.27.6","publishTimestamp":1796694047,"source":{"type":"git","url":"https://github.com/leozhang325/agh-liustack-modlens","commit":"94b186bcd7ff33298dff15c705855b3f8722dc91"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"leozhang325","homepage":"https://github.com/leozhang325/agh-liustack-modlens"}]
 }

@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@leozhang325/purge","repository":{"url":"https://github.com/leozhang325/agh-purge"},"versions":[{"version":"1.1.93","publishTimestamp":1796693996,"source":{"type":"git","url":"https://github.com/leozhang325/agh-purge","commit":"30bcd6cc9000fdf76c37604746a4fa5cf677ab9b"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"leozhang325","homepage":"https://github.com/leozhang325/agh-purge"}]
 }

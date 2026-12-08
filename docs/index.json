@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@leozhang325/akslcw-negative-ledger","repository":{"url":"https://github.com/leozhang325/agh-akslcw-negative-ledger"},"versions":[{"version":"1.0.0","publishTimestamp":1796717299,"source":{"type":"git","url":"https://github.com/leozhang325/agh-akslcw-negative-ledger","commit":"132681fd6f54944d136c467f08a23c6430919887"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"leozhang325","homepage":"https://github.com/leozhang325/agh-akslcw-negative-ledger"}]
 }

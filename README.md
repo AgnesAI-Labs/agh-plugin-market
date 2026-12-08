@@ -97,9 +97,9 @@ Do not add or change `engines.agh` in a type-maintenance PR. Missing or invalid 
 | [DevBoard R&#38;D lifecycle workbench](https://github.com/AgnesAI-Labs/agh-app-devboard) | `@agnes-showcase/devboard` | `3.8.1` |
 | [Sableleaf GMP Quality Hub](https://github.com/AgnesAI-Labs/agh-app-pharma-gmp) | `@agnes-showcase/pharma-gmp` | `1.2.6` |
 | [Aerospace programme quality](https://github.com/AgnesAI-Labs/agh-app-aerospace-quality) | `@agnes-showcase/aerospace-quality` | `1.1.5` |
-| [DingTalk channel](https://github.com/lzc970718/agh-plugin-dingtalk) | `@agnes/channel-dingtalk` | `0.3.8` |
-| [Feishu channel](https://github.com/lzc970718/agh-plugin-feishu) | `@agnes/channel-feishu` | `0.1.3` |
-| [WeChat channel](https://github.com/lzc970718/agh-plugin-wechat) | `@agnes/channel-wechat` | `0.1.3` |
+| [DingTalk channel](https://github.com/yuzigewmy/agh-plugin-dingtalk) | `@yuzigewmy/channel-dingtalk` | `0.3.13` |
+| [Feishu channel](https://github.com/yuzigewmy/agh-plugin-feishu) | `@yuzigewmy/channel-feishu` | `0.1.13` |
+| [WeChat channel](https://github.com/yuzigewmy/agh-plugin-wechat) | `@yuzigewmy/channel-wechat` | `0.1.8` |
 | [Shared Engineering Memory](https://github.com/wblxr408/agh-engineering-memory) | `@wblxr408/engineering-memory` | `0.2.0` |
 | [Agnes startup animation](https://github.com/wblxr408/agh-plugin-startup-animation) | `@wblxr408/startup-animation` | `0.4.0` |
 | [Knowledge Atlas](https://github.com/wblxr408/agh-plugin-knowledge-graph) | `@wblxr408/knowledge-graph` | `2.0.0` |
@@ -120,5 +120,7 @@ Do not add or change `engines.agh` in a type-maintenance PR. Missing or invalid 
 | [Reactive Resume](https://github.com/yuhe520521/agh-plugin-reactive-resume) | `@yuhe520521/reactive-resume` | `0.2.0` |
 | [BugX Autonomous Code Review](https://github.com/Bencibr/agh-plugin-bugx) | `@bencibr/bugx` | `0.1.4` |
 | [ClipNote](https://github.com/gulimaoxkxin/clipnote-browser-extension) | `@gulimaoxkxin/clipnote` | `1.1.5` |
+| [WeCom channel](https://github.com/yuzigewmy/agh-plugin-wecom) | `@yuzigewmy/channel-wecom` | `0.1.2` |
+| [QQ Bot channel](https://github.com/yuzigewmy/agh-plugin-qqbot) | `@yuzigewmy/channel-qqbot` | `0.1.5` |
 
 <!-- market-catalog:end -->

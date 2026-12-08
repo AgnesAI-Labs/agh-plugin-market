@@ -185,134 +185,95 @@
       ]
     },
     {
-      "name": "@agnes/channel-dingtalk",
+      "name": "@yuzigewmy/channel-dingtalk",
       "title": {
         "en": "DingTalk channel",
         "zh-cn": "钉钉渠道"
       },
       "description": {
-        "en": "DingTalk Stream channel using the AGH channel bridge.",
-        "zh-cn": "独立钉钉 Stream 渠道，使用 AGH 统一渠道桥接。"
+        "en": "DingTalk Stream channel with private-chat pairing and attachment delivery.",
+        "zh-cn": "通过钉钉 Stream 绑定私聊会话并发送附件。"
       },
-      "author": "JoyfulDoge",
-      "homepage": "https://github.com/lzc970718/agh-plugin-dingtalk",
+      "author": "yuzigewmy",
+      "homepage": "https://github.com/yuzigewmy/agh-plugin-dingtalk",
       "repository": {
-        "url": "https://github.com/lzc970718/agh-plugin-dingtalk"
-      },
-      "metadata": {
-        "keywords": [
-          "agh-plugin",
-          "agnes-harness",
-          "channel",
-          "im",
-          "dingtalk"
-        ],
-        "labels": [],
-        "sortKeys": {}
+        "url": "https://github.com/yuzigewmy/agh-plugin-dingtalk"
       },
       "versions": [
         {
-          "version": "0.3.8",
-          "publishTimestamp": 1794191972,
+          "version": "0.3.13",
+          "publishTimestamp": 1796608800,
           "source": {
             "type": "git",
-            "url": "https://github.com/lzc970718/agh-plugin-dingtalk",
-            "commit": "ead75db43e63c309baa786932e5a0f3bc6d168f8"
+            "url": "https://github.com/yuzigewmy/agh-plugin-dingtalk",
+            "commit": "905147d6710d36d73a81a976ac530805c3f3b392"
           },
           "engines": {
             "agh": ">=0.1.0"
           },
-          "provides": [
-            "service"
-          ]
+          "provides": ["service"]
         }
       ]
     },
     {
-      "name": "@agnes/channel-feishu",
+      "name": "@yuzigewmy/channel-feishu",
       "title": {
         "en": "Feishu channel",
         "zh-cn": "飞书渠道"
       },
       "description": {
-        "en": "Feishu and Lark WebSocket channel using the AGH channel bridge.",
-        "zh-cn": "独立飞书与 Lark 长连接渠道，使用 AGH 统一渠道桥接。"
+        "en": "Feishu and Lark long connections with QR binding to an AGH conversation.",
+        "zh-cn": "通过飞书或 Lark 长连接扫码绑定 AGH 会话。"
       },
-      "author": "JoyfulDoge",
-      "homepage": "https://github.com/lzc970718/agh-plugin-feishu",
+      "author": "yuzigewmy",
+      "homepage": "https://github.com/yuzigewmy/agh-plugin-feishu",
       "repository": {
-        "url": "https://github.com/lzc970718/agh-plugin-feishu"
-      },
-      "metadata": {
-        "keywords": [
-          "agh-plugin",
-          "agnes-harness",
-          "channel",
-          "im",
-          "feishu"
-        ],
-        "labels": [],
-        "sortKeys": {}
+        "url": "https://github.com/yuzigewmy/agh-plugin-feishu"
       },
       "versions": [
         {
-          "version": "0.1.3",
-          "publishTimestamp": 1794191972,
+          "version": "0.1.13",
+          "publishTimestamp": 1796608800,
           "source": {
             "type": "git",
-            "url": "https://github.com/lzc970718/agh-plugin-feishu",
-            "commit": "391b29f40006c4ed74f879590694076b4b909b48"
+            "url": "https://github.com/yuzigewmy/agh-plugin-feishu",
+            "commit": "506ef5863dc19b67812c411ca61ba2fd6b371cb2"
           },
           "engines": {
             "agh": ">=0.1.0"
           },
-          "provides": [
-            "service"
-          ]
+          "provides": ["service"]
         }
       ]
     },
     {
-      "name": "@agnes/channel-wechat",
+      "name": "@yuzigewmy/channel-wechat",
       "title": {
         "en": "WeChat channel",
         "zh-cn": "微信渠道"
       },
       "description": {
-        "en": "Personal WeChat iLink channel with a local QR login helper. Not WeCom.",
-        "zh-cn": "个人微信 iLink 渠道，提供本机扫码工具；不是企业微信。"
+        "en": "Personal WeChat iLink bot channel with QR binding and attachment delivery.",
+        "zh-cn": "个人微信 iLink 机器人渠道，支持扫码绑定和附件发送。"
       },
-      "author": "JoyfulDoge",
-      "homepage": "https://github.com/lzc970718/agh-plugin-wechat",
+      "author": "yuzigewmy",
+      "homepage": "https://github.com/yuzigewmy/agh-plugin-wechat",
       "repository": {
-        "url": "https://github.com/lzc970718/agh-plugin-wechat"
-      },
-      "metadata": {
-        "keywords": [
-          "agh-plugin",
-          "agnes-harness",
-          "channel",
-          "im",
-          "wechat"
-        ],
-        "labels": [],
-        "sortKeys": {}
+        "url": "https://github.com/yuzigewmy/agh-plugin-wechat"
       },
       "versions": [
         {
-          "version": "0.1.3",
-          "publishTimestamp": 1794191973,
+          "version": "0.1.8",
+          "publishTimestamp": 1796608800,
           "source": {
             "type": "git",
-            "url": "https://github.com/lzc970718/agh-plugin-wechat",
-            "commit": "25e21fe2813b6c83d6d55cb3bd7c2044472e5b18"
+            "url": "https://github.com/yuzigewmy/agh-plugin-wechat",
+            "commit": "a26ccabd2e757d4e05dd60368e358b12a9b8d3ff"
           },
           "engines": {
             "agh": ">=0.1.0"
           },
-          "provides": [
-            "service"
-          ]
+          "provides": ["service","ui"]
         }
       ]
     },
@@ -945,6 +906,68 @@
           "provides": [
             "ui"
           ]
+        }
+      ]
+    },
+    {
+      "name": "@yuzigewmy/channel-wecom",
+      "title": {
+        "en": "WeCom channel",
+        "zh-cn": "企业微信渠道"
+      },
+      "description": {
+        "en": "WeCom Smart Bot channel with QR authorization and first-private-message binding.",
+        "zh-cn": "企业微信智能机器人渠道，支持扫码授权和首条私聊绑定。"
+      },
+      "author": "yuzigewmy",
+      "homepage": "https://github.com/yuzigewmy/agh-plugin-wecom",
+      "repository": {
+        "url": "https://github.com/yuzigewmy/agh-plugin-wecom"
+      },
+      "versions": [
+        {
+          "version": "0.1.2",
+          "publishTimestamp": 1796608800,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/yuzigewmy/agh-plugin-wecom",
+            "commit": "9c7e80a4d2f5ade94c11a1ba835ed72f639ef082"
+          },
+          "engines": {
+            "agh": ">=0.1.0"
+          },
+          "provides": ["service"]
+        }
+      ]
+    },
+    {
+      "name": "@yuzigewmy/channel-qqbot",
+      "title": {
+        "en": "QQ Bot channel",
+        "zh-cn": "QQ 机器人渠道"
+      },
+      "description": {
+        "en": "QQ Bot channel with QR onboarding and direct conversation replies.",
+        "zh-cn": "QQ 机器人渠道，支持扫码绑定和私聊回复。"
+      },
+      "author": "yuzigewmy",
+      "homepage": "https://github.com/yuzigewmy/agh-plugin-qqbot",
+      "repository": {
+        "url": "https://github.com/yuzigewmy/agh-plugin-qqbot"
+      },
+      "versions": [
+        {
+          "version": "0.1.5",
+          "publishTimestamp": 1796714164,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/yuzigewmy/agh-plugin-qqbot",
+            "commit": "653aefd4de363fdf37a3f6459fde3ca0565e08b8"
+          },
+          "engines": {
+            "agh": ">=0.1.0"
+          },
+          "provides": ["service"]
         }
       ]
     }

@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@leozhang325/xiangyixie-teamlead","repository":{"url":"https://github.com/leozhang325/agh-xiangyixie-teamlead"},"versions":[{"version":"0.27.15","publishTimestamp":1796699474,"source":{"type":"git","url":"https://github.com/leozhang325/agh-xiangyixie-teamlead","commit":"1c987729e39a7798de0aceb9cfeb2073059d390f"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"leozhang325","homepage":"https://github.com/leozhang325/agh-xiangyixie-teamlead"}]
 }

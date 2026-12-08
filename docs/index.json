@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@leozhang325/voicestudio-connect","repository":{"url":"https://github.com/leozhang325/agh-voicestudio-connect"},"versions":[{"version":"1.0.0","publishTimestamp":1796724597,"source":{"type":"git","url":"https://github.com/leozhang325/agh-voicestudio-connect","commit":"b2c931882ad19b9fa8480df93e3456d319a2cef0"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"leozhang325","homepage":"https://github.com/leozhang325/agh-voicestudio-connect"}]
 }

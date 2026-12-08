@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@leozhang325/xmanrui-im","repository":{"url":"https://github.com/leozhang325/agh-xmanrui-im"},"versions":[{"version":"5.11.0","publishTimestamp":1796699499,"source":{"type":"git","url":"https://github.com/leozhang325/agh-xmanrui-im","commit":"90c9e017f5f1718f3ccd3c03593c4003ba048de7"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"leozhang325","homepage":"https://github.com/leozhang325/agh-xmanrui-im"}]
 }

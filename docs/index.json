@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@leozhang325/open-design","repository":{"url":"https://github.com/leozhang325/agh-open-design"},"versions":[{"version":"0.27.3","publishTimestamp":1796694061,"source":{"type":"git","url":"https://github.com/leozhang325/agh-open-design","commit":"f38a531e5afdcab784d6797d7e02eb33f467f960"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"leozhang325","homepage":"https://github.com/leozhang325/agh-open-design"}]
 }

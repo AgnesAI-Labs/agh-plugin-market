@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@leozhang325/last30days-skill-cn","repository":{"url":"https://github.com/leozhang325/agh-last30days-skill-cn"},"versions":[{"version":"4.0.0","publishTimestamp":1796694032,"source":{"type":"git","url":"https://github.com/leozhang325/agh-last30days-skill-cn","commit":"146cb7c529e86a06b0a82835e33a28f5e49e411b"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"leozhang325","homepage":"https://github.com/leozhang325/agh-last30days-skill-cn"}]
 }

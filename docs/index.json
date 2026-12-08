@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@leozhang325/picgo","repository":{"url":"https://github.com/leozhang325/agh-picgo"},"versions":[{"version":"3.0.4","publishTimestamp":1796694098,"source":{"type":"git","url":"https://github.com/leozhang325/agh-picgo","commit":"3babecfa3fae5323dd0594246ee18f7c9752cb62"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"leozhang325","homepage":"https://github.com/leozhang325/agh-picgo"}]
 }

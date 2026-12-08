@@ -957,12 +957,12 @@
       },
       "versions": [
         {
-          "version": "0.1.4",
-          "publishTimestamp": 1796608800,
+          "version": "0.1.5",
+          "publishTimestamp": 1796714164,
           "source": {
             "type": "git",
             "url": "https://github.com/yuzigewmy/agh-plugin-qqbot",
-            "commit": "d3e84e048ed53efa5e37aa8a5cd44a57e73e47a2"
+            "commit": "653aefd4de363fdf37a3f6459fde3ca0565e08b8"
           },
           "engines": {
             "agh": ">=0.1.0"

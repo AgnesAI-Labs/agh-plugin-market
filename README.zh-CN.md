@@ -121,6 +121,6 @@
 | [BugX 自主代码审查](https://github.com/Bencibr/agh-plugin-bugx) | `@bencibr/bugx` | `0.1.4` |
 | [ClipNote 随手记](https://github.com/gulimaoxkxin/clipnote-browser-extension) | `@gulimaoxkxin/clipnote` | `1.1.5` |
 | [企业微信渠道](https://github.com/yuzigewmy/agh-plugin-wecom) | `@yuzigewmy/channel-wecom` | `0.1.2` |
-| [QQ 机器人渠道](https://github.com/yuzigewmy/agh-plugin-qqbot) | `@yuzigewmy/channel-qqbot` | `0.1.4` |
+| [QQ 机器人渠道](https://github.com/yuzigewmy/agh-plugin-qqbot) | `@yuzigewmy/channel-qqbot` | `0.1.5` |
 
 <!-- market-catalog:end -->

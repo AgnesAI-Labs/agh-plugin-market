@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@leozhang325/stop-that-shit","repository":{"url":"https://github.com/leozhang325/agh-stop-that-shit"},"versions":[{"version":"0.2.6","publishTimestamp":1796694113,"source":{"type":"git","url":"https://github.com/leozhang325/agh-stop-that-shit","commit":"b0ce11a01b5ea1c82983335b07f619935b74c8cf"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"leozhang325","homepage":"https://github.com/leozhang325/agh-stop-that-shit"}]
 }

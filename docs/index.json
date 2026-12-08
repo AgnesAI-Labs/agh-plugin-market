@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@leozhang325/huashu-nuwa","repository":{"url":"https://github.com/leozhang325/agh-huashu-nuwa"},"versions":[{"version":"2.0.1","publishTimestamp":1796717327,"source":{"type":"git","url":"https://github.com/leozhang325/agh-huashu-nuwa","commit":"4eb4e756e2d239a837b19d0bccbafa92df2569ad"},"provides":["skills"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"leozhang325","homepage":"https://github.com/leozhang325/agh-huashu-nuwa"}]
 }

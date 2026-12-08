@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@leozhang325/yunmiao-studymate","repository":{"url":"https://github.com/leozhang325/agh-yunmiao-studymate"},"versions":[{"version":"2.1.0","publishTimestamp":1796699520,"source":{"type":"git","url":"https://github.com/leozhang325/agh-yunmiao-studymate","commit":"73e4870cb4daff0796445e5bd825dd857fca0124"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"leozhang325","homepage":"https://github.com/leozhang325/agh-yunmiao-studymate"}]
 }

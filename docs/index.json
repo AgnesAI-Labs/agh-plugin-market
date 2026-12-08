@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@leozhang325/windows-mcp","repository":{"url":"https://github.com/leozhang325/agh-windows-mcp"},"versions":[{"version":"0.2.15","publishTimestamp":1796694017,"source":{"type":"git","url":"https://github.com/leozhang325/agh-windows-mcp","commit":"cbafaf350439980869d498c3ce642d19c8820405"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"leozhang325","homepage":"https://github.com/leozhang325/agh-windows-mcp"}]
 }

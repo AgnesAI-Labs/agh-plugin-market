@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@leozhang325/pet-desktop-only","repository":{"url":"https://github.com/leozhang325/agh-pet-desktop-only"},"versions":[{"version":"0.1.3","publishTimestamp":1796693970,"source":{"type":"git","url":"https://github.com/leozhang325/agh-pet-desktop-only","commit":"341dba0f2110ac5969bad41e19b5bf4bc43f1504"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"leozhang325","homepage":"https://github.com/leozhang325/agh-pet-desktop-only"}]
 }

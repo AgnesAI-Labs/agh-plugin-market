@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@leozhang325/vox-director","repository":{"url":"https://github.com/leozhang325/agh-vox-director"},"versions":[{"version":"1.0.0","publishTimestamp":1796696651,"source":{"type":"git","url":"https://github.com/leozhang325/agh-vox-director","commit":"0ca2108d56fd41e28653268ee9958b27d05a4d82"},"provides":["skills"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"leozhang325","homepage":"https://github.com/leozhang325/agh-vox-director"}]
 }

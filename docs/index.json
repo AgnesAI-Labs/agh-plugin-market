@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@leozhang325/openmotion","repository":{"url":"https://github.com/leozhang325/agh-openmotion"},"versions":[{"version":"0.0.1","publishTimestamp":1796694076,"source":{"type":"git","url":"https://github.com/leozhang325/agh-openmotion","commit":"88501570154c1ef666144507e73b03346c0f2eb0"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"leozhang325","homepage":"https://github.com/leozhang325/agh-openmotion"}]
 }

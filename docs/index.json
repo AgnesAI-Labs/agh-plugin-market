@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@yuhe520521/email","repository":{"url":"https://github.com/yuhe520521/agh-email"},"versions":[{"version":"1.1.3","publishTimestamp":1796898202,"source":{"type":"git","url":"https://github.com/yuhe520521/agh-email","commit":"7b06285a8e20ccd524d6ee03674c0e2b2683ab3d"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"yuhe520521","homepage":"https://github.com/yuhe520521/agh-email"}]
 }

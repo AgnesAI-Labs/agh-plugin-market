@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@yuhe520521/genui","repository":{"url":"https://github.com/yuhe520521/agh-genui"},"versions":[{"version":"0.15.6","publishTimestamp":1796885728,"source":{"type":"git","url":"https://github.com/yuhe520521/agh-genui","commit":"cb0c8e80b2dafebb59ce7acfdaab11793b89a911"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"yuhe520521","homepage":"https://github.com/yuhe520521/agh-genui"}]
 }

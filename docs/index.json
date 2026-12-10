@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@yuhe520521/connect-workbuddy","repository":{"url":"https://github.com/yuhe520521/agh-connect-workbuddy"},"versions":[{"version":"1.0.0","publishTimestamp":1796898093,"source":{"type":"git","url":"https://github.com/yuhe520521/agh-connect-workbuddy","commit":"3fc1708607bf23faa7ed3e2b4e95980ff5d302a1"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"yuhe520521","homepage":"https://github.com/yuhe520521/agh-connect-workbuddy"}]
 }

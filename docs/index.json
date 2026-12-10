@@ -948,5 +948,6 @@
         }
       ]
     }
-  ]
+  ,
+{"name":"@yuhe520521/fish","repository":{"url":"https://github.com/yuhe520521/agh-fish"},"versions":[{"version":"1.2.2","publishTimestamp":1796898308,"source":{"type":"git","url":"https://github.com/yuhe520521/agh-fish","commit":"369b476dbdef712a528b9275e374125e42b3ddc2"},"provides":["tool"],"engines":{"agh":">=0.1.0 <0.2.0"}}],"author":"yuhe520521","homepage":"https://github.com/yuhe520521/agh-fish"}]
 }

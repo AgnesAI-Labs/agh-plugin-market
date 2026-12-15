@@ -32,4 +32,4 @@ https://github.com/yuhe520521/agh-plugin-reactive-resume
 https://github.com/Bencibr/agh-plugin-bugx
 https://github.com/gulimaoxkxin/clipnote-browser-extension
 https://github.com/Onetaway/rea-agents
-# pin: https://github.com/Onetaway/rea-agents 7.0.0 8b66f1216ed317a520b25726c8aa11b4fd10907d
+# pin: https://github.com/Onetaway/rea-agents 7.0.0 ffdc27b4d9c1bb5815fcb9386d70246c766056c6

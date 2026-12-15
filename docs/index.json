@@ -1008,11 +1008,11 @@
       "versions": [
         {
           "version": "7.0.0",
-          "publishTimestamp": 1797329359,
+          "publishTimestamp": 1797329699,
           "source": {
             "type": "git",
             "url": "https://github.com/Onetaway/rea-agents",
-            "commit": "ffdc27b4d9c1bb5815fcb9386d70246c766056c6"
+            "commit": "c7a00d816a8353b9de5f18f676fe6bd6bc2a401b"
           },
           "engines": {
             "agh": ">=0.1.0 <0.2.0"

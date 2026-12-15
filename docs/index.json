@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -944,6 +963,63 @@
           },
           "provides": [
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "rea-agents",
+      "title": {
+        "en": "rea-agents",
+        "zh-cn": "rea-agents"
+      },
+      "description": {
+        "en": "Reverse engineer anything from your terminal or agent with one CLI and MCP server.",
+        "zh-cn": "Reverse engineer anything from your terminal or agent with one CLI and MCP server."
+      },
+      "author": "Onetaway",
+      "homepage": "https://github.com/Onetaway/rea-agents",
+      "repository": {
+        "url": "https://github.com/Onetaway/rea-agents"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "reverse-engineering",
+          "binary-analysis",
+          "agents",
+          "agent-skills",
+          "cli",
+          "mcp-server",
+          "model-context-protocol",
+          "static-analysis",
+          "rea",
+          "decompiler",
+          "mcp",
+          "hopper",
+          "electron",
+          "javascript-analysis",
+          "ghidra",
+          "ida"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "7.0.0",
+          "publishTimestamp": 1797329699,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Onetaway/rea-agents",
+            "commit": "c7a00d816a8353b9de5f18f676fe6bd6bc2a401b"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills",
+            "mcp"
           ]
         }
       ]

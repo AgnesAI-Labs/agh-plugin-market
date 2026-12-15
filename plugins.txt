@@ -31,3 +31,5 @@ https://github.com/wblxr408/agh-video-editing-studio
 https://github.com/yuhe520521/agh-plugin-reactive-resume
 https://github.com/Bencibr/agh-plugin-bugx
 https://github.com/gulimaoxkxin/clipnote-browser-extension
+https://github.com/Onetaway/rea-agents
+# pin: https://github.com/Onetaway/rea-agents 7.0.0 c7a00d816a8353b9de5f18f676fe6bd6bc2a401b

@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -944,6 +963,54 @@
           },
           "provides": [
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@next-ai-drawio/agh-mcp-server",
+      "title": {
+        "en": "@next-ai-drawio/agh-mcp-server",
+        "zh-cn": "@next-ai-drawio/agh-mcp-server"
+      },
+      "description": {
+        "en": "Next AI Draw.io MCP server for AGH: draw.io diagrams on a live browser canvas the AI and you both edit, with versions and undo",
+        "zh-cn": "Next AI Draw.io MCP server for AGH: draw.io diagrams on a live browser canvas the AI and you both edit, with versions and undo"
+      },
+      "author": "Onetaway",
+      "homepage": "https://github.com/Onetaway/agh-mcp-server",
+      "repository": {
+        "url": "https://github.com/Onetaway/agh-mcp-server"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agh",
+          "mcp",
+          "mcp-server",
+          "drawio",
+          "draw.io",
+          "diagram",
+          "flowchart"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.15",
+          "publishTimestamp": 1797413329,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Onetaway/agh-mcp-server",
+            "commit": "e805d528ea183d6af3885ab370a9be6263570ec4"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "mcp"
           ]
         }
       ]

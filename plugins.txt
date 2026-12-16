@@ -31,3 +31,5 @@ https://github.com/wblxr408/agh-video-editing-studio
 https://github.com/yuhe520521/agh-plugin-reactive-resume
 https://github.com/Bencibr/agh-plugin-bugx
 https://github.com/gulimaoxkxin/clipnote-browser-extension
+https://github.com/Onetaway/agh-weknora
+# pin: https://github.com/Onetaway/agh-weknora 0.1.0 01edca13e04ac72fbae03e8f623ef83d496bae91

@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -944,6 +963,52 @@
           },
           "provides": [
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "huashu-design",
+      "title": {
+        "en": "huashu-design",
+        "zh-cn": "huashu-design"
+      },
+      "description": {
+        "en": "花叔Design：用 HTML 做高保真原型、幻灯片、动画、信息图与 App Store 宣传图，附带 design_lint、polish、offline、导出 PDF/可编辑 PPTX 等脚本与各类模块手册。",
+        "zh-cn": "花叔Design：用 HTML 做高保真原型、幻灯片、动画、信息图与 App Store 宣传图，附带 design_lint、polish、offline、导出 PDF/可编辑 PPTX 等脚本与各类模块手册。"
+      },
+      "author": "Onetaway",
+      "homepage": "https://github.com/Onetaway/huashu-design",
+      "repository": {
+        "url": "https://github.com/Onetaway/huashu-design"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "skill",
+          "design",
+          "html",
+          "deck",
+          "prototype",
+          "agent-skill"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "3.5.0",
+          "publishTimestamp": 1797429038,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Onetaway/huashu-design",
+            "commit": "991eb12bb5a0a46125170838ee4ff4ce20490913"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
           ]
         }
       ]

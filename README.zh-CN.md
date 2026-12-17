@@ -120,5 +120,6 @@
 | [Reactive Resume](https://github.com/yuhe520521/agh-plugin-reactive-resume) | `@yuhe520521/reactive-resume` | `0.2.0` |
 | [BugX 自主代码审查](https://github.com/Bencibr/agh-plugin-bugx) | `@bencibr/bugx` | `0.1.4` |
 | [ClipNote 随手记](https://github.com/gulimaoxkxin/clipnote-browser-extension) | `@gulimaoxkxin/clipnote` | `1.1.5` |
+| [&#64;agentmemory&#47;agh](https://github.com/Onetaway/agh) | `@agentmemory/agh` | `0.9.37` |
 
 <!-- market-catalog:end -->

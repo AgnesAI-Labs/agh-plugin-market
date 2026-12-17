@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -944,6 +963,46 @@
           },
           "provides": [
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-plugin-wallpaper-engine-about-notice",
+      "title": {
+        "en": "agh-plugin-wallpaper-engine-about-notice",
+        "zh-cn": "agh-plugin-wallpaper-engine-about-notice"
+      },
+      "description": {
+        "en": "「关于与更新公告」宿主侧：仓库 star 数（只读、10 分钟缓存兜底）与联系方式/公告配图白名单。",
+        "zh-cn": "「关于与更新公告」宿主侧：仓库 star 数（只读、10 分钟缓存兜底）与联系方式/公告配图白名单。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugin-wallpaper-engine-about-notice",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugin-wallpaper-engine-about-notice"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.5.4",
+          "publishTimestamp": 1797519194,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugin-wallpaper-engine-about-notice",
+            "commit": "62bb82bace08eebe6547c1a0f087d1cf87826f1c"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
           ]
         }
       ]

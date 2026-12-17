@@ -120,5 +120,6 @@ Do not add or change `engines.agh` in a type-maintenance PR. Missing or invalid 
 | [Reactive Resume](https://github.com/yuhe520521/agh-plugin-reactive-resume) | `@yuhe520521/reactive-resume` | `0.2.0` |
 | [BugX Autonomous Code Review](https://github.com/Bencibr/agh-plugin-bugx) | `@bencibr/bugx` | `0.1.4` |
 | [ClipNote](https://github.com/gulimaoxkxin/clipnote-browser-extension) | `@gulimaoxkxin/clipnote` | `1.1.5` |
+| [agh&#45;desktop&#45;client&#45;ui](https://github.com/AgnesAI-Labs/agh-desktop-client-ui) | `agh-desktop-client-ui` | `0.1.0` |
 
 <!-- market-catalog:end -->

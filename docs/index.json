@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -944,6 +963,51 @@
           },
           "provides": [
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "aghmarket",
+      "title": {
+        "en": "aghmarket",
+        "zh-cn": "aghmarket"
+      },
+      "description": {
+        "en": "在对话里逛社区插件目录：按关键词或分类找到插件、看清它做什么，再拿宿主自己的安装命令装好并验证。只读目录，不擅自安装。 · Browse the curated community plugin catalog from chat: find a plugin, read what it does, then install it with the host's own package manager and verify it loaded.",
+        "zh-cn": "在对话里逛社区插件目录：按关键词或分类找到插件、看清它做什么，再拿宿主自己的安装命令装好并验证。只读目录，不擅自安装。 · Browse the curated community plugin catalog from chat: find a plugin, read what it does, then install it with the host's own package manager and verify it loaded."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/aghmarket",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/aghmarket"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "marketplace",
+          "market",
+          "plugin-manager",
+          "catalog",
+          "discovery"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.88.4",
+          "publishTimestamp": 1797516008,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/aghmarket",
+            "commit": "f03f33431772f2eed49c7edf89ded5f5fc09a56b"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
           ]
         }
       ]

@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -943,6 +962,48 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-agents",
+      "title": {
+        "en": "agh-agents",
+        "zh-cn": "agh-agents"
+      },
+      "description": {
+        "en": "智能体小队：在 AGH 中维护可复用的小队与成员定义，并以真实 AGH 会话运行成员或整队 Lead，记录运行历史。",
+        "zh-cn": "智能体小队：在 AGH 中维护可复用的小队与成员定义，并以真实 AGH 会话运行成员或整队 Lead，记录运行历史。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-agents",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-agents"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.29",
+          "publishTimestamp": 1797518644,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-agents",
+            "commit": "de1f33b444a2d584d33893b9487bfc0ded2578c4"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
             "ui"
           ]
         }

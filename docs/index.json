@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -944,6 +963,52 @@
           },
           "provides": [
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-harness-remote-p2p",
+      "title": {
+        "en": "agh-harness-remote-p2p",
+        "zh-cn": "agh-harness-remote-p2p"
+      },
+      "description": {
+        "en": "Remote Harness P2P 协议原语：配对密钥校验、房间标识派生、有序分片编解码、信令帧校验与双向认证标签，全部基于 Node 内置 Web Crypto。",
+        "zh-cn": "Remote Harness P2P 协议原语：配对密钥校验、房间标识派生、有序分片编解码、信令帧校验与双向认证标签，全部基于 Node 内置 Web Crypto。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-harness-remote-p2p",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-harness-remote-p2p"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "webrtc",
+          "p2p",
+          "pairing",
+          "chunking"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.6.12",
+          "publishTimestamp": 1797527777,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-harness-remote-p2p",
+            "commit": "dfa4daea6032546611f9c6b97a4811944b78d13d"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
           ]
         }
       ]

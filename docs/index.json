@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -944,6 +963,54 @@
           },
           "provides": [
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@agentmemory/agh",
+      "title": {
+        "en": "@agentmemory/agh",
+        "zh-cn": "@agentmemory/agh"
+      },
+      "description": {
+        "en": "AgentMemory for AGH: retrieve project decisions and cited evidence across AI agents through the AgentMemory standalone MCP server",
+        "zh-cn": "AgentMemory for AGH: retrieve project decisions and cited evidence across AI agents through the AgentMemory standalone MCP server"
+      },
+      "author": "Onetaway",
+      "homepage": "https://github.com/Onetaway/agh",
+      "repository": {
+        "url": "https://github.com/Onetaway/agh"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agh",
+          "mcp",
+          "mcp-server",
+          "agent",
+          "memory",
+          "agentmemory",
+          "persistent-memory",
+          "retrieval"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.9.37",
+          "publishTimestamp": 1797491383,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Onetaway/agh",
+            "commit": "e4cac76ea33480086035582a79fa8cb1a9a68e4a"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool"
           ]
         }
       ]

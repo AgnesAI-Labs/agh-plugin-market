@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -944,6 +963,48 @@
           },
           "provides": [
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@wxg-prc-cpg/browser-skill-agh-plugin",
+      "title": {
+        "en": "@wxg-prc-cpg/browser-skill-agh-plugin",
+        "zh-cn": "@wxg-prc-cpg/browser-skill-agh-plugin"
+      },
+      "description": {
+        "en": "BrowserSkill for Agnes Harness: registers the browser-skill agent skill and guides on-demand bsk CLI plus browser extension setup.",
+        "zh-cn": "BrowserSkill for Agnes Harness: registers the browser-skill agent skill and guides on-demand bsk CLI plus browser extension setup."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/browser-skill-agh-plugin",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/browser-skill-agh-plugin"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "browserskill",
+          "browser-automation"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.7.0",
+          "publishTimestamp": 1797516296,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/browser-skill-agh-plugin",
+            "commit": "9d0a28f2db438509d3faaae3e1e539ab8f7ed674"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
           ]
         }
       ]

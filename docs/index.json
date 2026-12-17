@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -944,6 +963,46 @@
           },
           "provides": [
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "learn-harness-engineering",
+      "title": {
+        "en": "learn-harness-engineering",
+        "zh-cn": "learn-harness-engineering"
+      },
+      "description": {
+        "en": "Harness engineering for coding agents: a skill plus audit and scaffold tools that keep AGENTS.md/CLAUDE.md, feature state, verification gates, scope and session handoff usable.",
+        "zh-cn": "Harness engineering for coding agents: a skill plus audit and scaffold tools that keep AGENTS.md/CLAUDE.md, feature state, verification gates, scope and session handoff usable."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/learn-harness-engineering",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/learn-harness-engineering"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797512827,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/learn-harness-engineering",
+            "commit": "f2a6ea0ac55dd90a417e702ae9c4b9fa31f35bae"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
           ]
         }
       ]

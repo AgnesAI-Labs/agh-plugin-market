@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -944,6 +963,52 @@
           },
           "provides": [
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "petdex",
+      "title": {
+        "en": "petdex",
+        "zh-cn": "petdex"
+      },
+      "description": {
+        "en": "在会话里按 Petdex 的方式找宠物、装宠物、发布宠物：给出确切命令与前提，说清限速、栅格校验与失败模式。 · Petdex catalog know-how for chat: find a pet, install it, publish your own, with the exact commands, prerequisites, rate limits and failure modes.",
+        "zh-cn": "在会话里按 Petdex 的方式找宠物、装宠物、发布宠物：给出确切命令与前提，说清限速、栅格校验与失败模式。 · Petdex catalog know-how for chat: find a pet, install it, publish your own, with the exact commands, prerequisites, rate limits and failure modes."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/petdex",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/petdex"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "petdex",
+          "pets",
+          "mascot",
+          "pixel-art",
+          "catalog",
+          "install"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.5.0",
+          "publishTimestamp": 1797528453,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/petdex",
+            "commit": "628c24df91e6e15f36725da2f3e639b753da9699"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
           ]
         }
       ]

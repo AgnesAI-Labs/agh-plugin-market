@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -944,6 +963,46 @@
           },
           "provides": [
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-desktop-client-ui",
+      "title": {
+        "en": "agh-desktop-client-ui",
+        "zh-cn": "agh-desktop-client-ui"
+      },
+      "description": {
+        "en": "Desktop repair knowledge for the harness: the repair-mode manual and six bilingual incident playbooks as one skill with bundled references.",
+        "zh-cn": "Desktop repair knowledge for the harness: the repair-mode manual and six bilingual incident playbooks as one skill with bundled references."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-desktop-client-ui",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-desktop-client-ui"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797513667,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-desktop-client-ui",
+            "commit": "63c24edce1e2849dfbf5081223960dee0fae2a5b"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
           ]
         }
       ]

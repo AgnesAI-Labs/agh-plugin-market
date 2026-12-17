@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -944,6 +963,51 @@
           },
           "provides": [
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dingtalk-message",
+      "title": {
+        "en": "dingtalk-message",
+        "zh-cn": "dingtalk-message"
+      },
+      "description": {
+        "en": "钉钉消息发送技能：Webhook 自定义机器人与企业内部机器人两种接入方式，覆盖文本、Markdown、链接、ActionCard、FeedCard 消息与单聊/群聊投递，附请求样例与错误码速查。",
+        "zh-cn": "钉钉消息发送技能：Webhook 自定义机器人与企业内部机器人两种接入方式，覆盖文本、Markdown、链接、ActionCard、FeedCard 消息与单聊/群聊投递，附请求样例与错误码速查。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/dingtalk-message",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/dingtalk-message"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "dingtalk",
+          "message",
+          "webhook",
+          "robot",
+          "notification"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.3.0",
+          "publishTimestamp": 1797531580,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/dingtalk-message",
+            "commit": "78939eb038908118d57b7203db13ad9b379d4bd6"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
           ]
         }
       ]

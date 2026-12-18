@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -944,6 +963,51 @@
           },
           "provides": [
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@minglink/agh-jailbreak-workflow",
+      "title": {
+        "en": "@minglink/agh-jailbreak-workflow",
+        "zh-cn": "@minglink/agh-jailbreak-workflow"
+      },
+      "description": {
+        "en": "一份技能说明：读懂、核对并校验本地工作流库里的可视化工作流图（步骤、资源、输入与连线），在动手执行前指出会阻塞的地方。",
+        "zh-cn": "一份技能说明：读懂、核对并校验本地工作流库里的可视化工作流图（步骤、资源、输入与连线），在动手执行前指出会阻塞的地方。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-jailbreak-workflow",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-jailbreak-workflow"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "workflow",
+          "visual-workflow",
+          "graph",
+          "validation",
+          "skill"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.4.0",
+          "publishTimestamp": 1797568912,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-jailbreak-workflow",
+            "commit": "30bfefd11b0101e7d457ea28152e7f5a49ab04ea"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
           ]
         }
       ]

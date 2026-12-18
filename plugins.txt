@@ -31,3 +31,5 @@ https://github.com/wblxr408/agh-video-editing-studio
 https://github.com/yuhe520521/agh-plugin-reactive-resume
 https://github.com/Bencibr/agh-plugin-bugx
 https://github.com/gulimaoxkxin/clipnote-browser-extension
+https://github.com/AgnesAI-Labs/agh-cost-meter
+# pin: https://github.com/AgnesAI-Labs/agh-cost-meter 1.9.120 314f883c4edb89661cd6f7f20c54f2760af8cfb0

@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -943,6 +962,54 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-tauri-model",
+      "title": {
+        "en": "agh-tauri-model",
+        "zh-cn": "agh-tauri-model"
+      },
+      "description": {
+        "en": "桌面端模型选择与参数配置插件（AGH 版）：读取模型能力预设与端点模型列表、读写 settings.yaml 中的模型命名空间，并在设置面板中编辑 provider 与模型列表。",
+        "zh-cn": "桌面端模型选择与参数配置插件（AGH 版）：读取模型能力预设与端点模型列表、读写 settings.yaml 中的模型命名空间，并在设置面板中编辑 provider 与模型列表。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-tauri-model",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-tauri-model"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agh",
+          "plugin",
+          "tauri",
+          "models",
+          "model-capabilities",
+          "vision"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797564975,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-tauri-model",
+            "commit": "6101785c867875e4d0ccb7368a54c17841673fb9"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
             "ui"
           ]
         }

@@ -31,3 +31,5 @@ https://github.com/wblxr408/agh-video-editing-studio
 https://github.com/yuhe520521/agh-plugin-reactive-resume
 https://github.com/Bencibr/agh-plugin-bugx
 https://github.com/gulimaoxkxin/clipnote-browser-extension
+https://github.com/AgnesAI-Labs/agh-model-router
+# pin: https://github.com/AgnesAI-Labs/agh-model-router 0.87.2 40b7c46328937ef7d41f3855d135d82c3cd0e6dc

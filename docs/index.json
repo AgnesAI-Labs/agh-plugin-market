@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -944,6 +963,54 @@
           },
           "provides": [
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@anionex/agh-vision-toolkit",
+      "title": {
+        "en": "@anionex/agh-vision-toolkit",
+        "zh-cn": "@anionex/agh-vision-toolkit"
+      },
+      "description": {
+        "en": "视觉工具集：图片问答、OCR、元素定位、UI 还原素材提取、像素对比、取色与 HTML 截图。",
+        "zh-cn": "视觉工具集：图片问答、OCR、元素定位、UI 还原素材提取、像素对比、取色与 HTML 截图。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-vision-toolkit",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-vision-toolkit"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "vision",
+          "ocr",
+          "grounding",
+          "ui-restoration",
+          "pixel-diff",
+          "screenshot"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.55",
+          "publishTimestamp": 1797622830,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-vision-toolkit",
+            "commit": "8acc20ac91f5521f0d39fd0d97059b7517ef8d35"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
           ]
         }
       ]

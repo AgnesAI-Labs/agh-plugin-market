@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -944,6 +963,46 @@
           },
           "provides": [
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-synapse",
+      "title": {
+        "en": "agh-synapse",
+        "zh-cn": "agh-synapse"
+      },
+      "description": {
+        "en": "会话地图（Synapse）的数据与接口契约随包技能：工作区/线程/分支图、会话事件投影、正文分页与跨进程存储锁。",
+        "zh-cn": "会话地图（Synapse）的数据与接口契约随包技能：工作区/线程/分支图、会话事件投影、正文分页与跨进程存储锁。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-synapse",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-synapse"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.5.13",
+          "publishTimestamp": 1797588184,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-synapse",
+            "commit": "c09cff2b60219705fa86eed42119caac7deb395c"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
           ]
         }
       ]

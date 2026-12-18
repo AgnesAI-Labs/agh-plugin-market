@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -944,6 +963,51 @@
           },
           "provides": [
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "deeptide",
+      "title": {
+        "en": "deeptide",
+        "zh-cn": "deeptide"
+      },
+      "description": {
+        "en": "DeepTide sample-derived coding skills for AGH: pixel art, premium visual style, HTML decks, roguelike and casual game systems, responsive canvas shells, coding-agent delivery, research briefs, and Publish/Remix playbooks.",
+        "zh-cn": "DeepTide sample-derived coding skills for AGH: pixel art, premium visual style, HTML decks, roguelike and casual game systems, responsive canvas shells, coding-agent delivery, research briefs, and Publish/Remix playbooks."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/deeptide",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/deeptide"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agent-skills",
+          "deeptide",
+          "pixel-art",
+          "game-dev",
+          "visual-design"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.11.8",
+          "publishTimestamp": 1797607599,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/deeptide",
+            "commit": "5c2703877befb01b6895726cbe06ec30605e0222"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
           ]
         }
       ]

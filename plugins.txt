@@ -31,3 +31,5 @@ https://github.com/wblxr408/agh-video-editing-studio
 https://github.com/yuhe520521/agh-plugin-reactive-resume
 https://github.com/Bencibr/agh-plugin-bugx
 https://github.com/gulimaoxkxin/clipnote-browser-extension
+https://github.com/AgnesAI-Labs/agh-tauri-model
+# pin: https://github.com/AgnesAI-Labs/agh-tauri-model 1.0.0 6101785c867875e4d0ccb7368a54c17841673fb9

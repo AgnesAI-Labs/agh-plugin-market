@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -944,6 +963,50 @@
           },
           "provides": [
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-cost-meter",
+      "title": {
+        "en": "agh-cost-meter",
+        "zh-cn": "agh-cost-meter"
+      },
+      "description": {
+        "en": "Session cost accounting for AGH: a bundled multi-vendor per-token price catalog with long-context tiers, estimation rules, and local ledger rollups, delivered as the cost-meter skill.",
+        "zh-cn": "Session cost accounting for AGH: a bundled multi-vendor per-token price catalog with long-context tiers, estimation rules, and local ledger rollups, delivered as the cost-meter skill."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-cost-meter",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-cost-meter"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "cost",
+          "billing",
+          "usage",
+          "pricing"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.9.120",
+          "publishTimestamp": 1797637389,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-cost-meter",
+            "commit": "314f883c4edb89661cd6f7f20c54f2760af8cfb0"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
           ]
         }
       ]

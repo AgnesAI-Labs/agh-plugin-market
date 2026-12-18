@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -944,6 +963,51 @@
           },
           "provides": [
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-campaign-memory",
+      "title": {
+        "en": "agh-campaign-memory",
+        "zh-cn": "agh-campaign-memory"
+      },
+      "description": {
+        "en": "战役记忆（campaign memory）：九模式的跨会话打法资产库——模型侧写/检索/全文/清单/删除七个记忆工具，按模式作用域跨会话沉淀；开场召回块（<agh-campaign-memory> 标记）给出本工作区高频记忆；FTS5 trigram 多词 OR 检索、bm25×30 天热度半衰混排、预览截断+全文按需读取、命中即计数；detect 30 天 / fingerprint 180 天时效与过期清理、同题刷新带回执、工作区超限冷淘汰归档。",
+        "zh-cn": "战役记忆（campaign memory）：九模式的跨会话打法资产库——模型侧写/检索/全文/清单/删除七个记忆工具，按模式作用域跨会话沉淀；开场召回块（<agh-campaign-memory> 标记）给出本工作区高频记忆；FTS5 trigram 多词 OR 检索、bm25×30 天热度半衰混排、预览截断+全文按需读取、命中即计数；detect 30 天 / fingerprint 180 天时效与过期清理、同题刷新带回执、工作区超限冷淘汰归档。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-campaign-memory",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-campaign-memory"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agh",
+          "campaign-memory",
+          "session-scoped",
+          "memory"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.2.0",
+          "publishTimestamp": 1797620388,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-campaign-memory",
+            "commit": "79a7ad81cb499b1db1e5a5c27ae25c75c0080b3e"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
           ]
         }
       ]

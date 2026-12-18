@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -944,6 +963,53 @@
           },
           "provides": [
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-mnemon-provider-byterover",
+      "title": {
+        "en": "agh-mnemon-provider-byterover",
+        "zh-cn": "agh-mnemon-provider-byterover"
+      },
+      "description": {
+        "en": "ByteRover 本地知识树适配插件（AGH 版）：通过 brv CLI 提供状态检查、知识查询与记忆归档。",
+        "zh-cn": "ByteRover 本地知识树适配插件（AGH 版）：通过 brv CLI 提供状态检查、知识查询与记忆归档。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-mnemon-provider-byterover",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-mnemon-provider-byterover"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agh",
+          "plugin",
+          "memory",
+          "knowledge-tree",
+          "byterover",
+          "brv"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.5.12",
+          "publishTimestamp": 1797591556,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-mnemon-provider-byterover",
+            "commit": "370178ce1599b36f639f7f6383dffdfb93bf61f3"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
           ]
         }
       ]

@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -944,6 +963,46 @@
           },
           "provides": [
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "helloagents",
+      "title": {
+        "en": "helloagents",
+        "zh-cn": "helloagents"
+      },
+      "description": {
+        "en": "HelloAGENTS 工作流技能包：为 AGH 提供 14 个按任务激活的质量技能、命令式工作流入口（ask/auto/plan/build/qa/prd/init/commit 等）与项目知识库规范。",
+        "zh-cn": "HelloAGENTS 工作流技能包：为 AGH 提供 14 个按任务激活的质量技能、命令式工作流入口（ask/auto/plan/build/qa/prd/init/commit 等）与项目知识库规范。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/helloagents",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/helloagents"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "3.1.9",
+          "publishTimestamp": 1797649879,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/helloagents",
+            "commit": "c261f8f327208030c3b9c02d626646f3e0995929"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
           ]
         }
       ]

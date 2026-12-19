@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -944,6 +963,51 @@
           },
           "provides": [
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@michengai/agh-skills-manager",
+      "title": {
+        "en": "@michengai/agh-skills-manager",
+        "zh-cn": "@michengai/agh-skills-manager"
+      },
+      "description": {
+        "en": "Skills manager for AGH — inventory, categorise, discover, install, update, back up and safely remove local agent skills without touching third-party files",
+        "zh-cn": "Skills manager for AGH — inventory, categorise, discover, install, update, back up and safely remove local agent skills without touching third-party files"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-skills-manager",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-skills-manager"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "skills",
+          "skill-manager",
+          "agent-skills",
+          "workspace"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.5.19",
+          "publishTimestamp": 1797655165,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-skills-manager",
+            "commit": "6eb262e472ef9b30210b8a8113aaf0d00889ea4b"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
           ]
         }
       ]

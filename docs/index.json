@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -944,6 +963,52 @@
           },
           "provides": [
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-at-file",
+      "title": {
+        "en": "agh-at-file",
+        "zh-cn": "agh-at-file"
+      },
+      "description": {
+        "en": "工作区 @ 路径引用：按名/按路径片段检索工作区路径，并把已输入的 @path 标记为只含路径与类型的引用，从不读取文件内容。",
+        "zh-cn": "工作区 @ 路径引用：按名/按路径片段检索工作区路径，并把已输入的 @path 标记为只含路径与类型的引用，从不读取文件内容。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-at-file",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-at-file"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "workspace",
+          "path-index",
+          "mentions",
+          "references"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.7.0",
+          "publishTimestamp": 1797698379,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-at-file",
+            "commit": "9f6a1067bf0b6c12929ba4adea4a57d9bff9d72d"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
           ]
         }
       ]

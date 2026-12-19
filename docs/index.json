@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -944,6 +963,50 @@
           },
           "provides": [
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@aerovato/operator-claude-code",
+      "title": {
+        "en": "@aerovato/operator-claude-code",
+        "zh-cn": "@aerovato/operator-claude-code"
+      },
+      "description": {
+        "en": "Operator Memory for AGH: durable project and user memory rendered from operator-helper for agent-driven development.",
+        "zh-cn": "Operator Memory for AGH: durable project and user memory rendered from operator-helper for agent-driven development."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/operator-claude-code",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/operator-claude-code"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "operator-memory",
+          "memory",
+          "agent-memory"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.0",
+          "publishTimestamp": 1797711364,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/operator-claude-code",
+            "commit": "7d25d54b6b9ad3c3a121522556452ecb1c36b436"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
           ]
         }
       ]

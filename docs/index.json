@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -944,6 +963,52 @@
           },
           "provides": [
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-pentest",
+      "title": {
+        "en": "agh-pentest",
+        "zh-cn": "agh-pentest"
+      },
+      "description": {
+        "en": "渗透测试模式：目标 → 决策 → 执行闭环。用可持久化的目标/意图/事实/漏洞/资产记录承载探索链路，并提供状态、图谱与报告工具。",
+        "zh-cn": "渗透测试模式：目标 → 决策 → 执行闭环。用可持久化的目标/意图/事实/漏洞/资产记录承载探索链路，并提供状态、图谱与报告工具。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-pentest",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-pentest"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "pentest",
+          "security",
+          "exploration-graph",
+          "report"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0-rc.5",
+          "publishTimestamp": 1797685534,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-pentest",
+            "commit": "9de33b9591ddca5badfb8b60c564914ef4ed8f71"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
           ]
         }
       ]

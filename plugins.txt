@@ -31,3 +31,5 @@ https://github.com/wblxr408/agh-video-editing-studio
 https://github.com/yuhe520521/agh-plugin-reactive-resume
 https://github.com/Bencibr/agh-plugin-bugx
 https://github.com/gulimaoxkxin/clipnote-browser-extension
+https://github.com/AgnesAI-Labs/pi-working-activity
+# pin: https://github.com/AgnesAI-Labs/pi-working-activity 1.10.0 74f77ccb628ec9bc3e443c595df365d67660d1a0

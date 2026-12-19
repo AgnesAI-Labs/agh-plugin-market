@@ -31,3 +31,5 @@ https://github.com/wblxr408/agh-video-editing-studio
 https://github.com/yuhe520521/agh-plugin-reactive-resume
 https://github.com/Bencibr/agh-plugin-bugx
 https://github.com/gulimaoxkxin/clipnote-browser-extension
+https://github.com/AgnesAI-Labs/managed-agents
+# pin: https://github.com/AgnesAI-Labs/managed-agents 0.3.8 a600edf785c012d43ae69465bb101082e0a4a697

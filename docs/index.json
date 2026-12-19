@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -944,6 +963,51 @@
           },
           "provides": [
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-reverse-skill",
+      "title": {
+        "en": "agh-reverse-skill",
+        "zh-cn": "agh-reverse-skill"
+      },
+      "description": {
+        "en": "Complete reverse-skill (88 bundled skills) for AGH — authorized reverse engineering, pentesting and security research skill pack.",
+        "zh-cn": "Complete reverse-skill (88 bundled skills) for AGH — authorized reverse engineering, pentesting and security research skill pack."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-reverse-skill",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-reverse-skill"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "reverse-engineering",
+          "pentest",
+          "security-research",
+          "ctf",
+          "skill"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.2.2",
+          "publishTimestamp": 1797674879,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-reverse-skill",
+            "commit": "5f2b0f0a3307a66682267434da2c69be5de50f39"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
           ]
         }
       ]

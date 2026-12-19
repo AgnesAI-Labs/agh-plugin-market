@@ -120,5 +120,6 @@
 | [Reactive Resume](https://github.com/yuhe520521/agh-plugin-reactive-resume) | `@yuhe520521/reactive-resume` | `0.2.0` |
 | [BugX 自主代码审查](https://github.com/Bencibr/agh-plugin-bugx) | `@bencibr/bugx` | `0.1.4` |
 | [ClipNote 随手记](https://github.com/gulimaoxkxin/clipnote-browser-extension) | `@gulimaoxkxin/clipnote` | `1.1.5` |
+| [pi&#45;working&#45;activity](https://github.com/AgnesAI-Labs/pi-working-activity) | `pi-working-activity` | `1.10.0` |
 
 <!-- market-catalog:end -->

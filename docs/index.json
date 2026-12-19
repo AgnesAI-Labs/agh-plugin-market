@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -944,6 +963,51 @@
           },
           "provides": [
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pi-working-activity",
+      "title": {
+        "en": "pi-working-activity",
+        "zh-cn": "pi-working-activity"
+      },
+      "description": {
+        "en": "Live working line for AGH agents: playful bilingual phrases, running tool and elapsed time, a compact context/todo/job HUD, frame presets and persisted settings.",
+        "zh-cn": "Live working line for AGH agents: playful bilingual phrases, running tool and elapsed time, a compact context/todo/job HUD, frame presets and persisted settings."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/pi-working-activity",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/pi-working-activity"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "working-indicator",
+          "status-line",
+          "activity",
+          "spinner"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.10.0",
+          "publishTimestamp": 1797681812,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/pi-working-activity",
+            "commit": "74f77ccb628ec9bc3e443c595df365d67660d1a0"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
           ]
         }
       ]

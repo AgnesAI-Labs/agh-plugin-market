@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -944,6 +963,52 @@
           },
           "provides": [
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "managed-agents",
+      "title": {
+        "en": "managed-agents",
+        "zh-cn": "managed-agents"
+      },
+      "description": {
+        "en": "AGH 社区插件：把 managed-agents（SandBase Harness）自托管运行时的 MCP 桥接入 AGH，并提供只读的连通性自检工具。",
+        "zh-cn": "AGH 社区插件：把 managed-agents（SandBase Harness）自托管运行时的 MCP 桥接入 AGH，并提供只读的连通性自检工具。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/managed-agents",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/managed-agents"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "mcp",
+          "model-context-protocol",
+          "agent-runtime",
+          "self-hosted",
+          "sessions"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.3.8",
+          "publishTimestamp": 1797674194,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/managed-agents",
+            "commit": "a600edf785c012d43ae69465bb101082e0a4a697"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool"
           ]
         }
       ]

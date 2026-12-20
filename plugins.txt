@@ -31,3 +31,5 @@ https://github.com/wblxr408/agh-video-editing-studio
 https://github.com/yuhe520521/agh-plugin-reactive-resume
 https://github.com/Bencibr/agh-plugin-bugx
 https://github.com/gulimaoxkxin/clipnote-browser-extension
+https://github.com/AgnesAI-Labs/agh-live-compact
+# pin: https://github.com/AgnesAI-Labs/agh-live-compact 1.1.22 a43933d7602b2404466c368661e70e37d5aa0bc9

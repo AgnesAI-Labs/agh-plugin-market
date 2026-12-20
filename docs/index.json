@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -944,6 +963,50 @@
           },
           "provides": [
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-live-compact",
+      "title": {
+        "en": "agh-live-compact",
+        "zh-cn": "agh-live-compact"
+      },
+      "description": {
+        "en": "In-place, prefix-preserving shrinking of long tool output in the AGH harness. Back up first, replace one arriving result, never rewrite the cached prefix.",
+        "zh-cn": "In-place, prefix-preserving shrinking of long tool output in the AGH harness. Back up first, replace one arriving result, never rewrite the cached prefix."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-live-compact",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-live-compact"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "compaction",
+          "context",
+          "tool-output"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.1.22",
+          "publishTimestamp": 1797757580,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-live-compact",
+            "commit": "a43933d7602b2404466c368661e70e37d5aa0bc9"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
           ]
         }
       ]

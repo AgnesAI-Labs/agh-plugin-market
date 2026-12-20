@@ -31,3 +31,5 @@ https://github.com/wblxr408/agh-video-editing-studio
 https://github.com/yuhe520521/agh-plugin-reactive-resume
 https://github.com/Bencibr/agh-plugin-bugx
 https://github.com/gulimaoxkxin/clipnote-browser-extension
+https://github.com/AgnesAI-Labs/bloomtutor-dsh
+# pin: https://github.com/AgnesAI-Labs/bloomtutor-dsh 0.1.0 a919c2ee78992481cbb4fdf3206db946a4a3ee2f

@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -944,6 +963,52 @@
           },
           "provides": [
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@michengai/agh-archive-manager",
+      "title": {
+        "en": "@michengai/agh-archive-manager",
+        "zh-cn": "@michengai/agh-archive-manager"
+      },
+      "description": {
+        "en": "会话归档管理器：把不活跃的会话存档、恢复、收藏、检索与永久删除，并诊断损坏的会话日志（JSONL 存储根由 root 参数或 AGH_ARCHIVE_MANAGER_ROOT 指定）。",
+        "zh-cn": "会话归档管理器：把不活跃的会话存档、恢复、收藏、检索与永久删除，并诊断损坏的会话日志（JSONL 存储根由 root 参数或 AGH_ARCHIVE_MANAGER_ROOT 指定）。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-archive-manager",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-archive-manager"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agh",
+          "archive",
+          "session-management",
+          "favorites",
+          "diagnose"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.10.3",
+          "publishTimestamp": 1797736682,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-archive-manager",
+            "commit": "3490369a749f1f681cdbf4ace00dbb548d496c7d"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
           ]
         }
       ]

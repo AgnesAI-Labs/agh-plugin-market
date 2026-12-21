@@ -121,5 +121,6 @@ Do not add or change `engines.agh` in a type-maintenance PR. Missing or invalid 
 | [BugX Autonomous Code Review](https://github.com/Bencibr/agh-plugin-bugx) | `@bencibr/bugx` | `0.1.4` |
 | [ClipNote](https://github.com/gulimaoxkxin/clipnote-browser-extension) | `@gulimaoxkxin/clipnote` | `1.1.5` |
 | [AGH Post&#45;training](https://github.com/AgnesAI-Labs/agh-app-posttrain) | `@agh/posttrain-plugin` | `0.23.33` |
+| [perfect&#45;web&#45;clone](https://github.com/AgnesAI-Labs/perfect-web-clone) | `perfect-web-clone` | `3.0.0` |
 
 <!-- market-catalog:end -->

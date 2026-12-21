@@ -32,3 +32,5 @@ https://github.com/yuhe520521/agh-plugin-reactive-resume
 https://github.com/Bencibr/agh-plugin-bugx
 https://github.com/gulimaoxkxin/clipnote-browser-extension
 https://github.com/AgnesAI-Labs/agh-app-posttrain
+https://github.com/AgnesAI-Labs/polaris-plugin-hello
+# pin: https://github.com/AgnesAI-Labs/polaris-plugin-hello 0.1.0 bd22e2ff00c515756feff3dcf91c4144c024fc5a

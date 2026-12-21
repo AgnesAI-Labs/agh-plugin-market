@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -987,7 +1006,60 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "polaris-plugin-hello",
+      "title": {
+        "en": "polaris-plugin-hello",
+        "zh-cn": "polaris-plugin-hello"
+      },
+      "description": {
+        "en": "Minimal hello panel plugin for AGH, ported from the Polaris seed template: one configurable greeting exposed as read-only tools, two query services and a short usage skill.",
+        "zh-cn": "Minimal hello panel plugin for AGH, ported from the Polaris seed template: one configurable greeting exposed as read-only tools, two query services and a short usage skill."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/polaris-plugin-hello",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/polaris-plugin-hello"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "hello",
+          "panel",
+          "template",
+          "seed-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797893548,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/polaris-plugin-hello",
+            "commit": "bd22e2ff00c515756feff3dcf91c4144c024fc5a"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "service",
+            "skills"
+          ]
         }
       ]
     }

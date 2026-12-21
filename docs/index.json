@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -987,7 +1006,58 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agentero-library",
+      "title": {
+        "en": "agentero-library",
+        "zh-cn": "agentero-library"
+      },
+      "description": {
+        "en": "Agentero papers library for AGH: one bundled skill that drives the Agentero library API (papers, folders, tags, trash, export, graph, translation) with explicit workspace headers.",
+        "zh-cn": "Agentero papers library for AGH: one bundled skill that drives the Agentero library API (papers, folders, tags, trash, export, graph, translation) with explicit workspace headers."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agentero-library",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agentero-library"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agentero",
+          "library",
+          "papers",
+          "bibliography",
+          "skill"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.3.0",
+          "publishTimestamp": 1797876060,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agentero-library",
+            "commit": "cfc5c1f806a4674fcec66e3385a484ac2123413a"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
         }
       ]
     }

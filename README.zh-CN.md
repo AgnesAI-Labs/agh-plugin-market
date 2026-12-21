@@ -121,5 +121,6 @@
 | [BugX 自主代码审查](https://github.com/Bencibr/agh-plugin-bugx) | `@bencibr/bugx` | `0.1.4` |
 | [ClipNote 随手记](https://github.com/gulimaoxkxin/clipnote-browser-extension) | `@gulimaoxkxin/clipnote` | `1.1.5` |
 | [AGH 后训练](https://github.com/AgnesAI-Labs/agh-app-posttrain) | `@agh/posttrain-plugin` | `0.23.33` |
+| [&#64;taxueseek&#47;argo&#45;dsh](https://github.com/AgnesAI-Labs/argo-dsh) | `@taxueseek/argo-dsh` | `2.30.0` |
 
 <!-- market-catalog:end -->

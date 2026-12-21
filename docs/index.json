@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -987,7 +1006,59 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@michengai/agh-agency-agents",
+      "title": {
+        "en": "@michengai/agh-agency-agents",
+        "zh-cn": "@michengai/agh-agency-agents"
+      },
+      "description": {
+        "en": "Agency experts for Agnes Harness — 331 summonable domain experts (22 divisions) and 5 expert teams, with enable/disable gating, a create-with-AI authoring flow, per-team coordinator prompts and zh/en/es/pt locales, exposed as tools plus one summon workflow skill.",
+        "zh-cn": "Agency experts for Agnes Harness — 331 summonable domain experts (22 divisions) and 5 expert teams, with enable/disable gating, a create-with-AI authoring flow, per-team coordinator prompts and zh/en/es/pt locales, exposed as tools plus one summon workflow skill."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-agency-agents",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-agency-agents"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agency-agents",
+          "subagents",
+          "experts",
+          "teams",
+          "multi-agent"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.6.1",
+          "publishTimestamp": 1797864792,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-agency-agents",
+            "commit": "d58ddcc0fa51a81941c70d9deed6e6f038848b08"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
         }
       ]
     }

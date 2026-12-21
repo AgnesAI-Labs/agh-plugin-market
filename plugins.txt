@@ -32,3 +32,5 @@ https://github.com/yuhe520521/agh-plugin-reactive-resume
 https://github.com/Bencibr/agh-plugin-bugx
 https://github.com/gulimaoxkxin/clipnote-browser-extension
 https://github.com/AgnesAI-Labs/agh-app-posttrain
+https://github.com/AgnesAI-Labs/agh-oil-ui
+# pin: https://github.com/AgnesAI-Labs/agh-oil-ui 0.4.22-dev.0 7d71d0d3951d5e2f46c7f5313d5c8a07a45f8ec0

@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -987,7 +1006,60 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-token-monitor",
+      "title": {
+        "en": "agh-token-monitor",
+        "zh-cn": "agh-token-monitor"
+      },
+      "description": {
+        "en": "Token usage, cost and budget monitoring for Agnes sessions: automatic usage capture, per-model billing rules with peak/off-peak periods and tiers, a balance ledger and budget alerts.",
+        "zh-cn": "Token usage, cost and budget monitoring for Agnes sessions: automatic usage capture, per-model billing rules with peak/off-peak periods and tiers, a balance ledger and budget alerts."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-token-monitor",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-token-monitor"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "token",
+          "usage",
+          "billing",
+          "budget",
+          "cost"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797889885,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-token-monitor",
+            "commit": "6ba0d535f7b15b98147b40b10dd3b1667774e326"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "ui"
+          ]
         }
       ]
     }

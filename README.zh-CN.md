@@ -121,5 +121,6 @@
 | [BugX 自主代码审查](https://github.com/Bencibr/agh-plugin-bugx) | `@bencibr/bugx` | `0.1.4` |
 | [ClipNote 随手记](https://github.com/gulimaoxkxin/clipnote-browser-extension) | `@gulimaoxkxin/clipnote` | `1.1.5` |
 | [AGH 后训练](https://github.com/AgnesAI-Labs/agh-app-posttrain) | `@agh/posttrain-plugin` | `0.23.33` |
+| [agh&#45;token&#45;monitor](https://github.com/AgnesAI-Labs/agh-token-monitor) | `agh-token-monitor` | `0.1.0` |
 
 <!-- market-catalog:end -->

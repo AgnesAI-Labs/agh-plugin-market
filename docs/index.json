@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -987,7 +1006,59 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "perfect-web-clone",
+      "title": {
+        "en": "perfect-web-clone",
+        "zh-cn": "perfect-web-clone"
+      },
+      "description": {
+        "en": "Pixel-perfect clones of any webpage. Paste a URL, get a measured Vite + React replica.",
+        "zh-cn": "Pixel-perfect clones of any webpage. Paste a URL, get a measured Vite + React replica."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/perfect-web-clone",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/perfect-web-clone"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "pixel-perfect",
+          "web-clone",
+          "react",
+          "vite"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "3.0.0",
+          "publishTimestamp": 1797880363,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/perfect-web-clone",
+            "commit": "7d6acb1b1b4a43c4e7ebb0542f54ce576f5d53f1"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
         }
       ]
     }

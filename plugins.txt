@@ -32,3 +32,5 @@ https://github.com/yuhe520521/agh-plugin-reactive-resume
 https://github.com/Bencibr/agh-plugin-bugx
 https://github.com/gulimaoxkxin/clipnote-browser-extension
 https://github.com/AgnesAI-Labs/agh-app-posttrain
+https://github.com/AgnesAI-Labs/argo-dsh
+# pin: https://github.com/AgnesAI-Labs/argo-dsh 2.30.0 8ec61a2b49bae9e2a9eef3540f6c1ec018638991

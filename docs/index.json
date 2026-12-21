@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -987,7 +1006,53 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-skill-mcp-panel",
+      "title": {
+        "en": "agh-skill-mcp-panel",
+        "zh-cn": "agh-skill-mcp-panel"
+      },
+      "description": {
+        "en": "Operating procedure pack for inspecting workspace Skills and connecting MCP servers through reviewed host proposals.",
+        "zh-cn": "Operating procedure pack for inspecting workspace Skills and connecting MCP servers through reviewed host proposals."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-skill-mcp-panel",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-skill-mcp-panel"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "2.4.3",
+          "publishTimestamp": 1797875125,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-skill-mcp-panel",
+            "commit": "1aa58e553f69eeba543c1381d001e9727e6a6519"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
         }
       ]
     }

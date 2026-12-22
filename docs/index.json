@@ -1824,6 +1824,49 @@
           ]
         }
       ]
+    },
+    {
+      "name": "@wxg-prc-cpg/browser-skill-plugin",
+      "title": {
+        "en": "@wxg-prc-cpg/browser-skill-plugin",
+        "zh-cn": "@wxg-prc-cpg/browser-skill-plugin"
+      },
+      "description": {
+        "en": "Bundles the BrowserSkill browser-automation skill (bsk CLI) as an AGH plugin, with PATH healing and setup guidance",
+        "zh-cn": "Bundles the BrowserSkill browser-automation skill (bsk CLI) as an AGH plugin, with PATH healing and setup guidance"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/browser-skill-plugin",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/browser-skill-plugin"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "browserskill",
+          "browser-automation",
+          "skill"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.7.1",
+          "publishTimestamp": 1797940018,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/browser-skill-plugin",
+            "commit": "907da114a37ba9b0a6883d11e98838820b728388"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
     }
   ]
 }

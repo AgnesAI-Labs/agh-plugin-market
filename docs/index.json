@@ -1806,12 +1806,12 @@
       },
       "versions": [
         {
-          "version": "1.3.4",
-          "publishTimestamp": 1797931440,
+          "version": "1.3.5",
+          "publishTimestamp": 1797933570,
           "source": {
             "type": "git",
             "url": "https://github.com/wufangyong12138/agh-eval-plugin",
-            "commit": "f08d4b2e0b5eb6a3fbb50d4a9121762500c33408"
+            "commit": "c5e5c92d4dbbd6d73e4135ac8efa4e96e2e89126"
           },
           "engines": {
             "agh": ">=0.1.0 <1.0.0"

@@ -968,6 +968,101 @@
       ]
     },
     {
+      "name": "@agh/posttrain-plugin",
+      "title": {
+        "en": "AGH Post-training",
+        "zh-cn": "AGH 后训练"
+      },
+      "description": {
+        "en": "Fine-tune models on your data, deploy them for inference, and compare evaluation results. Ask an agent to track jobs and analyze logs.",
+        "zh-cn": "用自己的数据微调模型，部署推理服务并对比评测结果。你也可以让 Agent 跟踪任务进度、分析日志。"
+      },
+      "author": "AgnesAI Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-app-posttrain",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-app-posttrain"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-harness",
+          "post-training",
+          "fine-tuning",
+          "evaluation",
+          "deployment"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.23.33",
+          "publishTimestamp": 1797848222,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-app-posttrain",
+            "commit": "51f7d9b2048256041e51bfc5d5a21ee6c13b44a9"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@tencentcloud/tmeet",
+      "title": {
+        "en": "@tencentcloud/tmeet",
+        "zh-cn": "@tencentcloud/tmeet"
+      },
+      "description": {
+        "en": "腾讯会议 CLI 接入：把 tmeet 的会议、录制、报告、会中控制与事件命令按只读/写入两档注册为 AGH 工具，并随包分发上游场景手册与命令参考技能。",
+        "zh-cn": "腾讯会议 CLI 接入：把 tmeet 的会议、录制、报告、会中控制与事件命令按只读/写入两档注册为 AGH 工具，并随包分发上游场景手册与命令参考技能。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/tmeet",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/tmeet"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "tencent-meeting",
+          "tmeet",
+          "meeting",
+          "cli"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.1.5",
+          "publishTimestamp": 1797910651,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/tmeet",
+            "commit": "216d826f81ae81e3a5897c27992e1a49b547b230"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
       "name": "bloomtutor-dsh",
       "title": {
         "en": "bloomtutor-dsh",

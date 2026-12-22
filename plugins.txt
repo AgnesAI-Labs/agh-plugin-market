@@ -32,3 +32,5 @@ https://github.com/yuhe520521/agh-plugin-reactive-resume
 https://github.com/Bencibr/agh-plugin-bugx
 https://github.com/gulimaoxkxin/clipnote-browser-extension
 https://github.com/AgnesAI-Labs/agh-app-posttrain
+https://github.com/AgnesAI-Labs/agh-skill-mcp-panel
+# pin: https://github.com/AgnesAI-Labs/agh-skill-mcp-panel 2.4.3 1aa58e553f69eeba543c1381d001e9727e6a6519

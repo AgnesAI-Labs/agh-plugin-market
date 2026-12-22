@@ -121,5 +121,6 @@
 | [BugX 自主代码审查](https://github.com/Bencibr/agh-plugin-bugx) | `@bencibr/bugx` | `0.1.4` |
 | [ClipNote 随手记](https://github.com/gulimaoxkxin/clipnote-browser-extension) | `@gulimaoxkxin/clipnote` | `1.1.5` |
 | [AGH 后训练](https://github.com/AgnesAI-Labs/agh-app-posttrain) | `@agh/posttrain-plugin` | `0.23.33` |
+| [agh&#45;oil&#45;ui](https://github.com/AgnesAI-Labs/agh-oil-ui) | `agh-oil-ui` | `0.4.22-dev.0` |
 
 <!-- market-catalog:end -->

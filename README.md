@@ -122,6 +122,8 @@ Do not add or change `engines.agh` in a type-maintenance PR. Missing or invalid 
 | [ClipNote](https://github.com/gulimaoxkxin/clipnote-browser-extension) | `@gulimaoxkxin/clipnote` | `1.1.5` |
 | [AGH Post&#45;training](https://github.com/AgnesAI-Labs/agh-app-posttrain) | `@agh/posttrain-plugin` | `0.23.33` |
 | [&#64;tencentcloud&#47;tmeet](https://github.com/AgnesAI-Labs/tmeet) | `@tencentcloud/tmeet` | `1.1.5` |
+| [&#64;mnemon&#45;dev&#47;agh&#45;mnemon](https://github.com/AgnesAI-Labs/agh-mnemon) | `@mnemon-dev/agh-mnemon` | `0.1.0` |
+| [&#64;anysearch&#47;anysearch&#45;dsh](https://github.com/AgnesAI-Labs/anysearch-dsh) | `@anysearch/anysearch-dsh` | `0.2.0` |
 | [&#64;open&#45;pets&#47;agent&#45;events](https://github.com/AgnesAI-Labs/agent-events) | `@open-pets/agent-events` | `5.0.0` |
 
 <!-- market-catalog:end -->

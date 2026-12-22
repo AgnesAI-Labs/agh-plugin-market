@@ -126,5 +126,6 @@
 | [&#64;anysearch&#47;anysearch&#45;dsh](https://github.com/AgnesAI-Labs/anysearch-dsh) | `@anysearch/anysearch-dsh` | `0.2.0` |
 | [&#64;open&#45;pets&#47;agent&#45;events](https://github.com/AgnesAI-Labs/agent-events) | `@open-pets/agent-events` | `5.0.0` |
 | [bloomtutor&#45;dsh](https://github.com/AgnesAI-Labs/bloomtutor-dsh) | `bloomtutor-dsh` | `0.1.0` |
+| [huashu&#45;excel](https://github.com/AgnesAI-Labs/huashu-excel) | `huashu-excel` | `1.1.0` |
 
 <!-- market-catalog:end -->

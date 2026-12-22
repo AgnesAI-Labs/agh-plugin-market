@@ -42,3 +42,5 @@ https://github.com/AgnesAI-Labs/agent-events
 # pin: https://github.com/AgnesAI-Labs/agent-events 5.0.0 d7dcbf7f9ace74fdfc86508d8daf06217f528cd1
 https://github.com/AgnesAI-Labs/bloomtutor-dsh
 # pin: https://github.com/AgnesAI-Labs/bloomtutor-dsh 0.1.0 a919c2ee78992481cbb4fdf3206db946a4a3ee2f
+https://github.com/AgnesAI-Labs/huashu-excel
+# pin: https://github.com/AgnesAI-Labs/huashu-excel 1.1.0 63fce9fb0c14cb92e270367d1fd8c20d10b4c241

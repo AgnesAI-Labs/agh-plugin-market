@@ -1243,6 +1243,50 @@
           ]
         }
       ]
+    },
+    {
+      "name": "huashu-excel",
+      "title": {
+        "en": "huashu-excel",
+        "zh-cn": "huashu-excel"
+      },
+      "description": {
+        "en": "花叔数据分析大师：体检脏表、清洗、定口径、算指标、对账、出报告，让算出来的数字经得起追问。",
+        "zh-cn": "花叔数据分析大师：体检脏表、清洗、定口径、算指标、对账、出报告，让算出来的数字经得起追问。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/huashu-excel",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/huashu-excel"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "data-analysis",
+          "excel",
+          "xlsx",
+          "skill"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.1.0",
+          "publishTimestamp": 1797730930,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/huashu-excel",
+            "commit": "63fce9fb0c14cb92e270367d1fd8c20d10b4c241"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
     }
   ]
 }

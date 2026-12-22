@@ -32,3 +32,5 @@ https://github.com/yuhe520521/agh-plugin-reactive-resume
 https://github.com/Bencibr/agh-plugin-bugx
 https://github.com/gulimaoxkxin/clipnote-browser-extension
 https://github.com/AgnesAI-Labs/agh-app-posttrain
+https://github.com/AgnesAI-Labs/agentero-library
+# pin: https://github.com/AgnesAI-Labs/agentero-library 0.3.0 cfc5c1f806a4674fcec66e3385a484ac2123413a

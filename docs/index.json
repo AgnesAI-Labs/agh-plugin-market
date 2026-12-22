@@ -1107,6 +1107,50 @@
           ]
         }
       ]
+    },
+    {
+      "name": "@anysearch/anysearch-dsh",
+      "title": {
+        "en": "@anysearch/anysearch-dsh",
+        "zh-cn": "@anysearch/anysearch-dsh"
+      },
+      "description": {
+        "en": "AnySearch web search, vertical search, batch search, and cleaned URL extraction as AGH read-only tools",
+        "zh-cn": "AnySearch web search, vertical search, batch search, and cleaned URL extraction as AGH read-only tools"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/anysearch-dsh",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/anysearch-dsh"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "anysearch",
+          "agh",
+          "web-search",
+          "web-fetch"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1797651587,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/anysearch-dsh",
+            "commit": "8c8e255cf9261637d0d30087326129d5ee89c4ab"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool"
+          ]
+        }
+      ]
     }
   ]
 }

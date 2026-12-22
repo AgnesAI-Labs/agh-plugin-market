@@ -1287,6 +1287,51 @@
           ]
         }
       ]
+    },
+    {
+      "name": "de-anthropocentric-research-engine",
+      "title": {
+        "en": "de-anthropocentric-research-engine",
+        "zh-cn": "de-anthropocentric-research-engine"
+      },
+      "description": {
+        "en": "De-anthropocentric Research Engine v4 — a 271-node research skill graph for AGH, covering research tactics, auditing, hypothesis generation, and evidence protocols.",
+        "zh-cn": "De-anthropocentric Research Engine v4 — a 271-node research skill graph for AGH, covering research tactics, auditing, hypothesis generation, and evidence protocols."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/de-anthropocentric-research-engine",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/de-anthropocentric-research-engine"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "research",
+          "reasoning",
+          "hypothesis",
+          "evidence",
+          "skill"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "4.0.1",
+          "publishTimestamp": 1797709259,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/de-anthropocentric-research-engine",
+            "commit": "db7c234e3fbff27796a29c2a37976013a6f4048a"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
     }
   ]
 }

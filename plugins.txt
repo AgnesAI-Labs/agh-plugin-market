@@ -52,3 +52,5 @@ https://github.com/yuhe520521/agh-connect-workbuddy
 https://github.com/yuzigewmy/agh-plugin-wecom
 https://github.com/AgnesAI-Labs/distilly
 # pin: https://github.com/AgnesAI-Labs/distilly 1.0.0 3682f670af20e44f935c7494b0692d244a34e564
+https://github.com/AgnesAI-Labs/browser-skill-agh-plugin
+# pin: https://github.com/AgnesAI-Labs/browser-skill-agh-plugin 0.7.0 9d0a28f2db438509d3faaae3e1e539ab8f7ed674

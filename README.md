@@ -130,5 +130,6 @@ Do not add or change `engines.agh` in a type-maintenance PR. Missing or invalid 
 | [de&#45;anthropocentric&#45;research&#45;engine](https://github.com/AgnesAI-Labs/de-anthropocentric-research-engine) | `de-anthropocentric-research-engine` | `4.0.1` |
 | [Agnes Desktop Pet](https://github.com/wblxr408/agh-desktop-pet) | `@wblxr408/desktop-pet` | `0.1.3` |
 | [&#64;leozhang325&#47;ddtcorex&#45;maestro&#45;skills](https://github.com/leozhang325/agh-ddtcorex-maestro-skills) | `@leozhang325/ddtcorex-maestro-skills` | `5.2.0` |
+| [&#64;yuhe520521&#47;connect&#45;workbuddy](https://github.com/yuhe520521/agh-connect-workbuddy) | `@yuhe520521/connect-workbuddy` | `1.0.0` |
 
 <!-- market-catalog:end -->

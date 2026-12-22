@@ -7,9 +7,9 @@ https://github.com/AgnesAI-Labs/agh-app-pharma-gmp
 # pin: https://github.com/AgnesAI-Labs/agh-app-pharma-gmp 1.2.6 948aaf1ef760447c876e202b5a77e0b63151b625
 https://github.com/AgnesAI-Labs/agh-app-aerospace-quality
 # pin: https://github.com/AgnesAI-Labs/agh-app-aerospace-quality 1.1.5 95603365b3f40a01a79a528067dabf63a446ae06
-https://github.com/lzc970718/agh-plugin-dingtalk
-https://github.com/lzc970718/agh-plugin-feishu
-https://github.com/lzc970718/agh-plugin-wechat
+https://github.com/yuzigewmy/agh-plugin-dingtalk
+https://github.com/yuzigewmy/agh-plugin-feishu
+https://github.com/yuzigewmy/agh-plugin-wechat
 https://github.com/wblxr408/agh-engineering-memory
 https://github.com/wblxr408/agh-plugin-startup-animation
 https://github.com/wblxr408/agh-plugin-knowledge-graph
@@ -31,5 +31,34 @@ https://github.com/wblxr408/agh-video-editing-studio
 https://github.com/yuhe520521/agh-plugin-reactive-resume
 https://github.com/Bencibr/agh-plugin-bugx
 https://github.com/gulimaoxkxin/clipnote-browser-extension
+https://github.com/AgnesAI-Labs/agh-app-posttrain
+https://github.com/AgnesAI-Labs/tmeet
+# pin: https://github.com/AgnesAI-Labs/tmeet 1.1.5 216d826f81ae81e3a5897c27992e1a49b547b230
+https://github.com/AgnesAI-Labs/agh-mnemon
+# pin: https://github.com/AgnesAI-Labs/agh-mnemon 0.1.0 0c46c9bc1424569595e7dde0e77b121b70c03a3f
+https://github.com/AgnesAI-Labs/anysearch-dsh
+# pin: https://github.com/AgnesAI-Labs/anysearch-dsh 0.2.0 8c8e255cf9261637d0d30087326129d5ee89c4ab
+https://github.com/AgnesAI-Labs/agent-events
+# pin: https://github.com/AgnesAI-Labs/agent-events 5.0.0 d7dcbf7f9ace74fdfc86508d8daf06217f528cd1
+https://github.com/AgnesAI-Labs/bloomtutor-dsh
+# pin: https://github.com/AgnesAI-Labs/bloomtutor-dsh 0.1.0 a919c2ee78992481cbb4fdf3206db946a4a3ee2f
+https://github.com/AgnesAI-Labs/huashu-excel
+# pin: https://github.com/AgnesAI-Labs/huashu-excel 1.1.0 63fce9fb0c14cb92e270367d1fd8c20d10b4c241
+https://github.com/AgnesAI-Labs/de-anthropocentric-research-engine
+# pin: https://github.com/AgnesAI-Labs/de-anthropocentric-research-engine 4.0.1 db7c234e3fbff27796a29c2a37976013a6f4048a
+https://github.com/wblxr408/agh-desktop-pet
+https://github.com/leozhang325/agh-ddtcorex-maestro-skills
+https://github.com/yuhe520521/agh-connect-workbuddy
+https://github.com/yuzigewmy/agh-plugin-wecom
+https://github.com/AgnesAI-Labs/distilly
+# pin: https://github.com/AgnesAI-Labs/distilly 1.0.0 3682f670af20e44f935c7494b0692d244a34e564
+https://github.com/AgnesAI-Labs/browser-skill-agh-plugin
+# pin: https://github.com/AgnesAI-Labs/browser-skill-agh-plugin 0.7.0 9d0a28f2db438509d3faaae3e1e539ab8f7ed674
+https://github.com/AgnesAI-Labs/operator-claude-code
+# pin: https://github.com/AgnesAI-Labs/operator-claude-code 0.4.0 7d25d54b6b9ad3c3a121522556452ecb1c36b436
+https://github.com/AgnesAI-Labs/minke-harness-overlay
+# pin: https://github.com/AgnesAI-Labs/minke-harness-overlay 0.11.0 8127033025baa115ddd990e6541b176316de0f27
+https://github.com/AgnesAI-Labs/aegis
+# pin: https://github.com/AgnesAI-Labs/aegis 2.17.0 6999027d659cdc62697fe82bcc851184b698654c
 https://github.com/Onetaway/agh-weknora
-# pin: https://github.com/Onetaway/agh-weknora 0.1.0 01edca13e04ac72fbae03e8f623ef83d496bae91
+# pin: https://github.com/Onetaway/agh-weknora 0.1.1 2c25d0a783f8ddb32b28abe2edd0bc571ec56990

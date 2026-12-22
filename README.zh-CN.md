@@ -121,5 +121,6 @@
 | [BugX 自主代码审查](https://github.com/Bencibr/agh-plugin-bugx) | `@bencibr/bugx` | `0.1.4` |
 | [ClipNote 随手记](https://github.com/gulimaoxkxin/clipnote-browser-extension) | `@gulimaoxkxin/clipnote` | `1.1.5` |
 | [AGH 后训练](https://github.com/AgnesAI-Labs/agh-app-posttrain) | `@agh/posttrain-plugin` | `0.23.33` |
+| [&#64;wenbin&#95;wb&#47;agh&#45;bridge](https://github.com/AgnesAI-Labs/agh-bridge) | `@wenbin_wb/agh-bridge` | `2.17.13` |
 
 <!-- market-catalog:end -->

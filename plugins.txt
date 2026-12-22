@@ -64,3 +64,5 @@ https://github.com/Onetaway/agh-weknora
 # pin: https://github.com/Onetaway/agh-weknora 0.1.1 2c25d0a783f8ddb32b28abe2edd0bc571ec56990
 https://github.com/Onetaway/agh-mcp-server
 # pin: https://github.com/Onetaway/agh-mcp-server 0.4.16 9c67b47c59ada8170ed6b347ffd47f5dc276b5de
+https://github.com/Onetaway/agh
+# pin: https://github.com/Onetaway/agh 0.9.38 d535dfdb9f7add1051ea3037221534428cb10908

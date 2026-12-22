@@ -139,5 +139,6 @@
 | [aegis](https://github.com/AgnesAI-Labs/aegis) | `aegis` | `2.17.0` |
 | [WeKnora 知识库检索](https://github.com/Onetaway/agh-weknora) | `@wxg-prc-cpg/agh-weknora` | `0.1.1` |
 | [Next AI Draw&#46;io 绘图](https://github.com/Onetaway/agh-mcp-server) | `@next-ai-drawio/agh-mcp-server` | `0.4.16` |
+| [AgentMemory 跨代理记忆](https://github.com/Onetaway/agh) | `@agentmemory/agh` | `0.9.38` |
 
 <!-- market-catalog:end -->

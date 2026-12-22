@@ -139,5 +139,6 @@ Do not add or change `engines.agh` in a type-maintenance PR. Missing or invalid 
 | [aegis](https://github.com/AgnesAI-Labs/aegis) | `aegis` | `2.17.0` |
 | [WeKnora Knowledge Base](https://github.com/Onetaway/agh-weknora) | `@wxg-prc-cpg/agh-weknora` | `0.1.1` |
 | [Next AI Draw&#46;io](https://github.com/Onetaway/agh-mcp-server) | `@next-ai-drawio/agh-mcp-server` | `0.4.16` |
+| [AgentMemory](https://github.com/Onetaway/agh) | `@agentmemory/agh` | `0.9.38` |
 
 <!-- market-catalog:end -->

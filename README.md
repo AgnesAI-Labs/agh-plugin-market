@@ -97,9 +97,9 @@ Do not add or change `engines.agh` in a type-maintenance PR. Missing or invalid 
 | [DevBoard R&#38;D lifecycle workbench](https://github.com/AgnesAI-Labs/agh-app-devboard) | `@agnes-showcase/devboard` | `3.8.1` |
 | [Sableleaf GMP Quality Hub](https://github.com/AgnesAI-Labs/agh-app-pharma-gmp) | `@agnes-showcase/pharma-gmp` | `1.2.6` |
 | [Aerospace programme quality](https://github.com/AgnesAI-Labs/agh-app-aerospace-quality) | `@agnes-showcase/aerospace-quality` | `1.1.5` |
-| [DingTalk channel](https://github.com/lzc970718/agh-plugin-dingtalk) | `@agnes/channel-dingtalk` | `0.3.8` |
-| [Feishu channel](https://github.com/lzc970718/agh-plugin-feishu) | `@agnes/channel-feishu` | `0.1.3` |
-| [WeChat channel](https://github.com/lzc970718/agh-plugin-wechat) | `@agnes/channel-wechat` | `0.1.3` |
+| [DingTalk channel](https://github.com/yuzigewmy/agh-plugin-dingtalk) | `@yuzigewmy/channel-dingtalk` | `0.3.13` |
+| [Feishu channel](https://github.com/yuzigewmy/agh-plugin-feishu) | `@yuzigewmy/channel-feishu` | `0.1.13` |
+| [WeChat channel](https://github.com/yuzigewmy/agh-plugin-wechat) | `@yuzigewmy/channel-wechat` | `0.1.8` |
 | [Shared Engineering Memory](https://github.com/wblxr408/agh-engineering-memory) | `@wblxr408/engineering-memory` | `0.2.0` |
 | [Agnes startup animation](https://github.com/wblxr408/agh-plugin-startup-animation) | `@wblxr408/startup-animation` | `0.4.0` |
 | [Knowledge Atlas](https://github.com/wblxr408/agh-plugin-knowledge-graph) | `@wblxr408/knowledge-graph` | `2.0.0` |
@@ -120,6 +120,20 @@ Do not add or change `engines.agh` in a type-maintenance PR. Missing or invalid 
 | [Reactive Resume](https://github.com/yuhe520521/agh-plugin-reactive-resume) | `@yuhe520521/reactive-resume` | `0.2.0` |
 | [BugX Autonomous Code Review](https://github.com/Bencibr/agh-plugin-bugx) | `@bencibr/bugx` | `0.1.4` |
 | [ClipNote](https://github.com/gulimaoxkxin/clipnote-browser-extension) | `@gulimaoxkxin/clipnote` | `1.1.5` |
+| [AGH Post&#45;training](https://github.com/AgnesAI-Labs/agh-app-posttrain) | `@agh/posttrain-plugin` | `0.23.33` |
+| [&#64;tencentcloud&#47;tmeet](https://github.com/AgnesAI-Labs/tmeet) | `@tencentcloud/tmeet` | `1.1.5` |
+| [&#64;mnemon&#45;dev&#47;agh&#45;mnemon](https://github.com/AgnesAI-Labs/agh-mnemon) | `@mnemon-dev/agh-mnemon` | `0.1.0` |
+| [&#64;anysearch&#47;anysearch&#45;dsh](https://github.com/AgnesAI-Labs/anysearch-dsh) | `@anysearch/anysearch-dsh` | `0.2.0` |
+| [&#64;open&#45;pets&#47;agent&#45;events](https://github.com/AgnesAI-Labs/agent-events) | `@open-pets/agent-events` | `5.0.0` |
+| [bloomtutor&#45;dsh](https://github.com/AgnesAI-Labs/bloomtutor-dsh) | `bloomtutor-dsh` | `0.1.0` |
+| [huashu&#45;excel](https://github.com/AgnesAI-Labs/huashu-excel) | `huashu-excel` | `1.1.0` |
+| [de&#45;anthropocentric&#45;research&#45;engine](https://github.com/AgnesAI-Labs/de-anthropocentric-research-engine) | `de-anthropocentric-research-engine` | `4.0.1` |
+| [Agnes Desktop Pet](https://github.com/wblxr408/agh-desktop-pet) | `@wblxr408/desktop-pet` | `0.1.3` |
+| [&#64;leozhang325&#47;ddtcorex&#45;maestro&#45;skills](https://github.com/leozhang325/agh-ddtcorex-maestro-skills) | `@leozhang325/ddtcorex-maestro-skills` | `5.2.0` |
+| [&#64;yuhe520521&#47;connect&#45;workbuddy](https://github.com/yuhe520521/agh-connect-workbuddy) | `@yuhe520521/connect-workbuddy` | `1.0.0` |
+| [WeCom channel](https://github.com/yuzigewmy/agh-plugin-wecom) | `@yuzigewmy/channel-wecom` | `0.1.2` |
+| [&#64;titanwings&#47;distilly](https://github.com/AgnesAI-Labs/distilly) | `@titanwings/distilly` | `1.0.0` |
+| [&#64;wxg&#45;prc&#45;cpg&#47;browser&#45;skill&#45;agh&#45;plugin](https://github.com/AgnesAI-Labs/browser-skill-agh-plugin) | `@wxg-prc-cpg/browser-skill-agh-plugin` | `0.7.0` |
 | [&#64;aerovato&#47;operator&#45;claude&#45;code](https://github.com/AgnesAI-Labs/operator-claude-code) | `@aerovato/operator-claude-code` | `0.4.0` |
 
 <!-- market-catalog:end -->

@@ -132,5 +132,6 @@
 | [&#64;leozhang325&#47;ddtcorex&#45;maestro&#45;skills](https://github.com/leozhang325/agh-ddtcorex-maestro-skills) | `@leozhang325/ddtcorex-maestro-skills` | `5.2.0` |
 | [&#64;yuhe520521&#47;connect&#45;workbuddy](https://github.com/yuhe520521/agh-connect-workbuddy) | `@yuhe520521/connect-workbuddy` | `1.0.0` |
 | [企业微信渠道](https://github.com/yuzigewmy/agh-plugin-wecom) | `@yuzigewmy/channel-wecom` | `0.1.2` |
+| [&#64;titanwings&#47;distilly](https://github.com/AgnesAI-Labs/distilly) | `@titanwings/distilly` | `1.0.0` |
 
 <!-- market-catalog:end -->

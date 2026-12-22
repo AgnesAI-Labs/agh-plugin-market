@@ -1415,6 +1415,51 @@
           ]
         }
       ]
+    },
+    {
+      "name": "@titanwings/distilly",
+      "title": {
+        "en": "@titanwings/distilly",
+        "zh-cn": "@titanwings/distilly"
+      },
+      "description": {
+        "en": "Distill source material into reusable Person Profiles for AI agents.",
+        "zh-cn": "Distill source material into reusable Person Profiles for AI agents."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/distilly",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/distilly"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "agent-skill",
+          "distillation",
+          "person-profile",
+          "persona"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797513167,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/distilly",
+            "commit": "3682f670af20e44f935c7494b0692d244a34e564"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
     }
   ]
 }

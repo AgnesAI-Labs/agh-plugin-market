@@ -1872,6 +1872,48 @@
           ]
         }
       ]
+    },
+    {
+      "name": "agh-xdpool",
+      "title": {
+        "en": "agh-xdpool",
+        "zh-cn": "agh-xdpool"
+      },
+      "description": {
+        "en": "XD 模型池（AGH 版）：把 77 家上游厂商各注册成一条 AGH 模型线路（模型选择器可直接选 <vendor>/<model>），并提供厂商注册表/复合标识解析/跨厂商替代线路/五种账号调度/失败转移计划/凭据失败判定/设备级风控退避/网关清单/看板快照工具与一份路由技能。",
+        "zh-cn": "XD 模型池（AGH 版）：把 77 家上游厂商各注册成一条 AGH 模型线路（模型选择器可直接选 <vendor>/<model>），并提供厂商注册表/复合标识解析/跨厂商替代线路/五种账号调度/失败转移计划/凭据失败判定/设备级风控退避/网关清单/看板快照工具与一份路由技能。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-xdpool",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-xdpool"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "3.5.8",
+          "publishTimestamp": 1797973439,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-xdpool",
+            "commit": "403e3f71248c3fb445916c4904397e6639bf5482"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "model-adapter",
+            "tool",
+            "skills"
+          ]
+        }
+      ]
     }
   ]
 }

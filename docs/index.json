@@ -1197,6 +1197,52 @@
           ]
         }
       ]
+    },
+    {
+      "name": "bloomtutor-dsh",
+      "title": {
+        "en": "bloomtutor-dsh",
+        "zh-cn": "bloomtutor-dsh"
+      },
+      "description": {
+        "en": "BloomTutor for AGH: a one-on-one AI tutor that writes a syllabus, teaches one adaptive lesson at a time, and shapes the next lesson from your notes and feedback, plus six learning-method skills.",
+        "zh-cn": "BloomTutor for AGH: a one-on-one AI tutor that writes a syllabus, teaches one adaptive lesson at a time, and shapes the next lesson from your notes and feedback, plus six learning-method skills."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/bloomtutor-dsh",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/bloomtutor-dsh"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agent-skills",
+          "ai-tutor",
+          "education",
+          "bloom-2-sigma",
+          "adaptive-learning",
+          "socratic-method"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797773508,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/bloomtutor-dsh",
+            "commit": "a919c2ee78992481cbb4fdf3206db946a4a3ee2f"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
     }
   ]
 }

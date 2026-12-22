@@ -1872,6 +1872,51 @@
           ]
         }
       ]
+    },
+    {
+      "name": "@agh-plugin-hub/registry",
+      "title": {
+        "en": "@agh-plugin-hub/registry",
+        "zh-cn": "@agh-plugin-hub/registry"
+      },
+      "description": {
+        "en": "Deterministic plugin version resolution and profile bundle planning for AGH agents: semver selectors, dist-tags, yanked exclusion, bundle ordering and entry id conflict checks.",
+        "zh-cn": "Deterministic plugin version resolution and profile bundle planning for AGH agents: semver selectors, dist-tags, yanked exclusion, bundle ordering and entry id conflict checks."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/registry",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/registry"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "registry",
+          "semver",
+          "profile",
+          "resolver"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.5.0",
+          "publishTimestamp": 1797967682,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/registry",
+            "commit": "0793cb3b2e00c7b50b9b1e8a5265af675ca516e6"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
     }
   ]
 }

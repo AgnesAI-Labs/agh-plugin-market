@@ -1546,6 +1546,52 @@
           ]
         }
       ]
+    },
+    {
+      "name": "@lencx/minke-harness-overlay",
+      "title": {
+        "en": "@lencx/minke-harness-overlay",
+        "zh-cn": "@lencx/minke-harness-overlay"
+      },
+      "description": {
+        "en": "免凭据 RSS 搜索能力：把 Minke 桌面覆盖层的 minke_web_search 工具转换为 AGH 社区插件，附端点校验工具与使用技能。",
+        "zh-cn": "免凭据 RSS 搜索能力：把 Minke 桌面覆盖层的 minke_web_search 工具转换为 AGH 社区插件，附端点校验工具与使用技能。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/minke-harness-overlay",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/minke-harness-overlay"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "web-search",
+          "rss",
+          "credential-free",
+          "minke"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.11.0",
+          "publishTimestamp": 1797650771,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/minke-harness-overlay",
+            "commit": "8127033025baa115ddd990e6541b176316de0f27"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
     }
   ]
 }

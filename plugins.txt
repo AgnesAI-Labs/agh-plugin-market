@@ -31,5 +31,8 @@ https://github.com/wblxr408/agh-video-editing-studio
 https://github.com/yuhe520521/agh-plugin-reactive-resume
 https://github.com/Bencibr/agh-plugin-bugx
 https://github.com/gulimaoxkxin/clipnote-browser-extension
+https://github.com/AgnesAI-Labs/agh-app-posttrain
+https://github.com/AgnesAI-Labs/tmeet
+# pin: https://github.com/AgnesAI-Labs/tmeet 1.1.5 216d826f81ae81e3a5897c27992e1a49b547b230
 https://github.com/AgnesAI-Labs/anysearch-dsh
 # pin: https://github.com/AgnesAI-Labs/anysearch-dsh 0.2.0 8c8e255cf9261637d0d30087326129d5ee89c4ab

@@ -129,5 +129,6 @@
 | [huashu&#45;excel](https://github.com/AgnesAI-Labs/huashu-excel) | `huashu-excel` | `1.1.0` |
 | [de&#45;anthropocentric&#45;research&#45;engine](https://github.com/AgnesAI-Labs/de-anthropocentric-research-engine) | `de-anthropocentric-research-engine` | `4.0.1` |
 | [Agnes 桌宠](https://github.com/wblxr408/agh-desktop-pet) | `@wblxr408/desktop-pet` | `0.1.3` |
+| [&#64;leozhang325&#47;ddtcorex&#45;maestro&#45;skills](https://github.com/leozhang325/agh-ddtcorex-maestro-skills) | `@leozhang325/ddtcorex-maestro-skills` | `5.2.0` |
 
 <!-- market-catalog:end -->

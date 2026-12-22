@@ -47,3 +47,4 @@ https://github.com/AgnesAI-Labs/huashu-excel
 https://github.com/AgnesAI-Labs/de-anthropocentric-research-engine
 # pin: https://github.com/AgnesAI-Labs/de-anthropocentric-research-engine 4.0.1 db7c234e3fbff27796a29c2a37976013a6f4048a
 https://github.com/wblxr408/agh-desktop-pet
+https://github.com/leozhang325/agh-ddtcorex-maestro-skills

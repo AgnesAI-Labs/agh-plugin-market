@@ -1872,6 +1872,53 @@
           ]
         }
       ]
+    },
+    {
+      "name": "awesome-gaussian-skills",
+      "title": {
+        "en": "awesome-gaussian-skills",
+        "zh-cn": "awesome-gaussian-skills"
+      },
+      "description": {
+        "en": "3D Gaussian Splatting research skill library for AGH: 18 playbooks covering method comparison, paper reading and writing, experiment planning, training debugging, code review, compression and deployment, CAD/mesh/NeRF migration, patent drafting, spatial reasoning, and multi-agent design.",
+        "zh-cn": "3D Gaussian Splatting research skill library for AGH: 18 playbooks covering method comparison, paper reading and writing, experiment planning, training debugging, code review, compression and deployment, CAD/mesh/NeRF migration, patent drafting, spatial reasoning, and multi-agent design."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/awesome-gaussian-skills",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/awesome-gaussian-skills"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "3d-gaussian-splatting",
+          "3dgs",
+          "gaussian-splatting",
+          "nerf",
+          "computer-graphics",
+          "research",
+          "skills"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.9.12",
+          "publishTimestamp": 1797961803,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/awesome-gaussian-skills",
+            "commit": "2b9c2288e1f21a78dec944d55e31c17b914b349a"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -201,39 +201,28 @@
       ]
     },
     {
-      "name": "@agnes/channel-dingtalk",
+      "name": "@yuzigewmy/channel-dingtalk",
       "title": {
         "en": "DingTalk channel",
         "zh-cn": "钉钉渠道"
       },
       "description": {
-        "en": "DingTalk Stream channel using the AGH channel bridge.",
-        "zh-cn": "独立钉钉 Stream 渠道，使用 AGH 统一渠道桥接。"
+        "en": "DingTalk Stream channel with private-chat pairing and attachment delivery.",
+        "zh-cn": "通过钉钉 Stream 绑定私聊会话并发送附件。"
       },
-      "author": "JoyfulDoge",
-      "homepage": "https://github.com/lzc970718/agh-plugin-dingtalk",
+      "author": "yuzigewmy",
+      "homepage": "https://github.com/yuzigewmy/agh-plugin-dingtalk",
       "repository": {
-        "url": "https://github.com/lzc970718/agh-plugin-dingtalk"
-      },
-      "metadata": {
-        "keywords": [
-          "agh-plugin",
-          "agnes-harness",
-          "channel",
-          "im",
-          "dingtalk"
-        ],
-        "labels": [],
-        "sortKeys": {}
+        "url": "https://github.com/yuzigewmy/agh-plugin-dingtalk"
       },
       "versions": [
         {
-          "version": "0.3.8",
-          "publishTimestamp": 1794191972,
+          "version": "0.3.13",
+          "publishTimestamp": 1796608800,
           "source": {
             "type": "git",
-            "url": "https://github.com/lzc970718/agh-plugin-dingtalk",
-            "commit": "ead75db43e63c309baa786932e5a0f3bc6d168f8"
+            "url": "https://github.com/yuzigewmy/agh-plugin-dingtalk",
+            "commit": "905147d6710d36d73a81a976ac530805c3f3b392"
           },
           "engines": {
             "agh": ">=0.1.0"
@@ -245,39 +234,28 @@
       ]
     },
     {
-      "name": "@agnes/channel-feishu",
+      "name": "@yuzigewmy/channel-feishu",
       "title": {
         "en": "Feishu channel",
         "zh-cn": "飞书渠道"
       },
       "description": {
-        "en": "Feishu and Lark WebSocket channel using the AGH channel bridge.",
-        "zh-cn": "独立飞书与 Lark 长连接渠道，使用 AGH 统一渠道桥接。"
+        "en": "Feishu and Lark long connections with QR binding to an AGH conversation.",
+        "zh-cn": "通过飞书或 Lark 长连接扫码绑定 AGH 会话。"
       },
-      "author": "JoyfulDoge",
-      "homepage": "https://github.com/lzc970718/agh-plugin-feishu",
+      "author": "yuzigewmy",
+      "homepage": "https://github.com/yuzigewmy/agh-plugin-feishu",
       "repository": {
-        "url": "https://github.com/lzc970718/agh-plugin-feishu"
-      },
-      "metadata": {
-        "keywords": [
-          "agh-plugin",
-          "agnes-harness",
-          "channel",
-          "im",
-          "feishu"
-        ],
-        "labels": [],
-        "sortKeys": {}
+        "url": "https://github.com/yuzigewmy/agh-plugin-feishu"
       },
       "versions": [
         {
-          "version": "0.1.3",
-          "publishTimestamp": 1794191972,
+          "version": "0.1.13",
+          "publishTimestamp": 1796608800,
           "source": {
             "type": "git",
-            "url": "https://github.com/lzc970718/agh-plugin-feishu",
-            "commit": "391b29f40006c4ed74f879590694076b4b909b48"
+            "url": "https://github.com/yuzigewmy/agh-plugin-feishu",
+            "commit": "506ef5863dc19b67812c411ca61ba2fd6b371cb2"
           },
           "engines": {
             "agh": ">=0.1.0"
@@ -289,45 +267,35 @@
       ]
     },
     {
-      "name": "@agnes/channel-wechat",
+      "name": "@yuzigewmy/channel-wechat",
       "title": {
         "en": "WeChat channel",
         "zh-cn": "微信渠道"
       },
       "description": {
-        "en": "Personal WeChat iLink channel with a local QR login helper. Not WeCom.",
-        "zh-cn": "个人微信 iLink 渠道，提供本机扫码工具；不是企业微信。"
+        "en": "Personal WeChat iLink bot channel with QR binding and attachment delivery.",
+        "zh-cn": "个人微信 iLink 机器人渠道，支持扫码绑定和附件发送。"
       },
-      "author": "JoyfulDoge",
-      "homepage": "https://github.com/lzc970718/agh-plugin-wechat",
+      "author": "yuzigewmy",
+      "homepage": "https://github.com/yuzigewmy/agh-plugin-wechat",
       "repository": {
-        "url": "https://github.com/lzc970718/agh-plugin-wechat"
-      },
-      "metadata": {
-        "keywords": [
-          "agh-plugin",
-          "agnes-harness",
-          "channel",
-          "im",
-          "wechat"
-        ],
-        "labels": [],
-        "sortKeys": {}
+        "url": "https://github.com/yuzigewmy/agh-plugin-wechat"
       },
       "versions": [
         {
-          "version": "0.1.3",
-          "publishTimestamp": 1794191973,
+          "version": "0.1.8",
+          "publishTimestamp": 1796608800,
           "source": {
             "type": "git",
-            "url": "https://github.com/lzc970718/agh-plugin-wechat",
-            "commit": "25e21fe2813b6c83d6d55cb3bd7c2044472e5b18"
+            "url": "https://github.com/yuzigewmy/agh-plugin-wechat",
+            "commit": "a26ccabd2e757d4e05dd60368e358b12a9b8d3ff"
           },
           "engines": {
             "agh": ">=0.1.0"
           },
           "provides": [
-            "service"
+            "service",
+            "ui"
           ]
         }
       ]
@@ -963,6 +931,532 @@
           },
           "provides": [
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@agh/posttrain-plugin",
+      "title": {
+        "en": "AGH Post-training",
+        "zh-cn": "AGH 后训练"
+      },
+      "description": {
+        "en": "Fine-tune models on your data, deploy them for inference, and compare evaluation results. Ask an agent to track jobs and analyze logs.",
+        "zh-cn": "用自己的数据微调模型，部署推理服务并对比评测结果。你也可以让 Agent 跟踪任务进度、分析日志。"
+      },
+      "author": "AgnesAI Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-app-posttrain",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-app-posttrain"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-harness",
+          "post-training",
+          "fine-tuning",
+          "evaluation",
+          "deployment"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.23.33",
+          "publishTimestamp": 1797848222,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-app-posttrain",
+            "commit": "51f7d9b2048256041e51bfc5d5a21ee6c13b44a9"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@tencentcloud/tmeet",
+      "title": {
+        "en": "@tencentcloud/tmeet",
+        "zh-cn": "@tencentcloud/tmeet"
+      },
+      "description": {
+        "en": "腾讯会议 CLI 接入：把 tmeet 的会议、录制、报告、会中控制与事件命令按只读/写入两档注册为 AGH 工具，并随包分发上游场景手册与命令参考技能。",
+        "zh-cn": "腾讯会议 CLI 接入：把 tmeet 的会议、录制、报告、会中控制与事件命令按只读/写入两档注册为 AGH 工具，并随包分发上游场景手册与命令参考技能。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/tmeet",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/tmeet"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "tencent-meeting",
+          "tmeet",
+          "meeting",
+          "cli"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.1.5",
+          "publishTimestamp": 1797910651,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/tmeet",
+            "commit": "216d826f81ae81e3a5897c27992e1a49b547b230"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@mnemon-dev/agh-mnemon",
+      "title": {
+        "en": "@mnemon-dev/agh-mnemon",
+        "zh-cn": "@mnemon-dev/agh-mnemon"
+      },
+      "description": {
+        "en": "Mnemon 跨会话持久记忆插件（AGH 版）：把记忆引擎的 remember / link / recall 协议接入 AGH，提供状态检查、记忆写入、意图感知检索与关系建边；未安装 CLI 时自动使用插件内置的本地记忆引擎。",
+        "zh-cn": "Mnemon 跨会话持久记忆插件（AGH 版）：把记忆引擎的 remember / link / recall 协议接入 AGH，提供状态检查、记忆写入、意图感知检索与关系建边；未安装 CLI 时自动使用插件内置的本地记忆引擎。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-mnemon",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-mnemon"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agh",
+          "plugin",
+          "memory",
+          "mnemon",
+          "persistent-memory"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797645503,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-mnemon",
+            "commit": "0c46c9bc1424569595e7dde0e77b121b70c03a3f"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@anysearch/anysearch-dsh",
+      "title": {
+        "en": "@anysearch/anysearch-dsh",
+        "zh-cn": "@anysearch/anysearch-dsh"
+      },
+      "description": {
+        "en": "AnySearch web search, vertical search, batch search, and cleaned URL extraction as AGH read-only tools",
+        "zh-cn": "AnySearch web search, vertical search, batch search, and cleaned URL extraction as AGH read-only tools"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/anysearch-dsh",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/anysearch-dsh"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "anysearch",
+          "agh",
+          "web-search",
+          "web-fetch"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1797651587,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/anysearch-dsh",
+            "commit": "8c8e255cf9261637d0d30087326129d5ee89c4ab"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@open-pets/agent-events",
+      "title": {
+        "en": "@open-pets/agent-events",
+        "zh-cn": "@open-pets/agent-events"
+      },
+      "description": {
+        "en": "Agent 口播文案插件：五个类别的短句池（思考中/成功/失败/需授权/需提问）、可复现的随机选取，以及单行、1-140 字符、无代码/URL/路径/密钥的安全校验。",
+        "zh-cn": "Agent 口播文案插件：五个类别的短句池（思考中/成功/失败/需授权/需提问）、可复现的随机选取，以及单行、1-140 字符、无代码/URL/路径/密钥的安全校验。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agent-events",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agent-events"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "agent-events",
+          "speech",
+          "hook",
+          "status-message"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "5.0.0",
+          "publishTimestamp": 1797586000,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agent-events",
+            "commit": "d7dcbf7f9ace74fdfc86508d8daf06217f528cd1"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "bloomtutor-dsh",
+      "title": {
+        "en": "bloomtutor-dsh",
+        "zh-cn": "bloomtutor-dsh"
+      },
+      "description": {
+        "en": "BloomTutor for AGH: a one-on-one AI tutor that writes a syllabus, teaches one adaptive lesson at a time, and shapes the next lesson from your notes and feedback, plus six learning-method skills.",
+        "zh-cn": "BloomTutor for AGH: a one-on-one AI tutor that writes a syllabus, teaches one adaptive lesson at a time, and shapes the next lesson from your notes and feedback, plus six learning-method skills."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/bloomtutor-dsh",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/bloomtutor-dsh"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agent-skills",
+          "ai-tutor",
+          "education",
+          "bloom-2-sigma",
+          "adaptive-learning",
+          "socratic-method"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797773508,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/bloomtutor-dsh",
+            "commit": "a919c2ee78992481cbb4fdf3206db946a4a3ee2f"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "huashu-excel",
+      "title": {
+        "en": "huashu-excel",
+        "zh-cn": "huashu-excel"
+      },
+      "description": {
+        "en": "花叔数据分析大师：体检脏表、清洗、定口径、算指标、对账、出报告，让算出来的数字经得起追问。",
+        "zh-cn": "花叔数据分析大师：体检脏表、清洗、定口径、算指标、对账、出报告，让算出来的数字经得起追问。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/huashu-excel",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/huashu-excel"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "data-analysis",
+          "excel",
+          "xlsx",
+          "skill"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.1.0",
+          "publishTimestamp": 1797730930,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/huashu-excel",
+            "commit": "63fce9fb0c14cb92e270367d1fd8c20d10b4c241"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "de-anthropocentric-research-engine",
+      "title": {
+        "en": "de-anthropocentric-research-engine",
+        "zh-cn": "de-anthropocentric-research-engine"
+      },
+      "description": {
+        "en": "De-anthropocentric Research Engine v4 — a 271-node research skill graph for AGH, covering research tactics, auditing, hypothesis generation, and evidence protocols.",
+        "zh-cn": "De-anthropocentric Research Engine v4 — a 271-node research skill graph for AGH, covering research tactics, auditing, hypothesis generation, and evidence protocols."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/de-anthropocentric-research-engine",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/de-anthropocentric-research-engine"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "research",
+          "reasoning",
+          "hypothesis",
+          "evidence",
+          "skill"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "4.0.1",
+          "publishTimestamp": 1797709259,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/de-anthropocentric-research-engine",
+            "commit": "db7c234e3fbff27796a29c2a37976013a6f4048a"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@wblxr408/desktop-pet",
+      "title": {
+        "en": "Agnes Desktop Pet",
+        "zh-cn": "Agnes 桌宠"
+      },
+      "description": {
+        "en": "An animated pet that reacts to the open Agnes Harness conversation.",
+        "zh-cn": "随 Agnes Harness 当前会话状态变化的悬浮动画桌宠。"
+      },
+      "author": "wblxr408",
+      "repository": {
+        "url": "https://github.com/wblxr408/agh-desktop-pet"
+      },
+      "versions": [
+        {
+          "version": "0.1.3",
+          "publishTimestamp": 1795697582,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/wblxr408/agh-desktop-pet",
+            "commit": "d9738b900f50640682a64a16b37410b9d535d3a4"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@leozhang325/ddtcorex-maestro-skills",
+      "repository": {
+        "url": "https://github.com/leozhang325/agh-ddtcorex-maestro-skills"
+      },
+      "versions": [
+        {
+          "version": "5.2.0",
+          "publishTimestamp": 1796631847,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/leozhang325/agh-ddtcorex-maestro-skills",
+            "commit": "3582692c54a048bdcb77eb8c170249d480720b27"
+          },
+          "provides": [
+            "skills"
+          ],
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          }
+        }
+      ],
+      "author": "leozhang325",
+      "homepage": "https://github.com/leozhang325/agh-ddtcorex-maestro-skills"
+    },
+    {
+      "name": "@yuhe520521/connect-workbuddy",
+      "repository": {
+        "url": "https://github.com/yuhe520521/agh-connect-workbuddy"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796898093,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/yuhe520521/agh-connect-workbuddy",
+            "commit": "3fc1708607bf23faa7ed3e2b4e95980ff5d302a1"
+          },
+          "provides": [
+            "tool"
+          ],
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          }
+        }
+      ],
+      "author": "yuhe520521",
+      "homepage": "https://github.com/yuhe520521/agh-connect-workbuddy"
+    },
+    {
+      "name": "@yuzigewmy/channel-wecom",
+      "title": {
+        "en": "WeCom channel",
+        "zh-cn": "企业微信渠道"
+      },
+      "description": {
+        "en": "WeCom Smart Bot channel with QR authorization and first-private-message binding.",
+        "zh-cn": "企业微信智能机器人渠道，支持扫码授权和首条私聊绑定。"
+      },
+      "author": "yuzigewmy",
+      "homepage": "https://github.com/yuzigewmy/agh-plugin-wecom",
+      "repository": {
+        "url": "https://github.com/yuzigewmy/agh-plugin-wecom"
+      },
+      "versions": [
+        {
+          "version": "0.1.2",
+          "publishTimestamp": 1796608800,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/yuzigewmy/agh-plugin-wecom",
+            "commit": "9c7e80a4d2f5ade94c11a1ba835ed72f639ef082"
+          },
+          "engines": {
+            "agh": ">=0.1.0"
+          },
+          "provides": [
+            "service"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@titanwings/distilly",
+      "title": {
+        "en": "@titanwings/distilly",
+        "zh-cn": "@titanwings/distilly"
+      },
+      "description": {
+        "en": "Distill source material into reusable Person Profiles for AI agents.",
+        "zh-cn": "Distill source material into reusable Person Profiles for AI agents."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/distilly",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/distilly"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "agent-skill",
+          "distillation",
+          "person-profile",
+          "persona"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797513167,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/distilly",
+            "commit": "3682f670af20e44f935c7494b0692d244a34e564"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
           ]
         }
       ]

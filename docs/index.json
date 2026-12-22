@@ -1063,6 +1063,142 @@
       ]
     },
     {
+      "name": "@mnemon-dev/agh-mnemon",
+      "title": {
+        "en": "@mnemon-dev/agh-mnemon",
+        "zh-cn": "@mnemon-dev/agh-mnemon"
+      },
+      "description": {
+        "en": "Mnemon 跨会话持久记忆插件（AGH 版）：把记忆引擎的 remember / link / recall 协议接入 AGH，提供状态检查、记忆写入、意图感知检索与关系建边；未安装 CLI 时自动使用插件内置的本地记忆引擎。",
+        "zh-cn": "Mnemon 跨会话持久记忆插件（AGH 版）：把记忆引擎的 remember / link / recall 协议接入 AGH，提供状态检查、记忆写入、意图感知检索与关系建边；未安装 CLI 时自动使用插件内置的本地记忆引擎。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-mnemon",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-mnemon"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agh",
+          "plugin",
+          "memory",
+          "mnemon",
+          "persistent-memory"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797645503,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-mnemon",
+            "commit": "0c46c9bc1424569595e7dde0e77b121b70c03a3f"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@anysearch/anysearch-dsh",
+      "title": {
+        "en": "@anysearch/anysearch-dsh",
+        "zh-cn": "@anysearch/anysearch-dsh"
+      },
+      "description": {
+        "en": "AnySearch web search, vertical search, batch search, and cleaned URL extraction as AGH read-only tools",
+        "zh-cn": "AnySearch web search, vertical search, batch search, and cleaned URL extraction as AGH read-only tools"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/anysearch-dsh",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/anysearch-dsh"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "anysearch",
+          "agh",
+          "web-search",
+          "web-fetch"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1797651587,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/anysearch-dsh",
+            "commit": "8c8e255cf9261637d0d30087326129d5ee89c4ab"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@open-pets/agent-events",
+      "title": {
+        "en": "@open-pets/agent-events",
+        "zh-cn": "@open-pets/agent-events"
+      },
+      "description": {
+        "en": "Agent 口播文案插件：五个类别的短句池（思考中/成功/失败/需授权/需提问）、可复现的随机选取，以及单行、1-140 字符、无代码/URL/路径/密钥的安全校验。",
+        "zh-cn": "Agent 口播文案插件：五个类别的短句池（思考中/成功/失败/需授权/需提问）、可复现的随机选取，以及单行、1-140 字符、无代码/URL/路径/密钥的安全校验。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agent-events",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agent-events"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "agent-events",
+          "speech",
+          "hook",
+          "status-message"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "5.0.0",
+          "publishTimestamp": 1797586000,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agent-events",
+            "commit": "d7dcbf7f9ace74fdfc86508d8daf06217f528cd1"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
       "name": "bloomtutor-dsh",
       "title": {
         "en": "bloomtutor-dsh",

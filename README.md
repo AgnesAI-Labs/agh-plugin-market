@@ -137,5 +137,6 @@ Do not add or change `engines.agh` in a type-maintenance PR. Missing or invalid 
 | [&#64;aerovato&#47;operator&#45;claude&#45;code](https://github.com/AgnesAI-Labs/operator-claude-code) | `@aerovato/operator-claude-code` | `0.4.0` |
 | [&#64;lencx&#47;minke&#45;harness&#45;overlay](https://github.com/AgnesAI-Labs/minke-harness-overlay) | `@lencx/minke-harness-overlay` | `0.11.0` |
 | [aegis](https://github.com/AgnesAI-Labs/aegis) | `aegis` | `2.17.0` |
+| [WeKnora Knowledge Base](https://github.com/Onetaway/agh-weknora) | `@wxg-prc-cpg/agh-weknora` | `0.1.1` |
 
 <!-- market-catalog:end -->

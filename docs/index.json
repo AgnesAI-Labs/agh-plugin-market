@@ -1635,6 +1635,51 @@
           ]
         }
       ]
+    },
+    {
+      "name": "@wxg-prc-cpg/agh-weknora",
+      "title": {
+        "en": "WeKnora Knowledge Base",
+        "zh-cn": "WeKnora 知识库检索"
+      },
+      "description": {
+        "en": "WeKnora knowledge retrieval tools for Agnes Harness: semantic search, document reading and RAG/agent answers over your own knowledge bases.",
+        "zh-cn": "接入自有 WeKnora 知识库，提供混合语义检索、文档全文读取与带引用的 RAG/Agent 问答。"
+      },
+      "author": "Onetaway",
+      "homepage": "https://github.com/Onetaway/agh-weknora",
+      "repository": {
+        "url": "https://github.com/Onetaway/agh-weknora"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "weknora",
+          "rag",
+          "retrieval",
+          "knowledge-base",
+          "agnes"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1797931179,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Onetaway/agh-weknora",
+            "commit": "2c25d0a783f8ddb32b28abe2edd0bc571ec56990"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool"
+          ]
+        }
+      ]
     }
   ]
 }

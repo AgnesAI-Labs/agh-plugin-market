@@ -142,5 +142,6 @@ Do not add or change `engines.agh` in a type-maintenance PR. Missing or invalid 
 | [AgentMemory](https://github.com/Onetaway/agh) | `@agentmemory/agh` | `0.9.38` |
 | [Eval Agent Workbench](https://github.com/wufangyong12138/agh-eval-plugin) | `@wufangyong12138/eval-workbench` | `1.3.6` |
 | [AGH CI&#47;CD](https://github.com/zhiFangCloud/agh-cicd-plugin) | `@zhifangcloud/agh-cicd-plugin` | `0.5.8` |
+| [&#64;aerovato&#47;operator&#45;codex](https://github.com/AgnesAI-Labs/operator-codex) | `@aerovato/operator-codex` | `0.6.1` |
 
 <!-- market-catalog:end -->

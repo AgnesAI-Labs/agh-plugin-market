@@ -1872,6 +1872,52 @@
           ]
         }
       ]
+    },
+    {
+      "name": "@aerovato/operator-codex",
+      "title": {
+        "en": "@aerovato/operator-codex",
+        "zh-cn": "@aerovato/operator-codex"
+      },
+      "description": {
+        "en": "Operator Memory adapter for AGH: injects the Operator preamble as a context section and bundles the user/project setup skills.",
+        "zh-cn": "Operator Memory adapter for AGH: injects the Operator preamble as a context section and bundles the user/project setup skills."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/operator-codex",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/operator-codex"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "memory",
+          "operator",
+          "context",
+          "skills"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.6.1",
+          "publishTimestamp": 1797975122,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/operator-codex",
+            "commit": "046030d14cb2d721a4885a3eac5f17943b2443cc"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -141,5 +141,6 @@
 | [Next AI Draw&#46;io 绘图](https://github.com/Onetaway/agh-mcp-server) | `@next-ai-drawio/agh-mcp-server` | `0.4.16` |
 | [AgentMemory 跨代理记忆](https://github.com/Onetaway/agh) | `@agentmemory/agh` | `0.9.38` |
 | [模型评测 Agent 工作台](https://github.com/wufangyong12138/agh-eval-plugin) | `@wufangyong12138/eval-workbench` | `1.3.6` |
+| [&#64;wxg&#45;prc&#45;cpg&#47;browser&#45;skill&#45;plugin](https://github.com/AgnesAI-Labs/browser-skill-plugin) | `@wxg-prc-cpg/browser-skill-plugin` | `0.7.1` |
 
 <!-- market-catalog:end -->

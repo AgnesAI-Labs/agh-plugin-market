@@ -34,5 +34,7 @@ https://github.com/gulimaoxkxin/clipnote-browser-extension
 https://github.com/AgnesAI-Labs/agh-app-posttrain
 https://github.com/AgnesAI-Labs/tmeet
 # pin: https://github.com/AgnesAI-Labs/tmeet 1.1.5 216d826f81ae81e3a5897c27992e1a49b547b230
+https://github.com/AgnesAI-Labs/agh-mnemon
+# pin: https://github.com/AgnesAI-Labs/agh-mnemon 0.1.0 0c46c9bc1424569595e7dde0e77b121b70c03a3f
 https://github.com/AgnesAI-Labs/anysearch-dsh
 # pin: https://github.com/AgnesAI-Labs/anysearch-dsh 0.2.0 8c8e255cf9261637d0d30087326129d5ee89c4ab

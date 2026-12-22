@@ -1063,6 +1063,52 @@
       ]
     },
     {
+      "name": "@mnemon-dev/agh-mnemon",
+      "title": {
+        "en": "@mnemon-dev/agh-mnemon",
+        "zh-cn": "@mnemon-dev/agh-mnemon"
+      },
+      "description": {
+        "en": "Mnemon 跨会话持久记忆插件（AGH 版）：把记忆引擎的 remember / link / recall 协议接入 AGH，提供状态检查、记忆写入、意图感知检索与关系建边；未安装 CLI 时自动使用插件内置的本地记忆引擎。",
+        "zh-cn": "Mnemon 跨会话持久记忆插件（AGH 版）：把记忆引擎的 remember / link / recall 协议接入 AGH，提供状态检查、记忆写入、意图感知检索与关系建边；未安装 CLI 时自动使用插件内置的本地记忆引擎。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-mnemon",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-mnemon"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agh",
+          "plugin",
+          "memory",
+          "mnemon",
+          "persistent-memory"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797645503,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-mnemon",
+            "commit": "0c46c9bc1424569595e7dde0e77b121b70c03a3f"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
       "name": "@anysearch/anysearch-dsh",
       "title": {
         "en": "@anysearch/anysearch-dsh",

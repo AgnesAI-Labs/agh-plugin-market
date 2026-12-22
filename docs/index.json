@@ -1824,6 +1824,54 @@
           ]
         }
       ]
+    },
+    {
+      "name": "@zhifangcloud/agh-cicd-plugin",
+      "title": {
+        "en": "AGH CI/CD",
+        "zh-cn": "AGH CI/CD 构建部署"
+      },
+      "description": {
+        "en": "Build, test and deploy projects from AGH: local Docker builds and SSH Runner builds are the primary paths, with optional DevOps platform access. Manage workflows, run history and configuration from the sidebar or by chatting with the Agent.",
+        "zh-cn": "在 AGH 中构建、测试和部署项目：以本地 Docker 构建和 SSH Runner 构建为主，DevOps 平台接入作为可选补充。可在侧栏管理工作流、运行记录与配置，也可在对话中让 Agent 执行。"
+      },
+      "author": "zhiFangCloud",
+      "homepage": "https://github.com/zhiFangCloud/agh-cicd-plugin",
+      "repository": {
+        "url": "https://github.com/zhiFangCloud/agh-cicd-plugin"
+      },
+      "metadata": {
+        "keywords": [
+          "cicd",
+          "docker",
+          "deployment",
+          "build",
+          "ssh",
+          "runner"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.5.7",
+          "publishTimestamp": 1797938220,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/zhiFangCloud/agh-cicd-plugin",
+            "commit": "03dddb28f3afc6c25b707e014672ad11a315582a"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <1.0.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "ui",
+            "service"
+          ]
+        }
+      ]
     }
   ]
 }

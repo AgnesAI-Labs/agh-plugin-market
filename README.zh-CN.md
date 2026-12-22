@@ -135,5 +135,6 @@
 | [&#64;titanwings&#47;distilly](https://github.com/AgnesAI-Labs/distilly) | `@titanwings/distilly` | `1.0.0` |
 | [&#64;wxg&#45;prc&#45;cpg&#47;browser&#45;skill&#45;agh&#45;plugin](https://github.com/AgnesAI-Labs/browser-skill-agh-plugin) | `@wxg-prc-cpg/browser-skill-agh-plugin` | `0.7.0` |
 | [&#64;aerovato&#47;operator&#45;claude&#45;code](https://github.com/AgnesAI-Labs/operator-claude-code) | `@aerovato/operator-claude-code` | `0.4.0` |
+| [模型评测 Agent 工作台](https://github.com/wufangyong12138/agh-eval-plugin) | `@wufangyong12138/eval-workbench` | `1.3.3` |
 
 <!-- market-catalog:end -->

@@ -12,16 +12,16 @@
 
 **首次上架或提交新版之前，插件仓库必须已设置 GitHub 话题（Topic）`agh-plugin`。** 打开插件仓库首页，点击 **About** 旁的齿轮，在 **Topics** 中添加 `agh-plugin` 并保存。如果你不能编辑仓库设置，请让仓库管理员添加，等到 **About** 中能看到该话题再开市场 PR。这是插件仓库的 Topic，不是 PR 标签，也不是 Git 发版 tag。它让别人能从 [GitHub 话题页](https://github.com/topics/agh-plugin)找到该仓库，但不等于上架。
 
-每次投稿新版本，都要在打 tag 前将实际支持的 AGH 版本范围写入根 `package.json` 的 `engines.agh`。范围不能为空或只有空白，最多 500 个 UTF-16 代码单元，须用 AGH 支持的语法，例如 `">=1.2.0 <2.0.0"`。不要用 `||` 或连字符范围。
+每次投稿新版本，都要在打 tag 前将实际支持的 AGH 发行版本范围写入根 `package.json` 的 `engines.agh`（例如当前 `0.x` 发行版写 `">=0.1.0 <1.0.0"`；这是 AGH 产品版本号，与 `agnes.plugins[].apiRange` 如 `"^5.0.0"` 区分）。范围不能为空或只有空白，最多 500 个 UTF-16 代码单元，须用 AGH 支持的语法（`*`、精确版本、`^`、`~`、`x` 通配与空格分隔的比较条件）。不要用 `||` 或连字符范围。
 
-`package.json` 的 `name` 和 `version` 必须与市场条目一致。`agnes.provides` 至少填写一种插件类型，各值不得重复，可选 `tool`、`loop`、`model-adapter`、`mcp`、`skills`、`ui`、`bundle`、`service`。这些标签只描述包里有什么，不授予权限。不要使用 `agnes.extensions` 或根目录下的 `agnes.extension.json`。如果已有插件，请保留实际的声明；下面是一份无需编写入口代码的只读 Bundle 示例：
+`package.json` 的 `name` 和 `version` 必须与市场条目一致。`agnes.provides` 至少填写一种插件类型，各值不得重复，可选 `tool`、`loop`、`model-adapter`、`mcp`、`skills`、`ui`、`bundle`、`service`（AGH 本身还支持用于 IM 渠道适配器的 `channel`，但当前市场索引校验器仅接受这八种标签）。这些标签只描述包里有什么，不授予权限。不要使用 `agnes.extensions` 或根目录下的 `agnes.extension.json`。如果已有插件，请保留实际的声明；下面是一份无需编写入口代码的只读 Bundle 示例：
 
 ```json
 {
   "name": "@octo-cat/example",
   "version": "1.2.3",
   "license": "MIT",
-  "engines": { "agh": ">=1.2.0 <2.0.0" },
+  "engines": { "agh": ">=0.1.0 <1.0.0" },
   "agnes": {
     "provides": ["bundle"],
     "bundles": {
@@ -36,8 +36,9 @@
 ```
 
 - 除了清单中的 `license`，还要在仓库根目录提交相应的 `LICENSE` 文件（审核也识别 `LICENCE` 或 `COPYING`）。示例用的是 MIT，请按实际授权填写。
-- 如果声明了 `agnes.plugins`，每个插件条目都要有非空的 `export` 和 `apiRange`；有插件条目时，清单还要有 `main` 或 `exports`。自动准入要求每个显式插件条目的 `capabilities` 都是空对象 `{}`；上面的 Bundle 没有插件条目，不必补这个字段。确实需要能力时请如实声明，走人工审核，不要隐瞒权限。
-- 入口、客户端描述文件及其入口和皮肤 CSS、图标等声明的本地资源，都必须在 tag 指向的 Git 提交中。如果入口指向构建产物，请在发版前把所需产物提交到 Git；只存在于本地、GitHub Release 附件或 npm 上的不算。准备插件时，可参阅 AGH 的[插件类型指南](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/extend/choose-a-plugin-type.zh-CN.md)和 [Bundle 指南](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/extend/bundles-and-profiles.zh-CN.md)。
+- 如果声明了 `agnes.plugins`，每个插件条目都要有非空的 `export` 和经过测试的 `apiRange`（当前 AGH Extension API 为 `5.32.0`，常见插件声明 `"^5.0.0"`；使用任务交接或自定义只读导航卡片时声明 `"^5.31.0"` 或 `"^5.32.0"`）；有插件条目时，清单还要有 `main` 或 `exports`。每条 `agnes.plugins` 记录只能使用 AGH 文档规定的 15 个字段（`export`、`apiRange`、`id`、`runtime`、`config`、`configSchema`、`configReload`、`default`、`provide`、`inject`、`optionalInject`、`services`、`capabilities`、`uiEntries`、`metadata`）；在插件条目上放 `name`、`title`、`description`、`author` 等未知字段会被 AGH 在安装时拒绝。自动准入要求每个显式插件条目的 `capabilities` 都是空对象 `{}`；上面的 Bundle 没有插件条目，不必补这个字段。确实需要能力时请如实声明，走人工审核，不要隐瞒权限。
+- 如果 `package.json` 已声明 `agnes`，AGH 会把仓库按插件包处理，不再把根目录的 `mcp.json` 当作独立 MCP 导入；请通过 AGH 插件或 [MCP](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/guide/mcp.zh-CN.md) 规范声明 MCP 集成。
+- 入口、客户端描述文件及其入口和皮肤 CSS、图标、以及可选的根级 `agnesDocs` Markdown 文件（用于已安装插件的 **文档** 页签）等声明的本地资源，都必须在 tag 指向的 Git 提交中。如果入口指向构建产物，请在发版前把所需产物提交到 Git；只存在于本地、GitHub Release 附件或 npm 上的不算。不要提交 `node_modules`、`.git` 或 `fixtures/out`：除导致审核覆盖缺口外，AGH 自身也会以 `excluded-directory` 拒绝包含这些目录的 Git 来源安装。准备插件时，可参阅 AGH 的[插件类型指南](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/extend/choose-a-plugin-type.zh-CN.md)、[插件元数据指南](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/extend/plugin-metadata.zh-CN.md)（含 `agnes.metadata`、`agnesDocs` 与 `agnes.sharedTools`）和 [Bundle 指南](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/extend/bundles-and-profiles.zh-CN.md)。
 
 <a name="plugin-ui-before-submission"></a>
 
@@ -45,20 +46,21 @@
 
 首次上架或提交新版时，先确定插件在 AGH 中如何呈现。市场收录和静态发版审核不会安装、信任或启用插件。在 AGH 中安装、信任并启用插件后，后端功能可按原有权限使用，但这并不授权插件在官方工作台加载原生 JavaScript 或 CSS。
 
-原生界面的批准只针对审阅过的具体客户端。`documentAdmission` 由 AGH 生成，不是插件清单或市场索引字段。`provides` 中的 `ui` 标签不授予任何权限。
+AGH 只通过两条显式批准路径加载第三方原生界面：**追加插件界面**（在不接管工作台的前提下提供侧栏页面与按需会话面板），或在 **设置 → 界面与应用** 中**采用应用或选择呈现角色**。原生界面的批准只针对审阅过的具体客户端。`documentAdmission` 由 AGH 生成（追加界面对应 `approved-additive`），不是插件清单或市场索引字段。`provides` 中的 `ui` 标签不授予任何权限。
 
 | 你的需求 | 推荐方式 |
 | --- | --- |
 | 没有界面 | 沿用现有的上架或更新流程。 |
 | 在设置、侧栏或工作台提供简短说明或配置入口 | 在受信任且已启用的托管安装中使用可选的 [`agnes.plugins[].uiEntries`](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/develop/frontend.zh-CN.md)。AGH 渲染入口，不加载插件的 JavaScript 或 CSS。 |
-| 会话中的卡片、表格或表单 | 优先使用官方 [Intelligent UI](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/develop/intelligent-ui-web.zh-CN.md)。无需采用整个应用，也不接受生成的 JavaScript。 |
-| 原生页面、工作台标签页或替换标准界面 | 声明实际提供的页面及其位置，或要替换的[界面角色](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/extend/presentations.zh-CN.md)。在 **设置 → 应用**中[预览并明确采用应用](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/extend/applications.zh-CN.md)，或在适用时明确选择该界面角色。 |
+| 会话中的卡片、表格、表单或只读内联导航卡片 | 优先使用官方 [Intelligent UI](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/develop/intelligent-ui-web.zh-CN.md)。工具与绑定唤醒也可附带[只读内联导航卡片](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/extend/workbench-panels.zh-CN.md#只读内联导航卡片)（`ToolResult.details.navigationCard` 或 `BoundWakeInput.navigationCard`，Extension API 5.31.0+；自定义只读组件见 5.32.0+）。两者均无需采用整个应用，也不接受生成的 JavaScript。 |
+| 在不接管工作台的前提下增加原生侧栏页面和按需会话面板 | 使用[追加插件界面](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/extend/applications.zh-CN.md#不采用应用也能添加插件页面)：省略 `agnes.application`，并在唯一一个已发布的 `lifetime: "profile"` 客户端描述符中设置 `supportsAdditiveUi: true`、稳定的 `client.id` 和唯一的 `homeEntries`（可配合 `ctx.workbenchPanels.register` 会话面板与 Extension API 5.31.0 `ClientContribution.handoffs`）。用户可在安装审阅或插件详情中独立批准和撤销，不影响已采用的应用，也不出现在 **设置 → 界面与应用** 中；参见[添加和撤销插件界面](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/guide/packages.zh-CN.md#add-plugin-interface)。 |
+| 完整应用（品牌、主页、皮肤、智能体、业务工作台）或替换标准界面 | 声明 `agnes.application`，或声明要替换的[界面角色](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/extend/presentations.zh-CN.md)。在 **设置 → 界面与应用** 中[预览并明确采用应用](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/extend/applications.zh-CN.md)，或在适用时明确选择该界面角色。 |
 
 如果提供原生界面，建议用干净的目标 AGH 实例测试拟投稿的确切 tag 和固定提交：
 
-1. 安装、信任并启用插件，不采用应用，也不选择界面角色。确认仍显示官方界面；如插件声称提供后端功能，也确认这些功能可用。
-2. 通过采用应用或选择界面角色，预览并批准该客户端。确认预期界面确实出现，包括插件声明的**更多**菜单页面和工作台标签页。
-3. 撤销批准，确认恢复官方界面。
+1. 安装、信任并启用插件，但不批准原生界面（追加界面时取消勾选 **在当前工作台添加此插件的界面**，完整应用或角色时不采用应用也不选择界面角色）。确认仍显示官方界面；如插件声称提供后端功能，也确认这些功能可用。
+2. 预览并批准该客户端：追加界面可在安装审阅中勾选或进入插件详情选择 **审核并添加界面**；完整应用或呈现角色在 **设置 → 界面与应用** 中采用或选择。确认预期界面确实出现，包括已声明的侧栏页面（官方工作台侧栏超过八项时可滚动查看）和[工作台面板](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/extend/workbench-panels.zh-CN.md)（停靠区超过五个标签页时折叠进 **更多** 菜单）。
+3. 撤销批准（追加界面在插件详情选择 **撤销界面批准**；应用或呈现角色则恢复官方界面、打开 `/?admin` 或运行 `agh app clear`），刷新受影响的工作台标签页，确认恢复官方界面。
 
 在插件 README 或市场 PR 描述中记录实测的 AGH 版本、插件提交、所需的启用和批准步骤，以及测试结果。`engines.agh` 是作者的兼容性声明，不是测试结果。按实际支持的版本填写，不要猜测最低版本。这些是测试建议，不新增市场投稿检查。
 
@@ -66,9 +68,9 @@
 
 如果插件使用可以打包的纯 JavaScript 依赖，推荐在**发版前**用 esbuild、Rollup 等工具把依赖打进入口产物（例如 `dist/index.js`），而不是等用户安装插件后再下载依赖。
 
-1. 打包入口时，把插件运行所需的第三方 JS 一起打进去。AGH 已提供的 SDK 模块应按 [Host 提供的依赖](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/extend/quickstart.zh-CN.md#host-提供的依赖)保留为外部模块，并按需在 `agnes.hostProvidedExternals` 声明兼容范围。
+1. 打包入口时，把插件运行所需的第三方 JS 一起打进去。后端入口应按 [Host 提供的依赖](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/extend/quickstart.zh-CN.md#host-提供的依赖)保留 AGH 已提供的 SDK 模块为外部模块，并按需在 `agnes.hostProvidedExternals` 声明兼容范围。浏览器客户端入口应将宿主 import map 提供的 [`CLIENT_PLATFORM_IMPORTS`](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/packages/protocol/src/client-platform-imports.ts) 共享单例保留为外部模块（例如 `react`、`react/jsx-runtime`、`@agnes/web-client`、`@agnes/web-ui`、`@agnes/protocol`、`@agnes/sdk/browser`、`@agnes/sdk` 及[构建呈现插件](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/extend/presentations.zh-CN.md)列出的公开 renderer），不要重复打包。
 2. 让 `main` 或 `exports` 指向打包产物，把产物和第三方许可证或 `NOTICE` 一起提交到要打 tag 的提交。不提交 `node_modules`。AGH 从市场安装时读取固定的 Git 快照，不会因为仓库里有 npm 锁文件就运行 `npm ci`。
-3. 只有确认发版产物不再需要单独加载某个包，才从发版清单的运行时依赖字段中移除它；构建仍需安装的包可以保留在 `devDependencies`。打 tag 前，建议用干净的 AGH 试用环境验证：不借用开发目录的 `node_modules`，确认插件能安装并正常使用。
+3. 只有确认发版产物不再需要单独加载某个包，才从发版清单的运行时依赖字段中移除它；构建仍需安装的包可以保留在 `devDependencies`。打 tag 前，建议在干净的隔离 `AGH_HOME` 中不借用开发目录的 `node_modules`，直接用 `agh plugins add git:https://github.com/OWNER/REPO#<COMMIT>` 验证固定提交能正常安装和使用。
 
 仍需要独立加载依赖的版本会触发 `RUNTIME_DEPENDENCIES`，继续走人工审核。不要为了通过审核而隐瞒依赖。打包只解决依赖的分发问题：审核仍会扫描产物，其他自动上架规则不变。
 
@@ -160,7 +162,7 @@ git switch -c add-octo-cat-example upstream/main
         "url": "https://github.com/Octo-Cat/agh-example",
         "commit": "0123456789abcdef0123456789abcdef01234567"
       },
-      "engines": { "agh": ">=1.2.0 <2.0.0" }
+      "engines": { "agh": ">=0.1.0 <1.0.0" }
     }
   ]
 }
@@ -259,7 +261,7 @@ git add -- plugins.txt docs/index.json README.md README.zh-CN.md
 
 PR 合入上游 `main` 后，[中文](../README.zh-CN.md#已收录)和[英文](../README.md#listed-plugins) README 表格会一并更新，无需另开 PR。到市场仓库的 **Actions** 查看 Pages 部署；在[线上目录](https://agnesai-labs.github.io/agh-plugin-market/plugins.zh-CN.html)中查找包名，并在[线上索引](https://agnesai-labs.github.io/agh-plugin-market/index.json)中核对版本和提交 SHA。线上索引里能找到正确记录，才说明这一版已经对外发布。
 
-接着打开 AGH 的 **插件 → 市场**，按包名或标题搜索并查看版本。如果线上索引已更新、AGH 仍展示旧结果，可重新打开或刷新市场页面，稍后再查；AGH 可能还在使用本地缓存，页面刷新不一定会立即重新下载索引。如果 PR 已合并但线上索引还不对，查看部署作业的结果，不要为同一版本重复开 PR。
+接着打开 AGH 的 **插件 → 插件市场**，选择 **社区** 或 **全部来源**，按包名或标题搜索后点击 **查看**，核对声明类型、AGH 兼容性、版本提交时间和固定提交，并可用 **检查安装条件** 验证该提交。本地 daemon 会在后台同步市场索引（启动后约 10–30 秒首次同步，此后约每六小时同步一次）。如果线上索引已更新、AGH 仍展示旧结果，可等待同步完成后重新打开或刷新页面；页面刷新按钮只重读本地状态，不会强制远程同步。如果 PR 已合并但线上索引还不对，查看部署作业的结果，不要为同一版本重复开 PR。
 
 ## 已上架后：发新版或下架
 

@@ -141,5 +141,6 @@
 | [Next AI Draw&#46;io 绘图](https://github.com/Onetaway/agh-mcp-server) | `@next-ai-drawio/agh-mcp-server` | `0.4.16` |
 | [AgentMemory 跨代理记忆](https://github.com/Onetaway/agh) | `@agentmemory/agh` | `0.9.38` |
 | [模型评测 Agent 工作台](https://github.com/wufangyong12138/agh-eval-plugin) | `@wufangyong12138/eval-workbench` | `1.3.6` |
+| [&#64;open&#45;pets&#47;claude](https://github.com/AgnesAI-Labs/claude) | `@open-pets/claude` | `5.0.0` |
 
 <!-- market-catalog:end -->

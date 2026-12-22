@@ -141,5 +141,6 @@ Do not add or change `engines.agh` in a type-maintenance PR. Missing or invalid 
 | [Next AI Draw&#46;io](https://github.com/Onetaway/agh-mcp-server) | `@next-ai-drawio/agh-mcp-server` | `0.4.16` |
 | [AgentMemory](https://github.com/Onetaway/agh) | `@agentmemory/agh` | `0.9.38` |
 | [Eval Agent Workbench](https://github.com/wufangyong12138/agh-eval-plugin) | `@wufangyong12138/eval-workbench` | `1.3.6` |
+| [&#64;wxg&#45;prc&#45;cpg&#47;browser&#45;skill&#45;plugin](https://github.com/AgnesAI-Labs/browser-skill-plugin) | `@wxg-prc-cpg/browser-skill-plugin` | `0.7.1` |
 
 <!-- market-catalog:end -->

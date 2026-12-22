@@ -62,3 +62,5 @@ https://github.com/AgnesAI-Labs/aegis
 # pin: https://github.com/AgnesAI-Labs/aegis 2.17.0 6999027d659cdc62697fe82bcc851184b698654c
 https://github.com/Onetaway/agh-weknora
 # pin: https://github.com/Onetaway/agh-weknora 0.1.1 2c25d0a783f8ddb32b28abe2edd0bc571ec56990
+https://github.com/Onetaway/agh-mcp-server
+# pin: https://github.com/Onetaway/agh-mcp-server 0.4.16 9c67b47c59ada8170ed6b347ffd47f5dc276b5de

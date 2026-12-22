@@ -138,5 +138,6 @@
 | [&#64;lencx&#47;minke&#45;harness&#45;overlay](https://github.com/AgnesAI-Labs/minke-harness-overlay) | `@lencx/minke-harness-overlay` | `0.11.0` |
 | [aegis](https://github.com/AgnesAI-Labs/aegis) | `aegis` | `2.17.0` |
 | [WeKnora 知识库检索](https://github.com/Onetaway/agh-weknora) | `@wxg-prc-cpg/agh-weknora` | `0.1.1` |
+| [Next AI Draw&#46;io 绘图](https://github.com/Onetaway/agh-mcp-server) | `@next-ai-drawio/agh-mcp-server` | `0.4.16` |
 
 <!-- market-catalog:end -->

@@ -1680,6 +1680,53 @@
           ]
         }
       ]
+    },
+    {
+      "name": "@next-ai-drawio/agh-mcp-server",
+      "title": {
+        "en": "Next AI Draw.io",
+        "zh-cn": "Next AI Draw.io 绘图"
+      },
+      "description": {
+        "en": "Create, edit, preview, and export draw.io diagrams with live browser canvas and version history.",
+        "zh-cn": "在实时浏览器画布中创建、编辑与导出 draw.io 图表，支持多页、版本回溯与撤销。"
+      },
+      "author": "Onetaway",
+      "homepage": "https://github.com/Onetaway/agh-mcp-server",
+      "repository": {
+        "url": "https://github.com/Onetaway/agh-mcp-server"
+      },
+      "metadata": {
+        "keywords": [
+          "agh",
+          "agh-plugin",
+          "mcp",
+          "mcp-server",
+          "drawio",
+          "draw.io",
+          "diagram",
+          "flowchart"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.16",
+          "publishTimestamp": 1797931531,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Onetaway/agh-mcp-server",
+            "commit": "9c67b47c59ada8170ed6b347ffd47f5dc276b5de"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool"
+          ]
+        }
+      ]
     }
   ]
 }

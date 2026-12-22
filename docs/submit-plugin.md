@@ -2,7 +2,7 @@
 
 English | [简体中文](submit-plugin.zh-CN.md) · [Market repository](../README.md)
 
-This guide takes you from a public GitHub plugin repository to a listing in **Plugins → Market** in Agnes Harness (AGH). Your plugin stays in your repository. In a single market pull request (PR), update the catalog data and generate both README tables. The listing points to an exact Git commit rather than a branch or a moving tag.
+This guide takes you from a public GitHub plugin repository to a listing in **Plugins → Plugin marketplace** in Agnes Harness (AGH). Your plugin stays in your repository. In a single market pull request (PR), update the catalog data and generate both README tables. The listing points to an exact Git commit rather than a branch or a moving tag.
 
 You need a GitHub account, Git, a text editor, Node.js 24 (also used in CI), and permission to publish a tag in the plugin repository (or a maintainer who can publish it for you). You push to your own fork using your own GitHub account; you do not need market write access or special credentials. There is no public-submitter allowlist or organization membership requirement. The release itself must authorize the account that opens the PR.
 
@@ -16,7 +16,7 @@ Create or use your own **public** GitHub repository. Use its canonical URL, `htt
 
 Place `package.json` in the repository root. Name the package `@<lowercase-github-owner>/<name>`: for `https://github.com/Octo-Cat/agh-example`, use `@octo-cat/example`. The name after the slash starts with a lowercase letter or digit and can also contain `.`, `_`, and `-` after its first character. Keep the full package name at most 214 characters. The scopes `agnes`, `agnesai`, `agnes-ai`, `agnesai-labs`, `agnes-harness`, and `agnes-showcase` are reserved, regardless of case. The package version must be a stable `X.Y.Z` with no `v` prefix in the manifest, no prerelease or build suffix, and no leading zeroes in the components.
 
-Set `engines.agh` in the root `package.json` before tagging every new version you submit. Declare the AGH versions your plugin supports. Use a nonblank range of at most 500 UTF-16 code units with AGH-supported syntax, such as `">=1.2.0 <2.0.0"`. Do not use `||` or hyphen ranges.
+Set `engines.agh` in the root `package.json` before tagging every new version you submit. Declare the AGH release versions your plugin supports (for example, `">=0.1.0 <1.0.0"` on current `0.x` releases; this is the AGH release version, separate from `agnes.plugins[].apiRange` such as `"^5.0.0"`). Use a nonblank range of at most 500 UTF-16 code units with AGH-supported syntax (`*`, exact versions, `^`, `~`, `x` wildcards, and space-separated comparators). Do not use `||` or hyphen ranges.
 
 If you are starting from scratch, this is a minimal read-only [Bundle](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/extend/bundles-and-profiles.md). It publishes a profile that requests a read-only tool policy, without an executable plugin entry:
 
@@ -25,7 +25,7 @@ If you are starting from scratch, this is a minimal read-only [Bundle](https://g
   "name": "@octo-cat/example",
   "version": "1.2.3",
   "license": "MIT",
-  "engines": { "agh": ">=1.2.0 <2.0.0" },
+  "engines": { "agh": ">=0.1.0 <1.0.0" },
   "agnes": {
     "provides": ["bundle"],
     "bundles": {
@@ -39,20 +39,46 @@ If you are starting from scratch, this is a minimal read-only [Bundle](https://g
 }
 ```
 
-For your own package, choose the [plugin kind](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/extend/choose-a-plugin-type.md) that fits. `agnes.provides` must list at least one distinct label from `tool`, `loop`, `model-adapter`, `mcp`, `skills`, `ui`, `bundle`, and `service`. Do not use `agnes.extensions` or a root `agnes.extension.json` for a market plugin.
+For your own package, choose the [plugin kind](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/extend/choose-a-plugin-type.md) that fits, and see [plugin metadata](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/extend/plugin-metadata.md) for optional package display fields (`agnes.metadata`), local package docs (`agnesDocs`), and shared tools (`agnes.sharedTools`). `agnes.provides` must list at least one distinct label from `tool`, `loop`, `model-adapter`, `mcp`, `skills`, `ui`, `bundle`, and `service` (AGH itself also recognizes `channel` for IM channel adapters, but the market index validator currently accepts only those eight labels). Do not use `agnes.extensions` or a root `agnes.extension.json` for a market plugin.
 
 - Add a root `LICENSE` file with the terms you declare in `package.json` (`MIT` is only an example; a root `COPYING` file also counts). Both the manifest declaration and the file are checked.
-- Commit the actual runtime files needed from Git, including build output if the manifest points to it. Local paths in `main`, `exports`, client descriptors and their entry or skin files, and declared icon or brand assets must resolve to files in the tagged tree. Use concrete export paths, not wildcard patterns. A package with explicit `agnes.plugins` entries needs `main` or `exports`; each entry needs a nonempty `export` and `apiRange`.
+- Commit the actual runtime files needed from Git, including build output if the manifest points to it. Local paths in `main`, `exports`, client descriptors and their entry or skin files, declared icon or brand assets, and optional root `agnesDocs` Markdown files must resolve to files in the tagged tree. Use concrete export paths, not wildcard patterns.
+- A package with explicit `agnes.plugins` entries needs `main` or `exports`; each entry needs a nonempty `export` and a tested `apiRange` (current AGH Extension API is `5.32.0`, so typical plugins declare `"^5.0.0"`, or `"^5.31.0"` / `"^5.32.0"` when using task handoffs or custom read-only navigation cards). Keep each `agnes.plugins` entry to the documented AGH entry keys (`export`, `apiRange`, `id`, `runtime`, `config`, `configSchema`, `configReload`, `default`, `provide`, `inject`, `optionalInject`, `services`, `capabilities`, `uiEntries`, `metadata`); AGH rejects unknown fields such as `name`, `title`, `description`, or `author` during installation.
+- If `package.json` declares `agnes`, AGH treats the repository as a plugin package and does not import a standalone root `mcp.json`; declare MCP integrations through supported AGH plugin or [MCP](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/guide/mcp.md) contracts.
 - For automatic public admission, every explicit `agnes.plugins` entry must have `"capabilities": {}`. A data-only Bundle like the example has no such entries and needs no capability declaration. Declare the capabilities you actually need: nonempty capabilities, install lifecycle scripts, runtime dependencies (including optional, peer, and bundled dependencies), or sensitive API references such as environment access, network calls, or child processes require manual review.
-- Do not commit secrets or machine-local credentials. Keep the release reviewable: links, submodules, Git LFS pointers, unsupported or unsafe paths, `node_modules`, and `fixtures/out` leave gaps in review coverage. Opaque archives, native code, and unrecognized binary files are not covered; recognized media may be listed but its binary contents are not scanned. Keep the tagged tree within the review limits of 4,000 files, 8 MiB per file, and 40 MiB total.
+- Do not commit secrets or machine-local credentials. Keep the release reviewable: links, submodules, Git LFS pointers, unsupported or unsafe paths, `node_modules`, and `fixtures/out` leave gaps in review coverage, and AGH itself refuses Git installs containing `node_modules`, `.git`, or `fixtures/out` (`excluded-directory`). Opaque archives, native code, and unrecognized binary files are not covered; recognized media may be listed but its binary contents are not scanned. Keep the tagged tree within the review limits of 4,000 files, 8 MiB per file, and 40 MiB total.
+
+<a name="plugin-ui-before-submission"></a>
+
+### Choose your plugin UI before submission
+
+For a first listing or an update, choose how your plugin should appear in AGH. Market listing and static release review do not install, trust, or enable the plugin. Installing, trusting, and enabling it in AGH can make its backend features available under their existing permissions, but does not authorize its native JavaScript or CSS in the official Workbench.
+
+AGH admits third-party native UI only through explicit approval of the exact reviewed client: either **additive plugin UI** (for sidebar pages and contextual session panels without taking over the workbench) or **application adoption / presentation role choice** in **Settings → Interface & apps**. AGH produces `documentAdmission` (including `approved-additive` for additive UI). It is not a plugin manifest or market index field. The `ui` label in `provides` grants no permission.
+
+| What you need | Which path to use |
+| --- | --- |
+| No UI | Keep the existing submission or update flow. |
+| Short explanation or configuration link in Settings, the sidebar, or the Workbench | Use optional [`agnes.plugins[].uiEntries`](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/develop/frontend.md) on a managed install that is trusted and enabled. AGH renders the entry without loading plugin JavaScript or CSS. |
+| Session cards, tables, forms, or read-only inline navigation cards | Prefer official [Intelligent UI](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/develop/intelligent-ui-web.md). Tools and bound wakes can also emit read-only [inline navigation cards](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/extend/workbench-panels.md#read-only-inline-navigation-cards) (`ToolResult.details.navigationCard` or `BoundWakeInput.navigationCard`, Extension API 5.31.0+; custom read-only components in 5.32.0+). Neither requires full application adoption or accepts generated JavaScript. |
+| Native sidebar pages and contextual session panels without taking over the workbench | Use [additive plugin UI](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/extend/applications.md#offer-pages-without-application-adoption): omit `agnes.application` and set `supportsAdditiveUi: true` on one published `lifetime: "profile"` client descriptor with a stable `client.id` and unique `homeEntries` (plus optional `ctx.workbenchPanels.register` session panels and Extension API 5.31.0 `ClientContribution.handoffs`). Users approve or revoke it during install review or in plugin details without changing their adopted application or appearing in **Settings → Interface & apps**; see [adding and revoking plugin interfaces](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/guide/packages.md#add-plugin-interface). |
+| Full application (brand, home, skin, agents, conversation workbench) or standard interface replacement | Declare `agnes.application` or the [presentation role](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/extend/presentations.md) you replace. In **Settings → Interface & apps**, [preview and explicitly adopt the application](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/extend/applications.md), or explicitly choose the role where appropriate. |
+
+For native UI, test the exact tag and pinned commit you plan to submit on a clean instance of your target AGH version:
+
+1. Install, trust, and enable the plugin without approving its native UI (clear **Add this plugin’s interface to the current workbench** for additive UI, and do not adopt an application or choose a role). Confirm that the official interface stays in place and that the backend features you claim work, where applicable.
+2. Preview and approve the exact client: use **Review and add interface** (or the install-review option) for additive UI, or adopt the application / choose a role in **Settings → Interface & apps**. Confirm that the intended UI appears, including declared sidebar pages (the official sidebar scrolls when there are more than eight entries) and [Workbench panels](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/extend/workbench-panels.md) (overflowing into **More** beyond five dock tabs).
+3. Revoke the approval (**Revoke interface approval** in plugin details for additive UI, or restore the official interface / open `/?admin` / run `agh app clear` for an application or role), reload affected workbench tabs, and confirm that the official interface returns.
+
+Record the tested AGH version, plugin commit, required enablement and approvals, and results in the plugin README or market PR description. `engines.agh` is your compatibility declaration, not a test result. Declare the versions you actually support rather than guessing a minimum. These are testing recommendations, not new market submission checks.
 
 ### Bundle third-party JavaScript for release
 
 If your plugin uses pure JavaScript dependencies that can be bundled, use a tool such as esbuild or Rollup **before tagging the release**. Include those dependencies in the output (for example, `dist/index.js`) instead of relying on users to download them after installing the plugin.
 
-1. Bundle the third-party JavaScript your entry needs at runtime. Keep SDK modules supplied by AGH external as described in [Host-provided dependencies](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/extend/quickstart.md#host-provided-dependencies), and declare compatible ranges in `agnes.hostProvidedExternals` as needed.
+1. Bundle the third-party JavaScript your entry needs at runtime. For backend entries, keep SDK modules supplied by AGH external as described in [Host-provided dependencies](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/extend/quickstart.md#host-provided-dependencies) and declare compatible ranges in `agnes.hostProvidedExternals` as needed. For browser client entries, keep the host import-map singletons in [`CLIENT_PLATFORM_IMPORTS`](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/packages/protocol/src/client-platform-imports.ts) external (such as `react`, `react/jsx-runtime`, `@agnes/web-client`, `@agnes/web-ui`, `@agnes/protocol`, `@agnes/sdk/browser`, `@agnes/sdk`, and the optional public renderers in [Build a presentation plugin](https://github.com/AgnesAI-Labs/agnes-harness/blob/main/docs/extend/presentations.md)) rather than bundling duplicate copies.
 2. Point `main` or `exports` at the bundled output. Commit that output and the required third-party licenses or `NOTICE` files in the release commit. Do not commit `node_modules`. AGH installs the pinned Git snapshot from the market; an npm lockfile in the repository does not cause AGH to run `npm ci`.
-3. Remove a package from runtime dependency fields only if the release output no longer needs to load it separately. Packages still needed at build time can stay in `devDependencies`. Before tagging, try installing and using the plugin in a clean AGH environment without your development checkout's `node_modules`.
+3. Remove a package from runtime dependency fields only if the release output no longer needs to load it separately. Packages still needed at build time can stay in `devDependencies`. Before tagging, test installing and using the pinned Git commit in a clean AGH environment without your development checkout's `node_modules` (for example, `agh plugins add git:https://github.com/OWNER/REPO#<COMMIT>` in an isolated `AGH_HOME`).
 
 Releases that still need separately loaded dependencies are flagged as `RUNTIME_DEPENDENCIES` and require manual review. Do not hide dependencies to pass review. Bundling changes how dependencies are delivered: the reviewer still scans the output, and the other automatic-admission rules still apply.
 
@@ -138,7 +164,7 @@ Make the data changes in these two files:
         "url": "https://github.com/Octo-Cat/agh-example",
         "commit": "0123456789abcdef0123456789abcdef01234567"
       },
-      "engines": { "agh": ">=1.2.0 <2.0.0" }
+      "engines": { "agh": ">=0.1.0 <1.0.0" }
     }
   ]
 }
@@ -228,9 +254,11 @@ Open the PR's `market / validate-index` check and the `market / review-release` 
 
 `needs-review`, `failed`, and `incomplete` never qualify for automatic merge. Handle the reported issue or seek maintainer review. The report is advisory; the [publisher](../README.md#unattended-review-merge-and-publish) runs a fresh review and GitHub still requires the index check on an up-to-date PR.
 
-Once merged, the [English](../README.md#listed-plugins) and [Chinese](../README.zh-CN.md#已收录) README tables on `main` show the new name and version. There is no separate README PR. Follow the GitHub Actions Pages deployment and verify your new version in the [live catalog](https://agnesai-labs.github.io/agh-plugin-market/plugins.html) and [published index](https://agnesai-labs.github.io/agh-plugin-market/index.json). Then open **Plugins → Market** in AGH, select **Community** or **All sources**, and search for your package. If the Pages index has the new version but AGH does not show it yet, the daemon may still be using its local cache. Try refreshing the view after the daemon has synchronized; the UI refresh rereads local state, not the remote index. Market listing enables discovery, not automatic installation or trust.
+Once merged, the [English](../README.md#listed-plugins) and [Chinese](../README.zh-CN.md#已收录) README tables on `main` show the new name and version. There is no separate README PR. Follow the GitHub Actions Pages deployment and verify your new version in the [live catalog](https://agnesai-labs.github.io/agh-plugin-market/plugins.html) and [published index](https://agnesai-labs.github.io/agh-plugin-market/index.json). Then open **Plugins → Plugin marketplace** in AGH, select **Community** or **All sources**, search for your package, and choose **View** to inspect its declared types, AGH compatibility, Git commit time, and pinned commit (and use **Check installation** to verify the pinned commit). The local daemon syncs the market index in the background (about 10–30 seconds after startup and about every six hours). If the Pages index has the new version but AGH does not show it yet, the daemon may still be using its local cache; wait for synchronization and refresh the view. The UI refresh button rereads local state, not the remote index. Market listing enables discovery, not automatic installation or trust.
 
 ## Publish an update or remove a listing
+
+For a plugin with a UI, use the [plugin UI guidance in step 1](#plugin-ui-before-submission) for the new version.
 
 For an update, confirm the plugin repository still has the `agh-plugin` Topic, then repeat the release and account-authorization steps with a new stable version **strictly higher than every version currently listed for that package**. In the catalog data, change only its `versions` array and the matching pins in `plugins.txt`; keep the source URL line, row order, other fields, and other listings intact. Add a pin for the new version, with no `v` prefix and the full commit SHA. For example (replace the version and SHA with the real new values):
 

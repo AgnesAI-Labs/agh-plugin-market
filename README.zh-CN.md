@@ -26,6 +26,8 @@
 
 请阅读[公开插件上架教程](docs/submit-plugin.zh-CN.md)，按步骤准备插件和发版授权、提交并检查市场 PR，以及确认上架、更新版本或下架。
 
+如果首次上架或更新的插件带有界面，请参阅[如何在投稿前选择和测试插件界面](docs/submit-plugin.zh-CN.md#plugin-ui-before-submission)。
+
 首次上架或提交新版前，必须在插件仓库设置 `agh-plugin` 话题。`market / validate-index` 必过检查会核验话题，并用公开仓库中的确切固定提交复核 `provides`、`engines.agh` 和 Git 提交者时间。范围是作者的兼容性声明，不是安装或兼容性测试结果。没有改动的旧版本不会回源核验。
 
 ### 发版审核（仅报告）
@@ -92,9 +94,9 @@
 
 | 插件 | 包名 | 最新稳定版 |
 | --- | --- | --- |
-| [DevBoard 研发全流程工作台](https://github.com/AgnesAI-Labs/agh-app-devboard) | `@agnes-showcase/devboard` | `3.8.0` |
-| [沙叶 GMP 质量中枢](https://github.com/AgnesAI-Labs/agh-app-pharma-gmp) | `@agnes-showcase/pharma-gmp` | `1.2.5` |
-| [航天研制质量应用](https://github.com/AgnesAI-Labs/agh-app-aerospace-quality) | `@agnes-showcase/aerospace-quality` | `1.1.4` |
+| [DevBoard 研发全流程工作台](https://github.com/AgnesAI-Labs/agh-app-devboard) | `@agnes-showcase/devboard` | `3.8.1` |
+| [沙叶 GMP 质量中枢](https://github.com/AgnesAI-Labs/agh-app-pharma-gmp) | `@agnes-showcase/pharma-gmp` | `1.2.6` |
+| [航天研制质量应用](https://github.com/AgnesAI-Labs/agh-app-aerospace-quality) | `@agnes-showcase/aerospace-quality` | `1.1.5` |
 | [钉钉渠道](https://github.com/lzc970718/agh-plugin-dingtalk) | `@agnes/channel-dingtalk` | `0.3.8` |
 | [飞书渠道](https://github.com/lzc970718/agh-plugin-feishu) | `@agnes/channel-feishu` | `0.1.3` |
 | [微信渠道](https://github.com/lzc970718/agh-plugin-wechat) | `@agnes/channel-wechat` | `0.1.3` |
@@ -117,6 +119,15 @@
 | [视频剪辑台](https://github.com/wblxr408/agh-video-editing-studio) | `@wblxr408/video-editing-studio` | `2.0.0` |
 | [Reactive Resume](https://github.com/yuhe520521/agh-plugin-reactive-resume) | `@yuhe520521/reactive-resume` | `0.2.0` |
 | [BugX 自主代码审查](https://github.com/Bencibr/agh-plugin-bugx) | `@bencibr/bugx` | `0.1.4` |
+| [ClipNote 随手记](https://github.com/gulimaoxkxin/clipnote-browser-extension) | `@gulimaoxkxin/clipnote` | `1.1.5` |
+| [AGH 后训练](https://github.com/AgnesAI-Labs/agh-app-posttrain) | `@agh/posttrain-plugin` | `0.23.33` |
+| [&#64;tencentcloud&#47;tmeet](https://github.com/AgnesAI-Labs/tmeet) | `@tencentcloud/tmeet` | `1.1.5` |
+| [&#64;mnemon&#45;dev&#47;agh&#45;mnemon](https://github.com/AgnesAI-Labs/agh-mnemon) | `@mnemon-dev/agh-mnemon` | `0.1.0` |
+| [&#64;anysearch&#47;anysearch&#45;dsh](https://github.com/AgnesAI-Labs/anysearch-dsh) | `@anysearch/anysearch-dsh` | `0.2.0` |
+| [&#64;open&#45;pets&#47;agent&#45;events](https://github.com/AgnesAI-Labs/agent-events) | `@open-pets/agent-events` | `5.0.0` |
+| [bloomtutor&#45;dsh](https://github.com/AgnesAI-Labs/bloomtutor-dsh) | `bloomtutor-dsh` | `0.1.0` |
+| [huashu&#45;excel](https://github.com/AgnesAI-Labs/huashu-excel) | `huashu-excel` | `1.1.0` |
+| [de&#45;anthropocentric&#45;research&#45;engine](https://github.com/AgnesAI-Labs/de-anthropocentric-research-engine) | `de-anthropocentric-research-engine` | `4.0.1` |
 | [Agnes 桌宠](https://github.com/wblxr408/agh-desktop-pet) | `@wblxr408/desktop-pet` | `0.1.3` |
 
 <!-- market-catalog:end -->

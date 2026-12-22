@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -987,7 +1006,59 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@tencentcloud/tmeet",
+      "title": {
+        "en": "@tencentcloud/tmeet",
+        "zh-cn": "@tencentcloud/tmeet"
+      },
+      "description": {
+        "en": "腾讯会议 CLI 接入：把 tmeet 的会议、录制、报告、会中控制与事件命令按只读/写入两档注册为 AGH 工具，并随包分发上游场景手册与命令参考技能。",
+        "zh-cn": "腾讯会议 CLI 接入：把 tmeet 的会议、录制、报告、会中控制与事件命令按只读/写入两档注册为 AGH 工具，并随包分发上游场景手册与命令参考技能。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/tmeet",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/tmeet"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "tencent-meeting",
+          "tmeet",
+          "meeting",
+          "cli"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.1.5",
+          "publishTimestamp": 1797910651,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/tmeet",
+            "commit": "216d826f81ae81e3a5897c27992e1a49b547b230"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
         }
       ]
     }

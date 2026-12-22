@@ -58,3 +58,5 @@ https://github.com/AgnesAI-Labs/operator-claude-code
 # pin: https://github.com/AgnesAI-Labs/operator-claude-code 0.4.0 7d25d54b6b9ad3c3a121522556452ecb1c36b436
 https://github.com/AgnesAI-Labs/minke-harness-overlay
 # pin: https://github.com/AgnesAI-Labs/minke-harness-overlay 0.11.0 8127033025baa115ddd990e6541b176316de0f27
+https://github.com/AgnesAI-Labs/aegis
+# pin: https://github.com/AgnesAI-Labs/aegis 2.17.0 6999027d659cdc62697fe82bcc851184b698654c

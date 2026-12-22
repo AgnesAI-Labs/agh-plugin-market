@@ -1592,6 +1592,49 @@
           ]
         }
       ]
+    },
+    {
+      "name": "aegis",
+      "title": {
+        "en": "aegis",
+        "zh-cn": "aegis"
+      },
+      "description": {
+        "en": "Aegis method pack: disciplined engineering skills (planning, debugging, review, verification) that make AI coding agents trustworthy.",
+        "zh-cn": "Aegis method pack: disciplined engineering skills (planning, debugging, review, verification) that make AI coding agents trustworthy."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/aegis",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/aegis"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agent-skills",
+          "aegis",
+          "method-pack"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "2.17.0",
+          "publishTimestamp": 1797585175,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/aegis",
+            "commit": "6999027d659cdc62697fe82bcc851184b698654c"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
     }
   ]
 }

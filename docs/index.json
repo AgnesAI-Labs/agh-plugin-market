@@ -1872,6 +1872,51 @@
           ]
         }
       ]
+    },
+    {
+      "name": "agh-prompt-coach",
+      "title": {
+        "en": "agh-prompt-coach",
+        "zh-cn": "agh-prompt-coach"
+      },
+      "description": {
+        "en": "Prompt Coach — prompt method library, deterministic draft analysis, source-preserving rewrite checks and a revision-guarded personal snippet library.",
+        "zh-cn": "Prompt Coach — prompt method library, deterministic draft analysis, source-preserving rewrite checks and a revision-guarded personal snippet library."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-prompt-coach",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-prompt-coach"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "prompt-engineering",
+          "prompt-editor",
+          "method-cards",
+          "rewrite-check"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.29",
+          "publishTimestamp": 1797960691,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-prompt-coach",
+            "commit": "74fe4deed0001c72baffc60a10c402732f903c49"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
     }
   ]
 }

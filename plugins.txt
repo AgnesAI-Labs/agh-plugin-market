@@ -56,4 +56,14 @@ https://github.com/AgnesAI-Labs/browser-skill-agh-plugin
 # pin: https://github.com/AgnesAI-Labs/browser-skill-agh-plugin 0.7.0 9d0a28f2db438509d3faaae3e1e539ab8f7ed674
 https://github.com/AgnesAI-Labs/operator-claude-code
 # pin: https://github.com/AgnesAI-Labs/operator-claude-code 0.4.0 7d25d54b6b9ad3c3a121522556452ecb1c36b436
+https://github.com/AgnesAI-Labs/minke-harness-overlay
+# pin: https://github.com/AgnesAI-Labs/minke-harness-overlay 0.11.0 8127033025baa115ddd990e6541b176316de0f27
+https://github.com/AgnesAI-Labs/aegis
+# pin: https://github.com/AgnesAI-Labs/aegis 2.17.0 6999027d659cdc62697fe82bcc851184b698654c
+https://github.com/Onetaway/agh-weknora
+# pin: https://github.com/Onetaway/agh-weknora 0.1.1 2c25d0a783f8ddb32b28abe2edd0bc571ec56990
+https://github.com/Onetaway/agh-mcp-server
+# pin: https://github.com/Onetaway/agh-mcp-server 0.4.16 9c67b47c59ada8170ed6b347ffd47f5dc276b5de
+https://github.com/Onetaway/agh
+# pin: https://github.com/Onetaway/agh 0.9.38 d535dfdb9f7add1051ea3037221534428cb10908
 https://github.com/wufangyong12138/agh-eval-plugin

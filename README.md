@@ -135,6 +135,11 @@ Do not add or change `engines.agh` in a type-maintenance PR. Missing or invalid 
 | [&#64;titanwings&#47;distilly](https://github.com/AgnesAI-Labs/distilly) | `@titanwings/distilly` | `1.0.0` |
 | [&#64;wxg&#45;prc&#45;cpg&#47;browser&#45;skill&#45;agh&#45;plugin](https://github.com/AgnesAI-Labs/browser-skill-agh-plugin) | `@wxg-prc-cpg/browser-skill-agh-plugin` | `0.7.0` |
 | [&#64;aerovato&#47;operator&#45;claude&#45;code](https://github.com/AgnesAI-Labs/operator-claude-code) | `@aerovato/operator-claude-code` | `0.4.0` |
-| [Eval Agent Workbench](https://github.com/wufangyong12138/agh-eval-plugin) | `@wufangyong12138/eval-workbench` | `1.3.3` |
+| [&#64;lencx&#47;minke&#45;harness&#45;overlay](https://github.com/AgnesAI-Labs/minke-harness-overlay) | `@lencx/minke-harness-overlay` | `0.11.0` |
+| [aegis](https://github.com/AgnesAI-Labs/aegis) | `aegis` | `2.17.0` |
+| [WeKnora Knowledge Base](https://github.com/Onetaway/agh-weknora) | `@wxg-prc-cpg/agh-weknora` | `0.1.1` |
+| [Next AI Draw&#46;io](https://github.com/Onetaway/agh-mcp-server) | `@next-ai-drawio/agh-mcp-server` | `0.4.16` |
+| [AgentMemory](https://github.com/Onetaway/agh) | `@agentmemory/agh` | `0.9.38` |
+| [Eval Agent Workbench](https://github.com/wufangyong12138/agh-eval-plugin) | `@wufangyong12138/eval-workbench` | `1.3.4` |
 
 <!-- market-catalog:end -->

@@ -52,7 +52,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "3.8.0",
@@ -111,7 +116,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills","service"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills",
+            "service"
+          ]
         },
         {
           "version": "1.2.5",
@@ -170,7 +181,12 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["tool","ui","bundle","skills"]
+          "provides": [
+            "tool",
+            "ui",
+            "bundle",
+            "skills"
+          ]
         },
         {
           "version": "1.1.4",
@@ -899,7 +915,10 @@
           "engines": {
             "agh": ">=1.0.0"
           },
-          "provides": ["skills","bundle"]
+          "provides": [
+            "skills",
+            "bundle"
+          ]
         }
       ]
     },
@@ -987,7 +1006,67 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@wenbin_wb/agh-bridge",
+      "title": {
+        "en": "@wenbin_wb/agh-bridge",
+        "zh-cn": "@wenbin_wb/agh-bridge"
+      },
+      "description": {
+        "en": "AGH 远程连接插件：一键局域网/公网访问工作区（前置代理 + Cloudflare 隧道）与微信 / QQ / 飞书 / Telegram 机器人网关，自带鉴权、SSE 保活、移动端页面适配与隧道自动重启。",
+        "zh-cn": "AGH 远程连接插件：一键局域网/公网访问工作区（前置代理 + Cloudflare 隧道）与微信 / QQ / 飞书 / Telegram 机器人网关，自带鉴权、SSE 保活、移动端页面适配与隧道自动重启。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-bridge",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-bridge"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "remote",
+          "tunnel",
+          "cloudflare",
+          "mobile",
+          "wechat",
+          "qq",
+          "feishu",
+          "telegram",
+          "二维码",
+          "远程连接"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "2.17.13",
+          "publishTimestamp": 1797898526,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-bridge",
+            "commit": "605392325c0115aba21e7b7c2b4a720987f9dad8"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "service",
+            "ui"
+          ]
         }
       ]
     }

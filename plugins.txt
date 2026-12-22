@@ -31,4 +31,20 @@ https://github.com/wblxr408/agh-video-editing-studio
 https://github.com/yuhe520521/agh-plugin-reactive-resume
 https://github.com/Bencibr/agh-plugin-bugx
 https://github.com/gulimaoxkxin/clipnote-browser-extension
+https://github.com/AgnesAI-Labs/agh-app-posttrain
+https://github.com/AgnesAI-Labs/tmeet
+# pin: https://github.com/AgnesAI-Labs/tmeet 1.1.5 216d826f81ae81e3a5897c27992e1a49b547b230
+https://github.com/AgnesAI-Labs/agh-mnemon
+# pin: https://github.com/AgnesAI-Labs/agh-mnemon 0.1.0 0c46c9bc1424569595e7dde0e77b121b70c03a3f
+https://github.com/AgnesAI-Labs/anysearch-dsh
+# pin: https://github.com/AgnesAI-Labs/anysearch-dsh 0.2.0 8c8e255cf9261637d0d30087326129d5ee89c4ab
+https://github.com/AgnesAI-Labs/agent-events
+# pin: https://github.com/AgnesAI-Labs/agent-events 5.0.0 d7dcbf7f9ace74fdfc86508d8daf06217f528cd1
+https://github.com/AgnesAI-Labs/bloomtutor-dsh
+# pin: https://github.com/AgnesAI-Labs/bloomtutor-dsh 0.1.0 a919c2ee78992481cbb4fdf3206db946a4a3ee2f
+https://github.com/AgnesAI-Labs/huashu-excel
+# pin: https://github.com/AgnesAI-Labs/huashu-excel 1.1.0 63fce9fb0c14cb92e270367d1fd8c20d10b4c241
+https://github.com/AgnesAI-Labs/de-anthropocentric-research-engine
+# pin: https://github.com/AgnesAI-Labs/de-anthropocentric-research-engine 4.0.1 db7c234e3fbff27796a29c2a37976013a6f4048a
+https://github.com/wblxr408/agh-desktop-pet
 https://github.com/leozhang325/agh-ddtcorex-maestro-skills

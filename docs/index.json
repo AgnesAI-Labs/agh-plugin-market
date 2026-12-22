@@ -1824,6 +1824,53 @@
           ]
         }
       ]
+    },
+    {
+      "name": "@next-ai-drawio/agh",
+      "title": {
+        "en": "@next-ai-drawio/agh",
+        "zh-cn": "@next-ai-drawio/agh"
+      },
+      "description": {
+        "en": "draw.io diagrams in Agnes: the AI draws on a live canvas you can also edit by hand, with versions and undo.",
+        "zh-cn": "draw.io diagrams in Agnes: the AI draws on a live canvas you can also edit by hand, with versions and undo."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "mcp",
+          "drawio",
+          "draw.io",
+          "diagram",
+          "architecture-diagram",
+          "flowchart"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1797936189,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh",
+            "commit": "a3e4ab7de58c328840ddc7baaaab0959797bd449"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "mcp"
+          ]
+        }
+      ]
     }
   ]
 }

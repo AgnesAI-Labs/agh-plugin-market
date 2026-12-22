@@ -1872,6 +1872,52 @@
           ]
         }
       ]
+    },
+    {
+      "name": "agh-liketavern",
+      "title": {
+        "en": "agh-liketavern",
+        "zh-cn": "agh-liketavern"
+      },
+      "description": {
+        "en": "Tavern mode for AGH: SillyTavern character cards, worldbooks, long-term memory, world state and branchable story state as agent tools plus one bundled skill.",
+        "zh-cn": "Tavern mode for AGH: SillyTavern character cards, worldbooks, long-term memory, world state and branchable story state as agent tools plus one bundled skill."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-liketavern",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-liketavern"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "tavern",
+          "character-card",
+          "lorebook",
+          "memory",
+          "roleplay"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.7.0",
+          "publishTimestamp": 1797972012,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-liketavern",
+            "commit": "63b4196fe31f3b4913f190ce5ff83eae7f3fd434"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
     }
   ]
 }

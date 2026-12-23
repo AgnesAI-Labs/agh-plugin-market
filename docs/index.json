@@ -2280,6 +2280,51 @@
           ]
         }
       ]
+    },
+    {
+      "name": "agh-plugin-marketplace",
+      "title": {
+        "en": "agh-plugin-marketplace",
+        "zh-cn": "agh-plugin-marketplace"
+      },
+      "description": {
+        "en": "AGH 插件市场索引：基于随包快照离线检索插件仓库与技能仓库，给出详情与安装命令建议。",
+        "zh-cn": "AGH 插件市场索引：基于随包快照离线检索插件仓库与技能仓库，给出详情与安装命令建议。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugin-marketplace",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugin-marketplace"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "marketplace",
+          "registry",
+          "skills",
+          "discovery"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.7.2",
+          "publishTimestamp": 1798037728,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugin-marketplace",
+            "commit": "b06097ebcb9a9948e6e1db468d770df39b870e82"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
     }
   ]
 }

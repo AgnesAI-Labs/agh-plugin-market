@@ -142,5 +142,6 @@
 | [AgentMemory 跨代理记忆](https://github.com/Onetaway/agh) | `@agentmemory/agh` | `0.9.38` |
 | [模型评测 Agent 工作台](https://github.com/wufangyong12138/agh-eval-plugin) | `@wufangyong12138/eval-workbench` | `1.3.6` |
 | [AGH CI&#47;CD 构建部署](https://github.com/zhiFangCloud/agh-cicd-plugin) | `@zhifangcloud/agh-cicd-plugin` | `0.5.8` |
+| [&#64;runzhliu&#47;agh&#45;alertmanager](https://github.com/AgnesAI-Labs/agh-alertmanager) | `@runzhliu/agh-alertmanager` | `0.1.0` |
 
 <!-- market-catalog:end -->

@@ -1872,6 +1872,52 @@
           ]
         }
       ]
+    },
+    {
+      "name": "agh-startup-secret",
+      "title": {
+        "en": "agh-startup-secret",
+        "zh-cn": "agh-startup-secret"
+      },
+      "description": {
+        "en": "长征机主题启动序列：黑幕徽章 → 五步访问授权（可选身份密码闸）→ 色散故障揭幕。AGH 侧提供配置持久化、序列时间轴渲染、访问闸校验、设置与重置工具，以及一份启动序列 Skill。",
+        "zh-cn": "长征机主题启动序列：黑幕徽章 → 五步访问授权（可选身份密码闸）→ 色散故障揭幕。AGH 侧提供配置持久化、序列时间轴渲染、访问闸校验、设置与重置工具，以及一份启动序列 Skill。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-startup-secret",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-startup-secret"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "startup",
+          "boot-sequence",
+          "splash",
+          "access-gate"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.5.2",
+          "publishTimestamp": 1797986358,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-startup-secret",
+            "commit": "3a8f3a8eb0d68b3983ed2b4fb049b1d8e672a62f"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "ui"
+          ]
+        }
+      ]
     }
   ]
 }

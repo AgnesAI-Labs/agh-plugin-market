@@ -70,3 +70,19 @@ https://github.com/wufangyong12138/agh-eval-plugin
 https://github.com/zhiFangCloud/agh-cicd-plugin
 https://github.com/AgnesAI-Labs/tydora
 # pin: https://github.com/AgnesAI-Labs/tydora 0.3.7 d098372e8a643b1a4beab7b71390c6cd56f30aa8
+https://github.com/AgnesAI-Labs/registry
+# pin: https://github.com/AgnesAI-Labs/registry 0.5.0 0793cb3b2e00c7b50b9b1e8a5265af675ca516e6
+https://github.com/AgnesAI-Labs/agh-startup-secret
+# pin: https://github.com/AgnesAI-Labs/agh-startup-secret 1.5.2 3a8f3a8eb0d68b3983ed2b4fb049b1d8e672a62f
+https://github.com/AgnesAI-Labs/agh-prompt-coach
+# pin: https://github.com/AgnesAI-Labs/agh-prompt-coach 0.4.29 74fe4deed0001c72baffc60a10c402732f903c49
+https://github.com/AgnesAI-Labs/agh-find-plugin
+# pin: https://github.com/AgnesAI-Labs/agh-find-plugin 0.4.0 b5ea299afc587886d7581d256cfe58fa98d31247
+https://github.com/AgnesAI-Labs/agh-xdpool
+# pin: https://github.com/AgnesAI-Labs/agh-xdpool 3.5.8 403e3f71248c3fb445916c4904397e6639bf5482
+https://github.com/AgnesAI-Labs/operator-codex
+# pin: https://github.com/AgnesAI-Labs/operator-codex 0.6.1 046030d14cb2d721a4885a3eac5f17943b2443cc
+https://github.com/AgnesAI-Labs/omagents-codex
+# pin: https://github.com/AgnesAI-Labs/omagents-codex 0.25.1 fe3cdcdb1ee1ba0ed667c0f903e3fced829344a2
+https://github.com/AgnesAI-Labs/awesome-gaussian-skills
+# pin: https://github.com/AgnesAI-Labs/awesome-gaussian-skills 0.9.12 2b9c2288e1f21a78dec944d55e31c17b914b349a

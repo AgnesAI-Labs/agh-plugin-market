@@ -1919,6 +1919,367 @@
           ]
         }
       ]
+    },
+    {
+      "name": "@agh-plugin-hub/registry",
+      "title": {
+        "en": "@agh-plugin-hub/registry",
+        "zh-cn": "@agh-plugin-hub/registry"
+      },
+      "description": {
+        "en": "Deterministic plugin version resolution and profile bundle planning for AGH agents: semver selectors, dist-tags, yanked exclusion, bundle ordering and entry id conflict checks.",
+        "zh-cn": "Deterministic plugin version resolution and profile bundle planning for AGH agents: semver selectors, dist-tags, yanked exclusion, bundle ordering and entry id conflict checks."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/registry",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/registry"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "registry",
+          "semver",
+          "profile",
+          "resolver"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.5.0",
+          "publishTimestamp": 1797967682,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/registry",
+            "commit": "0793cb3b2e00c7b50b9b1e8a5265af675ca516e6"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-startup-secret",
+      "title": {
+        "en": "agh-startup-secret",
+        "zh-cn": "agh-startup-secret"
+      },
+      "description": {
+        "en": "长征机主题启动序列：黑幕徽章 → 五步访问授权（可选身份密码闸）→ 色散故障揭幕。AGH 侧提供配置持久化、序列时间轴渲染、访问闸校验、设置与重置工具，以及一份启动序列 Skill。",
+        "zh-cn": "长征机主题启动序列：黑幕徽章 → 五步访问授权（可选身份密码闸）→ 色散故障揭幕。AGH 侧提供配置持久化、序列时间轴渲染、访问闸校验、设置与重置工具，以及一份启动序列 Skill。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-startup-secret",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-startup-secret"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "startup",
+          "boot-sequence",
+          "splash",
+          "access-gate"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.5.2",
+          "publishTimestamp": 1797986358,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-startup-secret",
+            "commit": "3a8f3a8eb0d68b3983ed2b4fb049b1d8e672a62f"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-prompt-coach",
+      "title": {
+        "en": "agh-prompt-coach",
+        "zh-cn": "agh-prompt-coach"
+      },
+      "description": {
+        "en": "Prompt Coach — prompt method library, deterministic draft analysis, source-preserving rewrite checks and a revision-guarded personal snippet library.",
+        "zh-cn": "Prompt Coach — prompt method library, deterministic draft analysis, source-preserving rewrite checks and a revision-guarded personal snippet library."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-prompt-coach",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-prompt-coach"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "prompt-engineering",
+          "prompt-editor",
+          "method-cards",
+          "rewrite-check"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.29",
+          "publishTimestamp": 1797960691,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-prompt-coach",
+            "commit": "74fe4deed0001c72baffc60a10c402732f903c49"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-find-plugin",
+      "title": {
+        "en": "agh-find-plugin",
+        "zh-cn": "agh-find-plugin"
+      },
+      "description": {
+        "en": "Find community agent-harness plugins from inside the agent: live GitHub plugin-topic search ranked by stars, with a curated-list fallback and ready-to-run install commands.",
+        "zh-cn": "Find community agent-harness plugins from inside the agent: live GitHub plugin-topic search ranked by stars, with a curated-list fallback and ready-to-run install commands."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-find-plugin",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-find-plugin"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agh",
+          "discovery",
+          "plugin-search",
+          "github-topic",
+          "agent-harness"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.0",
+          "publishTimestamp": 1797963265,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-find-plugin",
+            "commit": "b5ea299afc587886d7581d256cfe58fa98d31247"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-xdpool",
+      "title": {
+        "en": "agh-xdpool",
+        "zh-cn": "agh-xdpool"
+      },
+      "description": {
+        "en": "XD 模型池（AGH 版）：把 77 家上游厂商各注册成一条 AGH 模型线路（模型选择器可直接选 <vendor>/<model>），并提供厂商注册表/复合标识解析/跨厂商替代线路/五种账号调度/失败转移计划/凭据失败判定/设备级风控退避/网关清单/看板快照工具与一份路由技能。",
+        "zh-cn": "XD 模型池（AGH 版）：把 77 家上游厂商各注册成一条 AGH 模型线路（模型选择器可直接选 <vendor>/<model>），并提供厂商注册表/复合标识解析/跨厂商替代线路/五种账号调度/失败转移计划/凭据失败判定/设备级风控退避/网关清单/看板快照工具与一份路由技能。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-xdpool",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-xdpool"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "3.5.8",
+          "publishTimestamp": 1797973439,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-xdpool",
+            "commit": "403e3f71248c3fb445916c4904397e6639bf5482"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "model-adapter",
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@aerovato/operator-codex",
+      "title": {
+        "en": "@aerovato/operator-codex",
+        "zh-cn": "@aerovato/operator-codex"
+      },
+      "description": {
+        "en": "Operator Memory adapter for AGH: injects the Operator preamble as a context section and bundles the user/project setup skills.",
+        "zh-cn": "Operator Memory adapter for AGH: injects the Operator preamble as a context section and bundles the user/project setup skills."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/operator-codex",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/operator-codex"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "memory",
+          "operator",
+          "context",
+          "skills"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.6.1",
+          "publishTimestamp": 1797975122,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/operator-codex",
+            "commit": "046030d14cb2d721a4885a3eac5f17943b2443cc"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@omagents/omagents-codex",
+      "title": {
+        "en": "@omagents/omagents-codex",
+        "zh-cn": "@omagents/omagents-codex"
+      },
+      "description": {
+        "en": "OmAgents catalog for AGH: the 31 bundled skills (16 OmAgents + 15 Superpowers) registered as AGH skills, the shared MCP catalog, and the deep-research CLI as a tool.",
+        "zh-cn": "OmAgents catalog for AGH: the 31 bundled skills (16 OmAgents + 15 Superpowers) registered as AGH skills, the shared MCP catalog, and the deep-research CLI as a tool."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/omagents-codex",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/omagents-codex"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "omagents",
+          "skills",
+          "agents",
+          "superpowers"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.25.1",
+          "publishTimestamp": 1797992115,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/omagents-codex",
+            "commit": "fe3cdcdb1ee1ba0ed667c0f903e3fced829344a2"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "awesome-gaussian-skills",
+      "title": {
+        "en": "awesome-gaussian-skills",
+        "zh-cn": "awesome-gaussian-skills"
+      },
+      "description": {
+        "en": "3D Gaussian Splatting research skill library for AGH: 18 playbooks covering method comparison, paper reading and writing, experiment planning, training debugging, code review, compression and deployment, CAD/mesh/NeRF migration, patent drafting, spatial reasoning, and multi-agent design.",
+        "zh-cn": "3D Gaussian Splatting research skill library for AGH: 18 playbooks covering method comparison, paper reading and writing, experiment planning, training debugging, code review, compression and deployment, CAD/mesh/NeRF migration, patent drafting, spatial reasoning, and multi-agent design."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/awesome-gaussian-skills",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/awesome-gaussian-skills"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "3d-gaussian-splatting",
+          "3dgs",
+          "gaussian-splatting",
+          "nerf",
+          "computer-graphics",
+          "research",
+          "skills"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.9.12",
+          "publishTimestamp": 1797961803,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/awesome-gaussian-skills",
+            "commit": "2b9c2288e1f21a78dec944d55e31c17b914b349a"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
     }
   ]
 }

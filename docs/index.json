@@ -2280,6 +2280,53 @@
           ]
         }
       ]
+    },
+    {
+      "name": "agh-mcp-apps-host",
+      "title": {
+        "en": "agh-mcp-apps-host",
+        "zh-cn": "agh-mcp-apps-host"
+      },
+      "description": {
+        "en": "MCP Apps host for AGH: connects to an MCP server that declares the io.modelcontextprotocol/ui extension, preserves _meta.ui in tool results, produces the sandboxed HTML card document, and serves the card postMessage bridge (ui/initialize, tools/call, resources/read, ui/update-model-context, ui/message).",
+        "zh-cn": "MCP Apps host for AGH: connects to an MCP server that declares the io.modelcontextprotocol/ui extension, preserves _meta.ui in tool results, produces the sandboxed HTML card document, and serves the card postMessage bridge (ui/initialize, tools/call, resources/read, ui/update-model-context, ui/message)."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-mcp-apps-host",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-mcp-apps-host"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "mcp",
+          "mcp-apps",
+          "ui",
+          "cards",
+          "tools"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1798027524,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-mcp-apps-host",
+            "commit": "bcbaa7ea041283179988305dfd56567a88b7364d"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
     }
   ]
 }

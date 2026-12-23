@@ -2280,6 +2280,53 @@
           ]
         }
       ]
+    },
+    {
+      "name": "@agh-plugin-hub/schemas",
+      "title": {
+        "en": "@agh-plugin-hub/schemas",
+        "zh-cn": "@agh-plugin-hub/schemas"
+      },
+      "description": {
+        "en": "Portable bundle, profile and Hub API schemas for AGH plugins, exposed as local validation tools",
+        "zh-cn": "Portable bundle, profile and Hub API schemas for AGH plugins, exposed as local validation tools"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/schemas",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/schemas"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "schema",
+          "manifest",
+          "profile",
+          "validator",
+          "hub"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.5.0",
+          "publishTimestamp": 1798055663,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/schemas",
+            "commit": "5103404f172b16ef3c688abd6bc6ced2e623ae39"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
     }
   ]
 }

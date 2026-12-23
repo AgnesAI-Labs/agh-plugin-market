@@ -68,3 +68,5 @@ https://github.com/Onetaway/agh
 # pin: https://github.com/Onetaway/agh 0.9.38 d535dfdb9f7add1051ea3037221534428cb10908
 https://github.com/wufangyong12138/agh-eval-plugin
 https://github.com/zhiFangCloud/agh-cicd-plugin
+https://github.com/AgnesAI-Labs/agh-startup-secret
+# pin: https://github.com/AgnesAI-Labs/agh-startup-secret 1.5.2 3a8f3a8eb0d68b3983ed2b4fb049b1d8e672a62f

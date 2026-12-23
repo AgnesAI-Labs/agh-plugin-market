@@ -1872,6 +1872,51 @@
           ]
         }
       ]
+    },
+    {
+      "name": "@omagents/omagents-codex",
+      "title": {
+        "en": "@omagents/omagents-codex",
+        "zh-cn": "@omagents/omagents-codex"
+      },
+      "description": {
+        "en": "OmAgents catalog for AGH: the 31 bundled skills (16 OmAgents + 15 Superpowers) registered as AGH skills, the shared MCP catalog, and the deep-research CLI as a tool.",
+        "zh-cn": "OmAgents catalog for AGH: the 31 bundled skills (16 OmAgents + 15 Superpowers) registered as AGH skills, the shared MCP catalog, and the deep-research CLI as a tool."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/omagents-codex",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/omagents-codex"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "omagents",
+          "skills",
+          "agents",
+          "superpowers"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.25.1",
+          "publishTimestamp": 1797992115,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/omagents-codex",
+            "commit": "fe3cdcdb1ee1ba0ed667c0f903e3fced829344a2"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
     }
   ]
 }

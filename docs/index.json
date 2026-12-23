@@ -2280,6 +2280,52 @@
           ]
         }
       ]
+    },
+    {
+      "name": "agh-claude-preset",
+      "title": {
+        "en": "agh-claude-preset",
+        "zh-cn": "agh-claude-preset"
+      },
+      "description": {
+        "en": "Claude Code behavioral preset for AGH: persona system prompt, search-tool discipline, plan structure and 9-section context compaction, toggled per profile.",
+        "zh-cn": "Claude Code behavioral preset for AGH: persona system prompt, search-tool discipline, plan structure and 9-section context compaction, toggled per profile."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-claude-preset",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-claude-preset"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agh",
+          "claude-code",
+          "preset",
+          "system-prompt",
+          "compaction"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.4",
+          "publishTimestamp": 1798022041,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-claude-preset",
+            "commit": "1c3da190b958e38bfb75b2049258af37df640518"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -1872,6 +1872,53 @@
           ]
         }
       ]
+    },
+    {
+      "name": "tydora",
+      "title": {
+        "en": "tydora",
+        "zh-cn": "tydora"
+      },
+      "description": {
+        "en": "Tydora Markdown vault tools for AGH: notebook overview, note listing and reading, full-text search, and atomic create / replace / write / trash operations on plain Markdown files.",
+        "zh-cn": "Tydora Markdown vault tools for AGH: notebook overview, note listing and reading, full-text search, and atomic create / replace / write / trash operations on plain Markdown files."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/tydora",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/tydora"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "tydora",
+          "markdown",
+          "notes",
+          "vault",
+          "knowledge-base"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.3.7",
+          "publishTimestamp": 1797961403,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/tydora",
+            "commit": "d098372e8a643b1a4beab7b71390c6cd56f30aa8"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
     }
   ]
 }

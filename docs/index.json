@@ -2280,6 +2280,53 @@
           ]
         }
       ]
+    },
+    {
+      "name": "agh-prompt",
+      "title": {
+        "en": "agh-prompt",
+        "zh-cn": "agh-prompt"
+      },
+      "description": {
+        "en": "Prompt toolbox: 24 preset prompt templates with labels, search, smart draft matching, insertion payloads with a caret offset, and a revision-guarded personal template library.",
+        "zh-cn": "Prompt toolbox: 24 preset prompt templates with labels, search, smart draft matching, insertion payloads with a caret offset, and a revision-guarded personal template library."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-prompt",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-prompt"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "prompt",
+          "prompts",
+          "templates",
+          "prompt-templates",
+          "preset-prompts",
+          "toolbox"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.41",
+          "publishTimestamp": 1798052107,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-prompt",
+            "commit": "c486d56ccd07f309f1a661941334533089b04e9e"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
     }
   ]
 }

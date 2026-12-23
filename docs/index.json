@@ -2280,6 +2280,47 @@
           ]
         }
       ]
+    },
+    {
+      "name": "@model-go/agh-modelgo-provider",
+      "title": {
+        "en": "@model-go/agh-modelgo-provider",
+        "zh-cn": "@model-go/agh-modelgo-provider"
+      },
+      "description": {
+        "en": "ModelGo model provider for AGH: the ModelGo model list in the picker, an OpenAI-compatible streaming adapter, image generation, and site diagnostics.",
+        "zh-cn": "ModelGo model provider for AGH: the ModelGo model list in the picker, an OpenAI-compatible streaming adapter, image generation, and site diagnostics."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-modelgo-provider",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-modelgo-provider"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.10.0",
+          "publishTimestamp": 1798023771,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-modelgo-provider",
+            "commit": "3fbc06f4d1a48699ae0a5482a34f6c7fba7d51aa"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "model-adapter",
+            "tool"
+          ]
+        }
+      ]
     }
   ]
 }

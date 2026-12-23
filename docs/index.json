@@ -2280,6 +2280,54 @@
           ]
         }
       ]
+    },
+    {
+      "name": "agh-dl-server",
+      "title": {
+        "en": "agh-dl-server",
+        "zh-cn": "agh-dl-server"
+      },
+      "description": {
+        "en": "DLS — a global, session-aware, persistent download queue for Agnes Harness.",
+        "zh-cn": "DLS — a global, session-aware, persistent download queue for Agnes Harness."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-dl-server",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-dl-server"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "download",
+          "downloader",
+          "queue",
+          "segmented",
+          "resume",
+          "torrent",
+          "dls"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.10.9",
+          "publishTimestamp": 1798034205,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-dl-server",
+            "commit": "e3db2c96d3e0cc755110fd7b402e2629ad8835fa"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool"
+          ]
+        }
+      ]
     }
   ]
 }

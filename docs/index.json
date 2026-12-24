@@ -974,7 +974,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.23.33",
@@ -2322,6 +2328,56 @@
           "provides": [
             "service",
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@mengbot/mem",
+      "title": {
+        "en": "@mengbot/mem",
+        "zh-cn": "@mengbot/mem"
+      },
+      "description": {
+        "en": "AGH 社区插件：本地 Markdown 记忆核心（Memory Eternal）。对话沉淀的知识卡落在本机 Markdown Vault，可 git 管理；模型通过 memory_vault_recall 按需召回，经 memory_vault_review 人工审核，会话草稿走 memory_vault_note。",
+        "zh-cn": "AGH 社区插件：本地 Markdown 记忆核心（Memory Eternal）。对话沉淀的知识卡落在本机 Markdown Vault，可 git 管理；模型通过 memory_vault_recall 按需召回，经 memory_vault_review 人工审核，会话草稿走 memory_vault_note。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/mem",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/mem"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "agh",
+          "memory",
+          "knowledge-base",
+          "vault",
+          "markdown",
+          "knowledge-graph",
+          "rag",
+          "second-brain"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.61.27",
+          "publishTimestamp": 1798130503,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/mem",
+            "commit": "bf5b9b82658b5a90c268a28c708e2724c85cce64"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
           ]
         }
       ]

@@ -2280,6 +2280,58 @@
           ]
         }
       ]
+    },
+    {
+      "name": "agh-game-material-master",
+      "title": {
+        "en": "agh-game-material-master",
+        "zh-cn": "agh-game-material-master"
+      },
+      "description": {
+        "en": "游戏素材大师（AGH 移植）：八方向图 / 图片 / 序列帧 / 骨骼动画 / 45° 地图 / 俯视地图 / 音乐 / 音效八个模块共用一个 game_material 工具面，含两套全本地地图编辑器与全部项目 / 任务控制面。",
+        "zh-cn": "游戏素材大师（AGH 移植）：八方向图 / 图片 / 序列帧 / 骨骼动画 / 45° 地图 / 俯视地图 / 音乐 / 音效八个模块共用一个 game_material 工具面，含两套全本地地图编辑器与全部项目 / 任务控制面。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-game-material-master",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-game-material-master"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "game-assets",
+          "sprite-sheet",
+          "chroma-key",
+          "seedream",
+          "tilemap-editor",
+          "autotile",
+          "music-generation",
+          "sound-effects",
+          "isometric",
+          "map-editor"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.13.1",
+          "publishTimestamp": 1798097886,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-game-material-master",
+            "commit": "9f45976e7b42f57db270ffc48df598dce4351444"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
     }
   ]
 }

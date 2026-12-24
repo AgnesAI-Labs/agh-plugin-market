@@ -89,3 +89,5 @@ https://github.com/AgnesAI-Labs/omagents-codex
 https://github.com/AgnesAI-Labs/awesome-gaussian-skills
 # pin: https://github.com/AgnesAI-Labs/awesome-gaussian-skills 0.9.12 2b9c2288e1f21a78dec944d55e31c17b914b349a
 https://github.com/yuzigewmy/skypilot
+https://github.com/AgnesAI-Labs/agh-connect-trae
+# pin: https://github.com/AgnesAI-Labs/agh-connect-trae 4.20.0 1836caaa6baf222669facdf5d2d7c4b432eff5b7

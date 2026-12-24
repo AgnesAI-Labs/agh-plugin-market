@@ -974,7 +974,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.23.33",
@@ -2322,6 +2328,57 @@
           "provides": [
             "service",
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-connect-trae",
+      "title": {
+        "en": "agh-connect-trae",
+        "zh-cn": "agh-connect-trae"
+      },
+      "description": {
+        "en": "把本机登录的 Trae 账号接入 AGH：自动读取桌面版登录（storage.json 的 iCubeAuthInfo 用上游同一套静态 salt 在本地解密），注册 trae / trae-enterprise / trae-global 三个模型供应商（CN 主对话走加密的 agent-v3 create_agent_task），提供用量查询、每日签到、多账号失败重试与用量卡片；文生图默认不注册，需显式开启 imageOptIn；自动签到默认关闭。",
+        "zh-cn": "把本机登录的 Trae 账号接入 AGH：自动读取桌面版登录（storage.json 的 iCubeAuthInfo 用上游同一套静态 salt 在本地解密），注册 trae / trae-enterprise / trae-global 三个模型供应商（CN 主对话走加密的 agent-v3 create_agent_task），提供用量查询、每日签到、多账号失败重试与用量卡片；文生图默认不注册，需显式开启 imageOptIn；自动签到默认关闭。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-connect-trae",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-connect-trae"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "trae",
+          "usage",
+          "credits",
+          "checkin",
+          "provider",
+          "text-to-image"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "4.20.0",
+          "publishTimestamp": 1798148666,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-connect-trae",
+            "commit": "1836caaa6baf222669facdf5d2d7c4b432eff5b7"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "model-adapter",
+            "ui",
+            "service"
           ]
         }
       ]

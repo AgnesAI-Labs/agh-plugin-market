@@ -87,3 +87,5 @@ https://github.com/AgnesAI-Labs/omagents-codex
 # pin: https://github.com/AgnesAI-Labs/omagents-codex 0.25.1 fe3cdcdb1ee1ba0ed667c0f903e3fced829344a2
 https://github.com/AgnesAI-Labs/awesome-gaussian-skills
 # pin: https://github.com/AgnesAI-Labs/awesome-gaussian-skills 0.9.12 2b9c2288e1f21a78dec944d55e31c17b914b349a
+https://github.com/AgnesAI-Labs/agh-plugin-marketplace
+# pin: https://github.com/AgnesAI-Labs/agh-plugin-marketplace 1.7.2 b06097ebcb9a9948e6e1db468d770df39b870e82

@@ -149,7 +149,7 @@ Do not add or change `engines.agh` in a type-maintenance PR. Missing or invalid 
 | [agh&#45;find&#45;plugin](https://github.com/AgnesAI-Labs/agh-find-plugin) | `agh-find-plugin` | `0.4.0` |
 | [agh&#45;xdpool](https://github.com/AgnesAI-Labs/agh-xdpool) | `agh-xdpool` | `3.5.8` |
 | [&#64;aerovato&#47;operator&#45;codex](https://github.com/AgnesAI-Labs/operator-codex) | `@aerovato/operator-codex` | `0.6.1` |
-| [&#64;omagents&#47;omagents&#45;codex](https://github.com/AgnesAI-Labs/omagents-codex) | `@omagents/omagents-codex` | `0.25.1` |
 | [awesome&#45;gaussian&#45;skills](https://github.com/AgnesAI-Labs/awesome-gaussian-skills) | `awesome-gaussian-skills` | `0.9.12` |
+| [&#64;omagents&#47;omagents&#45;codex](https://github.com/AgnesAI-Labs/omagents-codex) | `@omagents/omagents-codex` | `0.25.4` |
 
 <!-- market-catalog:end -->

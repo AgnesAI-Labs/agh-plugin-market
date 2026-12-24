@@ -2231,6 +2231,21 @@
           "provides": [
             "skills"
           ]
+        },
+        {
+          "version": "0.25.4",
+          "publishTimestamp": 1798018943,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/omagents-codex",
+            "commit": "9943fb1e8d077d20cdde6019d212f24408e66318"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
         }
       ]
     },

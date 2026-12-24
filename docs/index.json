@@ -2280,6 +2280,57 @@
           ]
         }
       ]
+    },
+    {
+      "name": "agh-notify-me",
+      "title": {
+        "en": "agh-notify-me",
+        "zh-cn": "agh-notify-me"
+      },
+      "description": {
+        "en": "离开页面也能收到提醒：一轮结束或需要审批时发系统通知，并通过外部推送网关（Apprise / Bark / Gotify / Telegram 等）转发，支持提交前预览与投递记录。",
+        "zh-cn": "离开页面也能收到提醒：一轮结束或需要审批时发系统通知，并通过外部推送网关（Apprise / Bark / Gotify / Telegram 等）转发，支持提交前预览与投递记录。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-notify-me",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-notify-me"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "notification",
+          "desktop-notification",
+          "webhook",
+          "apprise",
+          "bark",
+          "gotify",
+          "telegram",
+          "reminder",
+          "approval"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.28.17",
+          "publishTimestamp": 1798098970,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-notify-me",
+            "commit": "2d12e20b908f8dcfb0c6919c84817a496e7963fa"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
     }
   ]
 }

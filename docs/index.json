@@ -2280,6 +2280,53 @@
           ]
         }
       ]
+    },
+    {
+      "name": "agh-bloom-theme",
+      "title": {
+        "en": "agh-bloom-theme",
+        "zh-cn": "agh-bloom-theme"
+      },
+      "description": {
+        "en": "Bloom 莫兰迪玻璃主题皮肤：15 套中国风 OKLCH 配色（明暗各一档）、按 WCAG AA 校准的主色/底色对比度、玻璃质感与四张壁纸，零运行时依赖。",
+        "zh-cn": "Bloom 莫兰迪玻璃主题皮肤：15 套中国风 OKLCH 配色（明暗各一档）、按 WCAG AA 校准的主色/底色对比度、玻璃质感与四张壁纸，零运行时依赖。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-bloom-theme",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-bloom-theme"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agh",
+          "theme",
+          "skin",
+          "oklch",
+          "glassmorphism",
+          "morandi",
+          "accessibility"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.35.0",
+          "publishTimestamp": 1798085666,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-bloom-theme",
+            "commit": "f924f1e5c2a3e02a860cf6a7b3a7773c01e4ed55"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
     }
   ]
 }

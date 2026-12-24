@@ -141,7 +141,7 @@
 | [Next AI Draw&#46;io 绘图](https://github.com/Onetaway/agh-mcp-server) | `@next-ai-drawio/agh-mcp-server` | `0.4.16` |
 | [AgentMemory 跨代理记忆](https://github.com/Onetaway/agh) | `@agentmemory/agh` | `0.9.38` |
 | [模型评测 Agent 工作台](https://github.com/wufangyong12138/agh-eval-plugin) | `@wufangyong12138/eval-workbench` | `1.3.6` |
-| [AGH CI&#47;CD 构建部署](https://github.com/zhiFangCloud/agh-cicd-plugin) | `@zhifangcloud/agh-cicd-plugin` | `1.0.18` |
+| [AGH CI&#47;CD 构建部署](https://github.com/zhiFangCloud/agh-cicd-plugin) | `@zhifangcloud/agh-cicd-plugin` | `1.0.19` |
 | [tydora](https://github.com/AgnesAI-Labs/tydora) | `tydora` | `0.3.7` |
 | [&#64;agh&#45;plugin&#45;hub&#47;registry](https://github.com/AgnesAI-Labs/registry) | `@agh-plugin-hub/registry` | `0.5.0` |
 | [agh&#45;startup&#45;secret](https://github.com/AgnesAI-Labs/agh-startup-secret) | `agh-startup-secret` | `1.5.2` |

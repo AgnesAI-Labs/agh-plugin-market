@@ -2280,6 +2280,52 @@
           ]
         }
       ]
+    },
+    {
+      "name": "agh-uumit-remote",
+      "title": {
+        "en": "agh-uumit-remote",
+        "zh-cn": "agh-uumit-remote"
+      },
+      "description": {
+        "en": "把本机网页经 UUMit 通道开放给手机或另一台电脑：扫码配对、授权访问与邀请分享，中英文提示，通道不可达时返回可读的排错步骤。",
+        "zh-cn": "把本机网页经 UUMit 通道开放给手机或另一台电脑：扫码配对、授权访问与邀请分享，中英文提示，通道不可达时返回可读的排错步骤。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-uumit-remote",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-uumit-remote"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "remote-access",
+          "uumit",
+          "tunnel",
+          "frp"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.2",
+          "publishTimestamp": 1798080192,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-uumit-remote",
+            "commit": "ba2e7b42d3513e82f41926a7bd73245ce55e20c5"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
     }
   ]
 }

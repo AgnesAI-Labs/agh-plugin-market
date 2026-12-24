@@ -152,5 +152,6 @@
 | [&#64;omagents&#47;omagents&#45;codex](https://github.com/AgnesAI-Labs/omagents-codex) | `@omagents/omagents-codex` | `0.25.1` |
 | [awesome&#45;gaussian&#45;skills](https://github.com/AgnesAI-Labs/awesome-gaussian-skills) | `awesome-gaussian-skills` | `0.9.12` |
 | [Skypilot](https://github.com/yuzigewmy/skypilot) | `@yuzigewmy/skypilot` | `0.1.0` |
+| [&#64;michengai&#47;agh&#45;codex&#45;suite&#45;installer](https://github.com/AgnesAI-Labs/agh-codex-suite-installer) | `@michengai/agh-codex-suite-installer` | `1.0.140` |
 
 <!-- market-catalog:end -->

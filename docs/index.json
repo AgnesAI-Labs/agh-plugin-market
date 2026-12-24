@@ -2280,6 +2280,38 @@
           ]
         }
       ]
+    },
+    {
+      "name": "@yuzigewmy/skypilot",
+      "title": {
+        "en": "Skypilot",
+        "zh-cn": "Skypilot"
+      },
+      "description": {
+        "en": "Ask about your screen and control desktop apps by voice. Requires macOS 14 or later on Apple silicon and a compatible AGH Desktop build with companion support and extension API 5.33.0.",
+        "zh-cn": "通过语音询问屏幕内容或操作桌面应用。需要 Apple 芯片 Mac、macOS 14 或更高版本，以及支持伴生应用和扩展 API 5.33.0 的兼容 AGH 桌面版。"
+      },
+      "repository": {
+        "url": "https://github.com/yuzigewmy/skypilot"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798093059,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/yuzigewmy/skypilot",
+            "commit": "24b1f616c5050ac79679eaa600d3cca1de141794"
+          },
+          "engines": {
+            "agh": "0.1.0"
+          },
+          "provides": [
+            "service",
+            "ui"
+          ]
+        }
+      ]
     }
   ]
 }

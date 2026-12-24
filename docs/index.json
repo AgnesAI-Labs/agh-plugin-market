@@ -2312,6 +2312,50 @@
           ]
         }
       ]
+    },
+    {
+      "name": "@michengai/agh-codex-suite-installer",
+      "title": {
+        "en": "@michengai/agh-codex-suite-installer",
+        "zh-cn": "@michengai/agh-codex-suite-installer"
+      },
+      "description": {
+        "en": "轻量 Codex Suite 迁移助手：读取 AGH profile 的 agnes-lock.json，核对十一个成员是否按锁定版本安装并启用，并生成需由操作者执行的 agh 命令清单",
+        "zh-cn": "轻量 Codex Suite 迁移助手：读取 AGH profile 的 agnes-lock.json，核对十一个成员是否按锁定版本安装并启用，并生成需由操作者执行的 agh 命令清单"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-codex-suite-installer",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-codex-suite-installer"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "codex-suite",
+          "profile",
+          "migration"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.140",
+          "publishTimestamp": 1798111722,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-codex-suite-installer",
+            "commit": "35f2cd94b542442ead99c9235013df4cb6fbbf38"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
     }
   ]
 }

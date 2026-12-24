@@ -964,6 +964,19 @@
       },
       "versions": [
         {
+          "version": "0.23.34",
+          "publishTimestamp": 1798112045,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-app-posttrain",
+            "commit": "f90b641bf1f2d1db38230983a1f5fe7b8098f479"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": ["skills","tool","ui","service","bundle"]
+        },
+        {
           "version": "0.23.33",
           "publishTimestamp": 1797848222,
           "source": {
@@ -1854,12 +1867,12 @@
       },
       "versions": [
         {
-          "version": "1.0.26",
-          "publishTimestamp": 1798110763,
+          "version": "1.0.27",
+          "publishTimestamp": 1798114534,
           "source": {
             "type": "git",
             "url": "https://github.com/zhiFangCloud/agh-cicd-plugin",
-            "commit": "51704ff6e8c1655720ee3fa40a9a8e8d61d2a5eb"
+            "commit": "8c2d98a6c9a2654054e9c95c9611cc9745df864b"
           },
           "engines": {
             "agh": ">=0.1.0 <1.0.0"

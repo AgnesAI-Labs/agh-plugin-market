@@ -68,7 +68,7 @@ https://github.com/Onetaway/agh
 # pin: https://github.com/Onetaway/agh 0.9.38 d535dfdb9f7add1051ea3037221534428cb10908
 https://github.com/wufangyong12138/agh-eval-plugin
 https://github.com/zhiFangCloud/agh-cicd-plugin
-# pin: https://github.com/zhiFangCloud/agh-cicd-plugin 1.0.16 2894e0f831d3b7f8882686b048b6e4e67185cc8f
+# pin: https://github.com/zhiFangCloud/agh-cicd-plugin 1.0.18 50f608212d37b696a51fae593ea0955de4cf1caf
 https://github.com/AgnesAI-Labs/tydora
 # pin: https://github.com/AgnesAI-Labs/tydora 0.3.7 d098372e8a643b1a4beab7b71390c6cd56f30aa8
 https://github.com/AgnesAI-Labs/registry

@@ -974,7 +974,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.23.33",
@@ -2322,6 +2328,52 @@
           "provides": [
             "service",
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@liustack/modsearch",
+      "title": {
+        "en": "@liustack/modsearch",
+        "zh-cn": "@liustack/modsearch"
+      },
+      "description": {
+        "en": "Web search, X (Twitter) search and page reading for models without native web access, exposed as AGH read-only tools backed by the bundled modsearch CLI.",
+        "zh-cn": "Web search, X (Twitter) search and page reading for models without native web access, exposed as AGH read-only tools backed by the bundled modsearch CLI."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/modsearch",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/modsearch"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "search",
+          "web-fetch",
+          "web-search",
+          "x-search",
+          "modsearch"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "5.10.18",
+          "publishTimestamp": 1798142432,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/modsearch",
+            "commit": "2db1ec243ebe952b17b84173a25a3048765c2dd7"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
           ]
         }
       ]

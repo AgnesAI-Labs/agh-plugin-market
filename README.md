@@ -151,5 +151,6 @@ Do not add or change `engines.agh` in a type-maintenance PR. Missing or invalid 
 | [&#64;aerovato&#47;operator&#45;codex](https://github.com/AgnesAI-Labs/operator-codex) | `@aerovato/operator-codex` | `0.6.1` |
 | [&#64;omagents&#47;omagents&#45;codex](https://github.com/AgnesAI-Labs/omagents-codex) | `@omagents/omagents-codex` | `0.25.1` |
 | [awesome&#45;gaussian&#45;skills](https://github.com/AgnesAI-Labs/awesome-gaussian-skills) | `awesome-gaussian-skills` | `0.9.12` |
+| [agh&#45;oil&#45;creator](https://github.com/AgnesAI-Labs/agh-oil-creator) | `agh-oil-creator` | `0.2.1` |
 
 <!-- market-catalog:end -->

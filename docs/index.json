@@ -2280,6 +2280,53 @@
           ]
         }
       ]
+    },
+    {
+      "name": "agh-oil-creator",
+      "title": {
+        "en": "agh-oil-creator",
+        "zh-cn": "agh-oil-creator"
+      },
+      "description": {
+        "en": "AI-assisted local creator workbench for AGH: list and create dated content episodes, keep script rules, wait for exports, run subtitle and cover workflows, review covers visually, organize the library and track publish marks — all on local files.",
+        "zh-cn": "AI-assisted local creator workbench for AGH: list and create dated content episodes, keep script rules, wait for exports, run subtitle and cover workflows, review covers visually, organize the library and track publish marks — all on local files."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-oil-creator",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-oil-creator"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agh",
+          "creator",
+          "content-workflow",
+          "video",
+          "subtitles",
+          "covers"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.1",
+          "publishTimestamp": 1798010709,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-oil-creator",
+            "commit": "8fb7f0b3aa213b984908da75a045a5b475e74059"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
     }
   ]
 }

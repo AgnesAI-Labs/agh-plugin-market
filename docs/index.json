@@ -974,7 +974,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.23.33",
@@ -2322,6 +2328,55 @@
           "provides": [
             "service",
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "aghfind-mcp",
+      "title": {
+        "en": "aghfind-mcp",
+        "zh-cn": "aghfind-mcp"
+      },
+      "description": {
+        "en": "AGH 社区插件：把 dshfind.com 的插件检索 MCP 服务（stdio，npx dshfind-mcp）声明为 AGH 连接，并提供连接就绪自检与插件检索使用约定技能。",
+        "zh-cn": "AGH 社区插件：把 dshfind.com 的插件检索 MCP 服务（stdio，npx dshfind-mcp）声明为 AGH 连接，并提供连接就绪自检与插件检索使用约定技能。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/aghfind-mcp",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/aghfind-mcp"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "mcp",
+          "model-context-protocol",
+          "plugin-search",
+          "plugin-discovery",
+          "plugin-catalog",
+          "dshfind"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798166208,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/aghfind-mcp",
+            "commit": "df3fdc37f9af00560d1594c643ad5c31ef8f835d"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "mcp"
           ]
         }
       ]

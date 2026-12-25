@@ -987,7 +987,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.23.33",
@@ -2335,6 +2341,46 @@
           "provides": [
             "service",
             "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-bili-humanism",
+      "title": {
+        "en": "agh-bili-humanism",
+        "zh-cn": "agh-bili-humanism"
+      },
+      "description": {
+        "en": "用多彩的人类世界训练 AGH 人格：证据信笺、专用人格札记与人类授权的账号写入",
+        "zh-cn": "用多彩的人类世界训练 AGH 人格：证据信笺、专用人格札记与人类授权的账号写入"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-bili-humanism",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-bili-humanism"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.11.6",
+          "publishTimestamp": 1798114069,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-bili-humanism",
+            "commit": "69f406354c8805b1a3b9a8a7a4833e4d2d1fa6e9"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool"
           ]
         }
       ]

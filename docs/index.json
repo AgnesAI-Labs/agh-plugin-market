@@ -974,7 +974,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.24.0",
@@ -987,7 +993,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.23.34",
@@ -1000,7 +1012,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.23.33",
@@ -2395,7 +2413,60 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["ui","service"]
+          "provides": [
+            "ui",
+            "service"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-config-manager",
+      "title": {
+        "en": "agh-config-manager",
+        "zh-cn": "agh-config-manager"
+      },
+      "description": {
+        "en": "Backup, restore, import, migrate and sync your AGH configuration. AGH 配置一键备份、恢复、导入、迁移与同步插件。",
+        "zh-cn": "Backup, restore, import, migrate and sync your AGH configuration. AGH 配置一键备份、恢复、导入、迁移与同步插件。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-config-manager",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-config-manager"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "backup",
+          "restore",
+          "export",
+          "import",
+          "migrate",
+          "sync",
+          "configuration"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.18.0",
+          "publishTimestamp": 1798216453,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-config-manager",
+            "commit": "102450fce160c898ca342b064aa051951fb0dc9f"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "ui"
+          ]
         }
       ]
     }

@@ -90,3 +90,5 @@ https://github.com/AgnesAI-Labs/omagents-codex
 https://github.com/AgnesAI-Labs/awesome-gaussian-skills
 # pin: https://github.com/AgnesAI-Labs/awesome-gaussian-skills 0.9.12 2b9c2288e1f21a78dec944d55e31c17b914b349a
 https://github.com/yuzigewmy/skypilot
+https://github.com/AgnesAI-Labs/agh-codex-suite-installer
+# pin: https://github.com/AgnesAI-Labs/agh-codex-suite-installer 1.0.140 35f2cd94b542442ead99c9235013df4cb6fbbf38

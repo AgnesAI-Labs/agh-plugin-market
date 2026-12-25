@@ -964,6 +964,19 @@
       },
       "versions": [
         {
+          "version": "0.24.0",
+          "publishTimestamp": 1798167985,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-app-posttrain",
+            "commit": "61c3e0ca4db3c548ff0a25c980a1ff3c13909bb0"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": ["skills","tool","ui","service","bundle"]
+        },
+        {
           "version": "0.23.34",
           "publishTimestamp": 1798112045,
           "source": {

@@ -90,3 +90,5 @@ https://github.com/AgnesAI-Labs/omagents-codex
 https://github.com/AgnesAI-Labs/awesome-gaussian-skills
 # pin: https://github.com/AgnesAI-Labs/awesome-gaussian-skills 0.9.12 2b9c2288e1f21a78dec944d55e31c17b914b349a
 https://github.com/yuzigewmy/skypilot
+https://github.com/AgnesAI-Labs/agh-industry-research
+# pin: https://github.com/AgnesAI-Labs/agh-industry-research 0.3.44 5f71bfa944acda6b7db2f5dc6b3726e974237ed3

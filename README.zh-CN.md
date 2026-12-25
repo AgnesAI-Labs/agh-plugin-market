@@ -136,7 +136,6 @@
 | [&#64;wxg&#45;prc&#45;cpg&#47;browser&#45;skill&#45;agh&#45;plugin](https://github.com/AgnesAI-Labs/browser-skill-agh-plugin) | `@wxg-prc-cpg/browser-skill-agh-plugin` | `0.7.0` |
 | [&#64;aerovato&#47;operator&#45;claude&#45;code](https://github.com/AgnesAI-Labs/operator-claude-code) | `@aerovato/operator-claude-code` | `0.4.0` |
 | [&#64;lencx&#47;minke&#45;harness&#45;overlay](https://github.com/AgnesAI-Labs/minke-harness-overlay) | `@lencx/minke-harness-overlay` | `0.11.0` |
-| [aegis](https://github.com/AgnesAI-Labs/aegis) | `aegis` | `2.17.0` |
 | [WeKnora 知识库检索](https://github.com/Onetaway/agh-weknora) | `@wxg-prc-cpg/agh-weknora` | `0.1.1` |
 | [Next AI Draw&#46;io 绘图](https://github.com/Onetaway/agh-mcp-server) | `@next-ai-drawio/agh-mcp-server` | `0.4.16` |
 | [AgentMemory 跨代理记忆](https://github.com/Onetaway/agh) | `@agentmemory/agh` | `0.9.38` |
@@ -152,5 +151,6 @@
 | [&#64;omagents&#47;omagents&#45;codex](https://github.com/AgnesAI-Labs/omagents-codex) | `@omagents/omagents-codex` | `0.25.1` |
 | [awesome&#45;gaussian&#45;skills](https://github.com/AgnesAI-Labs/awesome-gaussian-skills) | `awesome-gaussian-skills` | `0.9.12` |
 | [Skypilot](https://github.com/yuzigewmy/skypilot) | `@yuzigewmy/skypilot` | `0.1.0` |
+| [aegis](https://github.com/AgnesAI-Labs/aegis) | `aegis` | `2.18.0` |
 
 <!-- market-catalog:end -->

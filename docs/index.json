@@ -1881,7 +1881,7 @@
       "versions": [
         {
           "version": "1.0.32",
-          "publishTimestamp": 1798183620,
+          "publishTimestamp": 1798183555,
           "source": {
             "type": "git",
             "url": "https://github.com/zhiFangCloud/agh-cicd-plugin",

@@ -974,7 +974,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.24.0",
@@ -987,7 +993,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.23.34",
@@ -1000,7 +1012,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.23.33",
@@ -2395,7 +2413,51 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["ui","service"]
+          "provides": [
+            "ui",
+            "service"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "terrain",
+      "title": {
+        "en": "terrain",
+        "zh-cn": "terrain"
+      },
+      "description": {
+        "en": "Terrain project knowledge for AGH: in-process search and reading of .terrain Markdown knowledge, pack metadata, freshness and codegraph drift checks, Graphify/Understand status, local knowledge Q&A retrieval, and the bundled Terrain playbooks.",
+        "zh-cn": "Terrain project knowledge for AGH: in-process search and reading of .terrain Markdown knowledge, pack metadata, freshness and codegraph drift checks, Graphify/Understand status, local knowledge Q&A retrieval, and the bundled Terrain playbooks."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/terrain",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/terrain"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.9.7",
+          "publishTimestamp": 1798214276,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/terrain",
+            "commit": "749bd74b5ff662185247c3032c64dd7e605a322e"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
         }
       ]
     }

@@ -974,7 +974,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.24.0",
@@ -987,7 +993,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.23.34",
@@ -1000,7 +1012,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.23.33",
@@ -2395,7 +2413,56 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["ui","service"]
+          "provides": [
+            "ui",
+            "service"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@xiaoso/agh-workflow-lite",
+      "title": {
+        "en": "@xiaoso/agh-workflow-lite",
+        "zh-cn": "@xiaoso/agh-workflow-lite"
+      },
+      "description": {
+        "en": "轻量 agent 工作流：一张图 = 一个 JSON（React Flow 原生 nodes/edges/viewport），节点提示词内联；图被编译成一份派发计划交给模型自己执行，插件不做调度。本包实现文件仓储、图编辑与计划编译，并附带 workflow-authoring 与 workflow-run-state 两个技能。",
+        "zh-cn": "轻量 agent 工作流：一张图 = 一个 JSON（React Flow 原生 nodes/edges/viewport），节点提示词内联；图被编译成一份派发计划交给模型自己执行，插件不做调度。本包实现文件仓储、图编辑与计划编译，并附带 workflow-authoring 与 workflow-run-state 两个技能。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-workflow-lite",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-workflow-lite"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "workflow",
+          "react-flow",
+          "soft-orchestration",
+          "dispatch-plan"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.16.2",
+          "publishTimestamp": 1798310077,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-workflow-lite",
+            "commit": "9372b7040594a2fdfc4ead38c102acfbc1ec6bbe"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
         }
       ]
     }

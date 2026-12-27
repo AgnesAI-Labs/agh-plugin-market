@@ -153,5 +153,6 @@ Do not add or change `engines.agh` in a type-maintenance PR. Missing or invalid 
 | [awesome&#45;gaussian&#45;skills](https://github.com/AgnesAI-Labs/awesome-gaussian-skills) | `awesome-gaussian-skills` | `0.9.12` |
 | [Skypilot](https://github.com/yuzigewmy/skypilot) | `@yuzigewmy/skypilot` | `0.1.2` |
 | [AGH PAA · Inference Optimization](https://github.com/AgnesAI-Labs/agh-paa-plugin) | `@agh/paa-plugin` | `0.23.1` |
+| [agh&#45;super&#45;kanban](https://github.com/AgnesAI-Labs/agh-super-kanban) | `agh-super-kanban` | `0.13.1` |
 
 <!-- market-catalog:end -->

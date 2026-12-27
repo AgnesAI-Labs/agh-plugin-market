@@ -94,3 +94,5 @@ https://github.com/yuzigewmy/skypilot
 # pin: https://github.com/yuzigewmy/skypilot 0.1.1 e6c910855907f9f0eed37b8ceab46f1b87c59337
 https://github.com/AgnesAI-Labs/agh-paa-plugin
 # pin: https://github.com/yuzigewmy/skypilot 0.1.2 cd47e496bd7bf078c9e4170cd0bf27ce5210a01a
+https://github.com/AgnesAI-Labs/agh-super-kanban
+# pin: https://github.com/AgnesAI-Labs/agh-super-kanban 0.13.1 8e36213b2d62f5ff48e180e079e935321c2ab039

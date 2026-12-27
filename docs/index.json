@@ -974,7 +974,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.24.0",
@@ -987,7 +993,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.23.34",
@@ -1000,7 +1012,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.23.33",
@@ -2411,7 +2429,59 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["ui","service"]
+          "provides": [
+            "ui",
+            "service"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-super-kanban",
+      "title": {
+        "en": "agh-super-kanban",
+        "zh-cn": "agh-super-kanban"
+      },
+      "description": {
+        "en": "AI 任务看板：把会话里的交付整理成待办、进行中、受阻、已完成四列卡片，跟踪目标、子任务、证据、验收与交付系列。",
+        "zh-cn": "AI 任务看板：把会话里的交付整理成待办、进行中、受阻、已完成四列卡片，跟踪目标、子任务、证据、验收与交付系列。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-super-kanban",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-super-kanban"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "kanban",
+          "task-tracking",
+          "project-management",
+          "ai-agent",
+          "session",
+          "productivity"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.13.1",
+          "publishTimestamp": 1798378663,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-super-kanban",
+            "commit": "8e36213b2d62f5ff48e180e079e935321c2ab039"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "ui"
+          ]
         }
       ]
     }

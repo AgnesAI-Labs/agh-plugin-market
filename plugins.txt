@@ -93,3 +93,5 @@ https://github.com/AgnesAI-Labs/awesome-gaussian-skills
 https://github.com/yuzigewmy/skypilot
 # pin: https://github.com/yuzigewmy/skypilot 0.1.1 e6c910855907f9f0eed37b8ceab46f1b87c59337
 https://github.com/AgnesAI-Labs/agh-paa-plugin
+https://github.com/AgnesAI-Labs/agh-reasoning-effort
+# pin: https://github.com/AgnesAI-Labs/agh-reasoning-effort 1.0.2 30327abf129be625f00156a8eea233820ce3e189

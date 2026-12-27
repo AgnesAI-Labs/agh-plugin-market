@@ -2335,6 +2335,22 @@
       },
       "versions": [
         {
+          "version": "0.1.2",
+          "publishTimestamp": 1798376601,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/yuzigewmy/skypilot",
+            "commit": "cd47e496bd7bf078c9e4170cd0bf27ce5210a01a"
+          },
+          "engines": {
+            "agh": "*"
+          },
+          "provides": [
+            "service",
+            "ui"
+          ]
+        },
+        {
           "version": "0.1.1",
           "publishTimestamp": 1798179843,
           "source": {

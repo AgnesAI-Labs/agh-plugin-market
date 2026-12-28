@@ -10,6 +10,8 @@ on:
     paths:
       - '.github/workflows/release-review.yml'
       - '.github/actions/install-gitleaks/action.yml'
+      - 'tools/market-sources.mjs'
+      - 'tools/market-migrations.mjs'
       - 'tools/review-release.mjs'
       - 'tools/public-submission.mjs'
       - 'tools/release-metadata.mjs'

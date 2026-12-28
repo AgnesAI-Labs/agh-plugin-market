@@ -645,7 +645,9 @@ test('a trusted package migration round-trips the catalog and independently veri
   const row = { ...listing(name, entry), homepage: entry.source.url }
   const other = listing('@other/upstream', f.info('other/upstream', '@other/upstream', version).entry)
   const initial = catalog(row, other)
-  f.stage(initial, [pin(entry)])
+  // Existing projections store provides on one line, including unrelated releases.
+  const original = json(initial).replace(/"provides": \[[^\]]+\]/g, '"provides": ["skills","tool"]').replaceAll('\n', '\r\n')
+  f.stage(initial, [pin(entry)], { text: original })
   const before = f.snapshot()
   git(f.upstream, ['remote', 'add', 'origin', entry.source.url + '.git'])
   git(f.upstream, ['update-ref', 'refs/tags/v1.0.0', commit])
@@ -660,11 +662,13 @@ test('a trusted package migration round-trips the catalog and independently veri
   const wrong = f.info(target, name, version).entry.source.commit
   git(f.upstream, ['update-ref', 'refs/' + tag, wrong])
   rejects(await apply(), /does not resolve/)
-  assert.equal(f.read(), json(initial))
+  assert.equal(f.read(), original)
   git(f.upstream, ['update-ref', 'refs/' + tag, commit])
   ok(await apply())
   const moved = f.snapshot(base)
-  const migrated = JSON.parse(f.read())
+  const movedText = f.read()
+  assert.equal(movedText, original.replaceAll(entry.source.url, url))
+  const migrated = JSON.parse(movedText)
   assert.deepEqual(migrated.plugins[1], other)
   assert.deepEqual(migrated.plugins[0], {
     ...row, homepage: url, repository: { url }, versions: [{ ...entry, source: { ...entry.source, url } }],
@@ -681,6 +685,8 @@ test('a trusted package migration round-trips the catalog and independently veri
   f.put('docs/index.json', json({ ...migrated, title: 'extra' }))
   rejects(await f.validate(base, f.snapshot(base)), /only exact allowlisted/)
   f.put('docs/index.json', json(migrated))
+  rejects(await f.validate(base, f.snapshot(base)), /only exact allowlisted/)
+  f.put('docs/index.json', movedText)
   f.put('market-migrations.json', json({ ...plan, packages: [] }))
   rejects(await migrate('rollback', f.root, name), /match HEAD/)
   f.put('market-migrations.json', json(plan))

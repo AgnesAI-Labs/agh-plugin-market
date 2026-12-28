@@ -1,4 +1,5 @@
 import { isDeepStrictEqual as equal } from 'node:util'
+import { indexTokens } from './index-provides.mjs'
 import { canonicalRepository } from './public-submission.mjs'
 import { aggregateRepo, aggregateUrl, packagePath, sourceKey, stableVersion } from './market-sources.mjs'
 import { fullSha } from './release-metadata.mjs'
@@ -32,12 +33,30 @@ export function readPlan(bytes) {
   return packages
 }
 
+// The catalog may contain compact arrays from project-provides. Preserve all
+// whitespace and change only the URL literals selected by the trusted plan.
+function rewriteUrls({ index, text }, updated) {
+  const before = indexTokens(JSON.stringify(index))
+  const after = indexTokens(JSON.stringify(updated))
+  let output = ''
+  let cursor = 0
+  for (const token of indexTokens(text)) {
+    const original = before.next().value?.[0]
+    const replacement = after.next().value?.[0]
+    if (token[0] !== original || !replacement) throw new Error('unexpected baseline index token')
+    if (original === replacement) continue
+    output += text.slice(cursor, token.index) + replacement
+    cursor = token.index + original.length
+  }
+  if (!before.next().done || !after.next().done) throw new Error('incomplete index migration')
+  return output + text.slice(cursor)
+}
+
 // Regenerate every allowed byte from trusted inputs. A migration cannot edit a
 // release, reorder listings, mix directions, or carry an unrelated submission.
 export function migrationFiles(previous, read, names, rollback) {
   const mappings = readPlan(read(planPath))
   const index = structuredClone(previous.index)
-  if (json(index) !== previous.text) throw new Error('expected the canonical baseline index formatting')
   const replacements = new Map()
   const selected = []
   for (const name of names) {
@@ -69,7 +88,7 @@ export function migrationFiles(previous, read, names, rollback) {
     if (replacement.before !== url || raw !== expected) throw new Error(`${url}: expected exact URL from allowlist`)
     return version ? `# pin: ${replacement.listing} ${version} ${commit}` : replacement.listing
   }).join('\n')
-  const files = new Map([['plugins.txt', Buffer.from(sources)], ['docs/index.json', Buffer.from(json(index))]])
+  const files = new Map([['plugins.txt', Buffer.from(sources)], ['docs/index.json', Buffer.from(rewriteUrls(previous, index))]])
   for (const path of Object.keys(readmeLocales)) files.set(path, replaceReadmeTable(path, read(path), index.plugins))
   for (const [path, bytes] of files) if (bytes.length > 2 * 1024 * 1024) throw new Error(`${path}: exceeds 2 MiB`)
   return { files, selected }

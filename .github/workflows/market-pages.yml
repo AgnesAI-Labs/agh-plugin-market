@@ -6,6 +6,7 @@ on:
     paths:
       - 'docs/index.json'
       - 'docs/.nojekyll'
+      - 'tools/market-sources.mjs'
       - 'tools/build-market-pages.mjs'
       - 'tools/catalog-rows.mjs'
       - '.github/workflows/market-pages.yml'

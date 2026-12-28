@@ -974,7 +974,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.24.0",
@@ -987,7 +993,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.23.34",
@@ -1000,7 +1012,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.23.33",
@@ -2411,7 +2429,10 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["ui","service"]
+          "provides": [
+            "ui",
+            "service"
+          ]
         },
         {
           "version": "0.25.1",
@@ -2424,7 +2445,50 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["ui","service"]
+          "provides": [
+            "ui",
+            "service"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-skill-mcp-panel",
+      "title": {
+        "en": "agh-skill-mcp-panel",
+        "zh-cn": "agh-skill-mcp-panel"
+      },
+      "description": {
+        "en": "Operating procedure pack for inspecting workspace Skills and connecting MCP servers through reviewed host proposals.",
+        "zh-cn": "Operating procedure pack for inspecting workspace Skills and connecting MCP servers through reviewed host proposals."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "2.4.3",
+          "publishTimestamp": 1797875125,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "1aa58e553f69eeba543c1381d001e9727e6a6519"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
         }
       ]
     }

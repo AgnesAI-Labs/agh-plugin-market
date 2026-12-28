@@ -95,3 +95,5 @@ https://github.com/yuzigewmy/skypilot
 https://github.com/AgnesAI-Labs/agh-paa-plugin
 # pin: https://github.com/AgnesAI-Labs/agh-paa-plugin 0.25.1 13025b0dc7e43bbadbd0f84a9eb4fc18680d733e
 # pin: https://github.com/yuzigewmy/skypilot 0.1.2 cd47e496bd7bf078c9e4170cd0bf27ce5210a01a
+https://github.com/AgnesAI-Labs/agh-plugins @wxg-prc-cpg/browser-skill-plugin
+# pin: https://github.com/AgnesAI-Labs/agh-plugins @wxg-prc-cpg/browser-skill-plugin 0.7.1 907da114a37ba9b0a6883d11e98838820b728388

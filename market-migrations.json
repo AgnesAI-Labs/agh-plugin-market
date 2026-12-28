@@ -1,0 +1,216 @@
+{
+  "format": 1,
+  "target": "https://github.com/AgnesAI-Labs/agh-plugins",
+  "packages": [
+    {
+      "name": "@tencentcloud/tmeet",
+      "from": "https://github.com/AgnesAI-Labs/tmeet",
+      "versions": [
+        {
+          "version": "1.1.5",
+          "commit": "216d826f81ae81e3a5897c27992e1a49b547b230"
+        }
+      ]
+    },
+    {
+      "name": "@mnemon-dev/agh-mnemon",
+      "from": "https://github.com/AgnesAI-Labs/agh-mnemon",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "commit": "0c46c9bc1424569595e7dde0e77b121b70c03a3f"
+        }
+      ]
+    },
+    {
+      "name": "@anysearch/anysearch-dsh",
+      "from": "https://github.com/AgnesAI-Labs/anysearch-dsh",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "commit": "8c8e255cf9261637d0d30087326129d5ee89c4ab"
+        }
+      ]
+    },
+    {
+      "name": "@open-pets/agent-events",
+      "from": "https://github.com/AgnesAI-Labs/agent-events",
+      "versions": [
+        {
+          "version": "5.0.0",
+          "commit": "d7dcbf7f9ace74fdfc86508d8daf06217f528cd1"
+        }
+      ]
+    },
+    {
+      "name": "bloomtutor-dsh",
+      "from": "https://github.com/AgnesAI-Labs/bloomtutor-dsh",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "commit": "a919c2ee78992481cbb4fdf3206db946a4a3ee2f"
+        }
+      ]
+    },
+    {
+      "name": "huashu-excel",
+      "from": "https://github.com/AgnesAI-Labs/huashu-excel",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "commit": "63fce9fb0c14cb92e270367d1fd8c20d10b4c241"
+        }
+      ]
+    },
+    {
+      "name": "de-anthropocentric-research-engine",
+      "from": "https://github.com/AgnesAI-Labs/de-anthropocentric-research-engine",
+      "versions": [
+        {
+          "version": "4.0.1",
+          "commit": "db7c234e3fbff27796a29c2a37976013a6f4048a"
+        }
+      ]
+    },
+    {
+      "name": "@titanwings/distilly",
+      "from": "https://github.com/AgnesAI-Labs/distilly",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "commit": "3682f670af20e44f935c7494b0692d244a34e564"
+        }
+      ]
+    },
+    {
+      "name": "@wxg-prc-cpg/browser-skill-agh-plugin",
+      "from": "https://github.com/AgnesAI-Labs/browser-skill-agh-plugin",
+      "versions": [
+        {
+          "version": "0.7.0",
+          "commit": "9d0a28f2db438509d3faaae3e1e539ab8f7ed674"
+        }
+      ]
+    },
+    {
+      "name": "@aerovato/operator-claude-code",
+      "from": "https://github.com/AgnesAI-Labs/operator-claude-code",
+      "versions": [
+        {
+          "version": "0.4.0",
+          "commit": "7d25d54b6b9ad3c3a121522556452ecb1c36b436"
+        }
+      ]
+    },
+    {
+      "name": "@lencx/minke-harness-overlay",
+      "from": "https://github.com/AgnesAI-Labs/minke-harness-overlay",
+      "versions": [
+        {
+          "version": "0.11.0",
+          "commit": "8127033025baa115ddd990e6541b176316de0f27"
+        }
+      ]
+    },
+    {
+      "name": "aegis",
+      "from": "https://github.com/AgnesAI-Labs/aegis",
+      "versions": [
+        {
+          "version": "2.17.0",
+          "commit": "6999027d659cdc62697fe82bcc851184b698654c"
+        }
+      ]
+    },
+    {
+      "name": "tydora",
+      "from": "https://github.com/AgnesAI-Labs/tydora",
+      "versions": [
+        {
+          "version": "0.3.7",
+          "commit": "d098372e8a643b1a4beab7b71390c6cd56f30aa8"
+        }
+      ]
+    },
+    {
+      "name": "@agh-plugin-hub/registry",
+      "from": "https://github.com/AgnesAI-Labs/registry",
+      "versions": [
+        {
+          "version": "0.5.0",
+          "commit": "0793cb3b2e00c7b50b9b1e8a5265af675ca516e6"
+        }
+      ]
+    },
+    {
+      "name": "agh-startup-secret",
+      "from": "https://github.com/AgnesAI-Labs/agh-startup-secret",
+      "versions": [
+        {
+          "version": "1.5.2",
+          "commit": "3a8f3a8eb0d68b3983ed2b4fb049b1d8e672a62f"
+        }
+      ]
+    },
+    {
+      "name": "agh-prompt-coach",
+      "from": "https://github.com/AgnesAI-Labs/agh-prompt-coach",
+      "versions": [
+        {
+          "version": "0.4.29",
+          "commit": "74fe4deed0001c72baffc60a10c402732f903c49"
+        }
+      ]
+    },
+    {
+      "name": "agh-find-plugin",
+      "from": "https://github.com/AgnesAI-Labs/agh-find-plugin",
+      "versions": [
+        {
+          "version": "0.4.0",
+          "commit": "b5ea299afc587886d7581d256cfe58fa98d31247"
+        }
+      ]
+    },
+    {
+      "name": "agh-xdpool",
+      "from": "https://github.com/AgnesAI-Labs/agh-xdpool",
+      "versions": [
+        {
+          "version": "3.5.8",
+          "commit": "403e3f71248c3fb445916c4904397e6639bf5482"
+        }
+      ]
+    },
+    {
+      "name": "@aerovato/operator-codex",
+      "from": "https://github.com/AgnesAI-Labs/operator-codex",
+      "versions": [
+        {
+          "version": "0.6.1",
+          "commit": "046030d14cb2d721a4885a3eac5f17943b2443cc"
+        }
+      ]
+    },
+    {
+      "name": "@omagents/omagents-codex",
+      "from": "https://github.com/AgnesAI-Labs/omagents-codex",
+      "versions": [
+        {
+          "version": "0.25.1",
+          "commit": "fe3cdcdb1ee1ba0ed667c0f903e3fced829344a2"
+        }
+      ]
+    },
+    {
+      "name": "awesome-gaussian-skills",
+      "from": "https://github.com/AgnesAI-Labs/awesome-gaussian-skills",
+      "versions": [
+        {
+          "version": "0.9.12",
+          "commit": "2b9c2288e1f21a78dec944d55e31c17b914b349a"
+        }
+      ]
+    }
+  ]
+}

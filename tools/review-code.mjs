@@ -4,11 +4,11 @@ import { appendFileSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'n
 import { tmpdir } from 'node:os'
 import { basename, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { planPath, reviewLimit } from './market-migrations.mjs'
 import { releaseTag } from './market-sources.mjs'
 import { canonicalRepository } from './public-submission.mjs'
 
 const MiB = 1024 * 1024
-const releaseLimit = 6
 const treeLimit = 4_000
 const targetLimit = 500
 const fileLimit = MiB
@@ -413,6 +413,8 @@ try {
   } catch { notes.add('INDEX_UNAVAILABLE') }
   if (candidates?.length) {
     root = mkdtempSync(join(resolve(tmpdir()), 'market-code-'))
+    const releaseLimit = reviewLimit(candidates, 6, () =>
+      git(['cat-file', 'blob', `${head}:${planPath}`]).stdout)
     if (candidates.length > releaseLimit) notes.add('RELEASE_LIMIT')
     for (const [i, candidate] of candidates.slice(0, releaseLimit).entries()) {
       if (Date.now() >= deadline) { notes.add('REVIEW_TIMEOUT'); break }

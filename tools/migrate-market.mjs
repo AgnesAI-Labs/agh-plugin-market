@@ -2,7 +2,7 @@ import { existsSync, lstatSync, mkdtempSync, renameSync, rmSync, writeFileSync }
 import { basename, join, resolve } from 'node:path'
 import { git, localRelease, readJsonBlob } from './local-releases.mjs'
 import { aggregateUrl, releaseTag } from './market-sources.mjs'
-import { dataPaths, json, migrationFiles, pinsOf, planPath, readPlan } from './market-migrations.mjs'
+import { dataPaths, initialCount, initialPlan, json, migrationFiles, pinsOf, planPath, readPlan } from './market-migrations.mjs'
 import { canonicalRepository } from './public-submission.mjs'
 import { readCatalogFile, validateCatalog, validateIndex } from './validate-index.mjs'
 
@@ -41,7 +41,7 @@ function plan(dir, previous) {
   const bytes = json({ format: 1, target: aggregateUrl, packages })
   readPlan(bytes)
   writeFileSync(planPath, bytes, { flag: 'wx' })
-  console.log(`${planPath}: ${packages.length} candidate packages. Review separately before switching any sources.`)
+  console.log(`${planPath}: ${packages.length} candidate packages. Review the plan before switching any sources.`)
 }
 
 async function migrate(mode, dir, names) {
@@ -53,8 +53,13 @@ async function migrate(mode, dir, names) {
   const previous = validateIndex()
   if (mode === 'plan') return plan(dir, previous)
   const head = git('.', 'rev-parse', '--verify', 'HEAD')
-  const trusted = readCatalogFile(planPath, head)
-  if (!trusted.equals(readCatalogFile(planPath))) throw new Error('migration allowlist must match HEAD')
+  const trusted = readCatalogFile(planPath)
+  if (names.length === 1 && names[0] === '--all') names = [...readPlan(trusted).keys()]
+  if (git('.', 'ls-tree', head, '--', planPath)) {
+    if (!trusted.equals(readCatalogFile(planPath, head))) throw new Error('migration allowlist must match HEAD')
+  } else if (mode !== 'apply' || !initialPlan(trusted) || names.length !== initialCount) {
+    throw new Error('review the migration allowlist separately')
+  }
   const originals = new Map(dataPaths.map((path) => [path, readCatalogFile(path)]))
   const rollback = mode === 'rollback'
   const { files, selected } = migrationFiles(previous, (path) => path === planPath ? trusted : originals.get(path), names, rollback)

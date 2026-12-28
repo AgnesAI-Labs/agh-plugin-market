@@ -5,7 +5,7 @@ import { tmpdir } from 'node:os'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { isDeepStrictEqual as equal } from 'node:util'
-import { planPath, readPlan } from './market-migrations.mjs'
+import { planPath, readPlan, reviewLimit } from './market-migrations.mjs'
 import { aggregateRepo, releaseTag } from './market-sources.mjs'
 import { authorizedSubmitter, canonicalRepository, publicRepository } from './public-submission.mjs'
 import { manifestProvides } from './release-metadata.mjs'
@@ -388,8 +388,10 @@ try {
         version === candidate.version && commit === candidate.commit)
     }
   } catch { finding(pr, 'INVALID_INDEX', 'failed') }
-  if (candidates?.length > 12) finding(pr, 'LIMIT', 'incomplete')
-  for (const [i, candidate] of (candidates ?? []).slice(0, 12).entries()) {
+  const limit = reviewLimit(candidates, 12, () =>
+    output(git(['cat-file', 'blob', `${head}:${planPath}`], { maxBuffer: 2 * MiB })))
+  if (candidates?.length > limit) finding(pr, 'LIMIT', 'incomplete')
+  for (const [i, candidate] of (candidates ?? []).slice(0, limit).entries()) {
     const row = { subject: `Index release ${i + 1}`, commit: candidate.commit, findings: [] }
     report.push(row)
     const workspace = join(root, `release-${i}`)

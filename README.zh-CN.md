@@ -136,7 +136,7 @@
 | [&#64;wxg&#45;prc&#45;cpg&#47;browser&#45;skill&#45;agh&#45;plugin](https://github.com/AgnesAI-Labs/agh-plugins) | `@wxg-prc-cpg/browser-skill-agh-plugin` | `0.7.0` |
 | [&#64;aerovato&#47;operator&#45;claude&#45;code](https://github.com/AgnesAI-Labs/agh-plugins) | `@aerovato/operator-claude-code` | `0.4.0` |
 | [&#64;lencx&#47;minke&#45;harness&#45;overlay](https://github.com/AgnesAI-Labs/agh-plugins) | `@lencx/minke-harness-overlay` | `0.11.0` |
-| [aegis](https://github.com/AgnesAI-Labs/agh-plugins) | `aegis` | `2.17.0` |
+| [aegis](https://github.com/AgnesAI-Labs/agh-plugins) | `aegis` | `2.18.0` |
 | [WeKnora 知识库检索](https://github.com/Onetaway/agh-weknora) | `@wxg-prc-cpg/agh-weknora` | `0.1.1` |
 | [Next AI Draw&#46;io 绘图](https://github.com/Onetaway/agh-mcp-server) | `@next-ai-drawio/agh-mcp-server` | `0.4.16` |
 | [AgentMemory 跨代理记忆](https://github.com/Onetaway/agh) | `@agentmemory/agh` | `0.9.38` |

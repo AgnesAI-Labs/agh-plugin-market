@@ -974,7 +974,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.24.0",
@@ -987,7 +993,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.23.34",
@@ -1000,7 +1012,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.23.33",
@@ -2411,7 +2429,10 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["ui","service"]
+          "provides": [
+            "ui",
+            "service"
+          ]
         },
         {
           "version": "0.25.1",
@@ -2424,7 +2445,51 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["ui","service"]
+          "provides": [
+            "ui",
+            "service"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-plugin-wallpaper-engine-media-bridge",
+      "title": {
+        "en": "agh-plugin-wallpaper-engine-media-bridge",
+        "zh-cn": "agh-plugin-wallpaper-engine-media-bridge"
+      },
+      "description": {
+        "en": "System media bridge for the wallpaper engine: read now-playing metadata, sample the 64-band audio spectrum and send playback commands as AGH tools.",
+        "zh-cn": "System media bridge for the wallpaper engine: read now-playing metadata, sample the 64-band audio spectrum and send playback commands as AGH tools."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.5.6",
+          "publishTimestamp": 1798489666,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "081340249faff55d64286ab80fbd7e8bb8bb52fd"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
         }
       ]
     }

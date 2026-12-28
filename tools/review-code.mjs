@@ -4,6 +4,7 @@ import { appendFileSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'n
 import { tmpdir } from 'node:os'
 import { basename, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { releaseTag } from './market-sources.mjs'
 import { canonicalRepository } from './public-submission.mjs'
 
 const MiB = 1024 * 1024
@@ -305,7 +306,7 @@ function review(candidate, previous, row, workspace) {
   const inputs = join(workspace, 'inputs')
   mkdirSync(inputs, { recursive: true })
   if (!succeeded(git(['init', '--bare', '--template=', repo], { stdio: 'ignore' }))) throw new Error('git init')
-  if (!succeeded(fetchCommit(repoArgs, remote, `refs/tags/v${candidate.tagVersion}`))) {
+  if (!succeeded(fetchCommit(repoArgs, remote, `refs/tags/${releaseTag(candidate.repo, candidate.name, candidate.tagVersion)}`))) {
     row.notes.add('TAG_UNAVAILABLE')
     return
   }

@@ -5,6 +5,8 @@ import { tmpdir } from 'node:os'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { isDeepStrictEqual as equal } from 'node:util'
+import { planPath, readPlan } from './market-migrations.mjs'
+import { aggregateRepo, releaseTag } from './market-sources.mjs'
 import { authorizedSubmitter, canonicalRepository, publicRepository } from './public-submission.mjs'
 import { manifestProvides } from './release-metadata.mjs'
 
@@ -21,7 +23,7 @@ const messages = {
   PR_UNAVAILABLE: 'PR text or history could not be read within the review limits.',
   PR_BINARY: 'Binary or submodule PR changes are not covered by patch scanning.',
   INVALID_INDEX: 'Index data is missing, over limit or invalid; see the index check.',
-  TAG_MISSING: 'The public repository has no matching vX.Y.Z tag. Push the immutable release tag before proposing the version.',
+  TAG_MISSING: 'The public repository has no matching release tag. Push the immutable release tag before proposing the version.',
   TAG_UNAVAILABLE: 'Could not fetch the exact release tag. Check that the repository and tag are public, then retry.',
   TAG_MISMATCH: 'The release tag does not resolve to the indexed commit. Update the proposal to the intended immutable release.',
   MANIFEST: 'Root package.json is missing or does not match the indexed name/version and AGH plugin declaration. Use distinct documented agnes.provides labels.',
@@ -31,6 +33,7 @@ const messages = {
   COVERAGE: 'Some release paths, objects or entry patterns were not reviewed. Check for links, submodules, Git LFS pointers, unsupported paths or review limits.',
   OPAQUE: 'Archive, native or unrecognized binary content is outside scan coverage.',
   PUBLISHER: 'An existing external listing does not use its repository owner’s public namespace. Verify the publisher manually.',
+  FACTORY_REVIEW: 'Shared factory release or source migration. Check package ownership, immutable tag, and release provenance manually.',
   PUBLIC_SCOPE: 'A new listing must be named @owner/name using its GitHub repository owner’s lowercase, non-reserved namespace.',
   PUBLIC_PROOF: 'The tagged release must include a root agh.market.json with the matching GitHub repository URL and 1–32 unique positive integer account IDs. For PRs, the author’s ID must be listed.',
   PUBLIC_IDENTITY: 'The PR author’s numeric GitHub account ID was unavailable. Review could not verify release delegation.',
@@ -325,6 +328,8 @@ function reviewRelease(candidate, row, root, firstListing, actor, requireIndexed
   const publicSubmission = publicRepository(candidate.name, candidate.url)
   if (publicSubmission) {
     if (actor === null) finding(row, 'PUBLIC_IDENTITY', 'incomplete')
+  } else if (candidate.repo === aggregateRepo || candidate.rollback) {
+    finding(row, 'FACTORY_REVIEW', 'needs-review')
   } else if (firstListing) {
     finding(row, 'PUBLIC_SCOPE', 'failed')
   } else if (!candidate.repo.startsWith('agnesai-labs/')) {
@@ -338,7 +343,7 @@ function reviewRelease(candidate, row, root, firstListing, actor, requireIndexed
     GIT_TERMINAL_PROMPT: '0', GIT_ASKPASS: '/bin/false',
   }
   output(git(['init', '--bare', '--object-format=sha1', '--template=', repo], { env }))
-  const ref = `refs/tags/v${candidate.version}`
+  const ref = `refs/tags/${releaseTag(candidate.repo, candidate.name, candidate.version)}`
   const remote = `https://github.com/${candidate.repo}.git`
   const result = git(['-C', repo, 'fetch', '--no-tags', '--depth=1', '--no-recurse-submodules', remote, ref], { env })
   if (result.status !== 0 && result.stderr?.includes(Buffer.from("couldn't find remote ref "))) return finding(row, 'TAG_MISSING', 'failed')
@@ -374,6 +379,14 @@ try {
     previousListings = new Set(previous.map(listingKey))
     const previousReleases = new Set(previous.map(key))
     candidates = readIndex(head).filter((row) => !previousReleases.has(key(row)))
+    let mappings
+    for (const candidate of candidates) {
+      if (candidate.repo === aggregateRepo || !previousReleases.has(key({ ...candidate, repo: aggregateRepo }))) continue
+      mappings ??= readPlan(output(git(['cat-file', 'blob', `${base}:${planPath}`], { maxBuffer: 2 * MiB })))
+      const mapping = mappings.get(candidate.name)
+      candidate.rollback = mapping?.from === candidate.url && mapping.versions.some(({ version, commit }) =>
+        version === candidate.version && commit === candidate.commit)
+    }
   } catch { finding(pr, 'INVALID_INDEX', 'failed') }
   if (candidates?.length > 12) finding(pr, 'LIMIT', 'incomplete')
   for (const [i, candidate] of (candidates ?? []).slice(0, 12).entries()) {

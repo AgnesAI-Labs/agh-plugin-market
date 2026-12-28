@@ -1,12 +1,13 @@
 import assert from 'node:assert/strict'
 import { execFile, execFileSync } from 'node:child_process'
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, symlinkSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { createServer } from 'node:http'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import test from 'node:test'
 import { fileURLToPath } from 'node:url'
 import { promisify } from 'node:util'
+import { aggregateRepo, aggregateUrl, parseSources, releaseTag } from './market-sources.mjs'
 import { readmeLocales, replaceReadmeTable } from './readme-tables.mjs'
 
 const exec = promisify(execFile)
@@ -479,6 +480,13 @@ test('enrichment and correction are isolated, and correction proves its origin o
   rejects(await f.validate(withBoth, f.snapshot(withBoth)), /do not drop versions/)
 })
 
+function installBuilder(f) {
+  mkdirSync(join(f.cwd, 'tools'))
+  for (const script of ['build-index.mjs', 'public-submission.mjs', 'release-metadata.mjs', 'market-sources.mjs', 'local-releases.mjs']) {
+    f.put(`tools/${script}`, readFileSync(tool(`./${script}`)))
+  }
+}
+
 test('the local rebuild reads provides and committer time from the exact tagged object', async (t) => {
   const f = await fixture(t)
   const name = '@example/upstream'
@@ -486,10 +494,7 @@ test('the local rebuild reads provides and committer time from the exact tagged 
   const other = f.info('example/upstream', name, '1.0.0', { provides: ['service'] }).entry
   git(f.upstream, ['update-ref', 'refs/tags/v1.0.0', entry.source.commit])
   git(f.upstream, ['update-ref', 'refs/heads/main', other.source.commit])
-  mkdirSync(join(f.cwd, 'tools'))
-  for (const script of ['build-index.mjs', 'public-submission.mjs', 'release-metadata.mjs']) {
-    f.put(`tools/${script}`, readFileSync(tool(`./${script}`)))
-  }
+  installBuilder(f)
   f.put('plugins.txt', `${entry.source.url}\n`)
   ok(await f.node('tools/build-index.mjs', f.root))
   const [plugin] = JSON.parse(f.read()).plugins
@@ -521,9 +526,12 @@ const { spawnSync } = require('node:child_process')
 const args = process.argv.slice(2)
 const fetch = args.indexOf('fetch')
 if (fetch !== -1) {
-  if (process.env.GH_TOKEN || !args.includes(${JSON.stringify(publicRemote)}) || !args.includes('--no-recurse-submodules') ||
-      !args.includes('http.followRedirects=false') || args.at(-1) !== 'refs/tags/v1.0.0') process.exit(70)
-  args.splice(args.indexOf(${JSON.stringify(publicRemote)}), 1, ${JSON.stringify(f.upstream)})
+  const shared = args.at(-2) === 'https://github.com/agnesai-labs/agh-plugins.git'
+  const remote = shared ? args.at(-2) : ${JSON.stringify(publicRemote)}
+  const expected = shared ? 'refs/tags/plugins/@example/plugin/v1.0.0' : 'refs/tags/v1.0.0'
+  if (process.env.GH_TOKEN || !args.includes(remote) || !args.includes('--no-recurse-submodules') ||
+      !args.includes('http.followRedirects=false') || args.at(-1) !== expected) process.exit(70)
+  args.splice(args.indexOf(remote), 1, ${JSON.stringify(f.upstream)})
   args.splice(fetch, 0, '-c', 'protocol.file.allow=always')
 }
 const result = spawnSync(${JSON.stringify(originalGit)}, args, { stdio: 'inherit' })
@@ -531,13 +539,13 @@ process.exit(result.status ?? 70)
 `, { mode: 0o755 })
   writeFileSync(join(bin, 'gitleaks'), '#!/bin/sh\nexit "${FIXTURE_SCANNER_STATUS:-0}"\n', { mode: 0o755 })
   const event = join(f.root, 'event.json')
-  async function review(release, { actor = 42, scannerStatus = 0 } = {}) {
+  async function review(release, { actor = 42, scannerStatus = 0, code = false } = {}) {
     f.stage(catalog(listing(name, release)))
     const head = f.snapshot(base)
     writeFileSync(event, JSON.stringify({
       pull_request: { base: { sha: base }, head: { sha: head }, user: { id: actor }, title: 'Submit plugin' },
     }))
-    const args = [tool('./review-release.mjs'), base, head, event]
+    const args = code ? [tool('./review-code.mjs'), base, head] : [tool('./review-release.mjs'), base, head, event]
     const reviewEnv = { ...env, PATH: `${bin}:${env.PATH}`, GH_TOKEN: 'fixture-market-token', FIXTURE_SCANNER_STATUS: String(scannerStatus) }
     try {
       const result = await exec(process.execPath, args, { cwd: f.cwd, env: reviewEnv, timeout: 30_000 })
@@ -563,6 +571,16 @@ process.exit(result.status ?? 70)
   const moved = await review(entry)
   assert.equal(moved.status, 1, moved.stderr)
   assert.match(moved.stdout, /TAG_MISMATCH/)
+  git(f.upstream, ['update-ref', 'refs/tags/plugins/@example/plugin/v1.0.0', entry.source.commit])
+  const shared = { ...entry, source: { ...entry.source, url: aggregateUrl } }
+  const manual = await review(shared)
+  ok(manual)
+  assert.match(manual.stdout, /Release review: needs-review/)
+  assert.match(manual.stdout, /FACTORY_REVIEW/)
+  const code = await review(shared, { code: true })
+  ok(code)
+  assert.match(code.stdout, /No applicable JavaScript\/TypeScript targets\./)
+  assert.doesNotMatch(code.stdout, /TAG_UNAVAILABLE|TAG_MISMATCH|INTERNAL/)
   assert.equal(existsSync(f.sentinel), false)
 })
 
@@ -611,4 +629,130 @@ test('the required workflow rejects a moved PR and reports only against the even
   assert.match(result.stdout, new RegExp(`validator tools/validate-index.mjs ${base} ${head}`))
   assert.match(result.stderr, new RegExp(`statuses/${head}.*state=success`))
   assert.equal(result.stderr.includes(`statuses/${newer}`), false)
+})
+
+test('a trusted package migration round-trips the catalog and independently verifies both tags', async (t) => {
+  const f = await fixture(t)
+  const name = '@example/upstream'
+  const source = 'agnesai-labs/upstream'
+  const target = 'agnesai-labs/agh-plugins'
+  const url = 'https://github.com/AgnesAI-Labs/agh-plugins'
+  const version = '1.0.0'
+  const tag = `tags/plugins/${name}/v${version}`
+  const options = { files: { '.agh-plugin-factory.json': json({ managedBy: 'agh-plugin-factory', packageName: name, version }) } }
+  const { entry } = f.info(source, name, version, options)
+  const { commit } = entry.source
+  const row = { ...listing(name, entry), homepage: entry.source.url }
+  const other = listing('@other/upstream', f.info('other/upstream', '@other/upstream', version).entry)
+  const initial = catalog(row, other)
+  f.stage(initial, [pin(entry)])
+  const before = f.snapshot()
+  git(f.upstream, ['remote', 'add', 'origin', entry.source.url + '.git'])
+  git(f.upstream, ['update-ref', 'refs/tags/v1.0.0', commit])
+  const migrate = (...args) => f.node(tool('./migrate-market.mjs'), ...args)
+  const apply = () => migrate('apply', f.upstream, name)
+  ok(await migrate('plan', f.root))
+  const plan = JSON.parse(readFileSync(join(f.cwd, 'market-migrations.json')))
+  assert.deepEqual(plan, { format: 1, target: url, packages: [{ name, from: entry.source.url, versions: [{ version, commit }] }] })
+  const base = f.snapshot(before)
+  ok(await f.validate(before, base))
+  git(f.cwd, ['update-ref', 'HEAD', base])
+  const wrong = f.info(target, name, version).entry.source.commit
+  git(f.upstream, ['update-ref', 'refs/' + tag, wrong])
+  rejects(await apply(), /does not resolve/)
+  assert.equal(f.read(), json(initial))
+  git(f.upstream, ['update-ref', 'refs/' + tag, commit])
+  ok(await apply())
+  const moved = f.snapshot(base)
+  const migrated = JSON.parse(f.read())
+  assert.deepEqual(migrated.plugins[1], other)
+  assert.deepEqual(migrated.plugins[0], {
+    ...row, homepage: url, repository: { url }, versions: [{ ...entry, source: { ...entry.source, url } }],
+  })
+  assert.ok(readFileSync(join(f.cwd, 'README.md'), 'utf8').includes(`](${url}) |`))
+  rejects(await f.validate(before, moved), /separately/)
+  assert.ok((await f.publication(base, moved)).reason)
+  const route = `/repos/${target}/git/ref/${tag}`
+  f.info(target, name, version, options)
+  rejects(await f.validate(base, moved), /pinned commit/)
+  f.routes.set(route, { ref: 'refs/' + tag, object: { type: 'commit', sha: commit } })
+  ok(await f.validate(base, moved))
+  assert.ok(f.requests.some(({ path }) => path === route))
+  f.put('docs/index.json', json({ ...migrated, title: 'extra' }))
+  rejects(await f.validate(base, f.snapshot(base)), /only exact allowlisted/)
+  f.put('docs/index.json', json(migrated))
+  f.put('market-migrations.json', json({ ...plan, packages: [] }))
+  rejects(await migrate('rollback', f.root, name), /match HEAD/)
+  f.put('market-migrations.json', json(plan))
+  ok(await migrate('rollback', f.root, name))
+  const restored = f.snapshot(moved)
+  ok(await f.validate(moved, restored))
+  assert.equal(git(f.cwd, ['diff', '--name-only', base, restored]), '')
+  assert.equal(existsSync(f.sentinel), false)
+})
+
+test('only the exact controlled URL may share safe package-qualified source lines', () => {
+  for (const bad of ['@a./b', '@a/b.', '@a.lock/b', '@a/b.lock', 'bad..name', '../bad', 'a/b', 'a//b', '@a/b#c', '']) {
+    assert.throws(() => parseSources(`${aggregateUrl} ${bad}`))
+    assert.throws(() => releaseTag(aggregateRepo, bad, '1.0.0'))
+  }
+  const ordinary = 'https://github.com/Someone/agh-plugins'
+  for (const bad of [`${ordinary} pkg`, `${ordinary}\n${ordinary.toLowerCase()}`, `${aggregateUrl.toLowerCase()} pkg`,
+    `${aggregateUrl} pkg\n${aggregateUrl} pkg`, `${aggregateUrl} pkg\n# pin: ${aggregateUrl} 1.0.0 ${'a'.repeat(40)}`]) {
+    assert.throws(() => parseSources(bad))
+  }
+  assert.equal(releaseTag('someone/agh-plugins', 'pkg', '1.0.0'), 'v1.0.0')
+})
+
+test('same-version, same-slug releases use separate refs, pins and directory links', async (t) => {
+  const f = await fixture(t)
+  installBuilder(f)
+  symlinkSync(f.upstream, join(f.root, 'agh-plugins'))
+  f.stage(catalog())
+  const base = f.snapshot()
+  function release(name, version = '1.0.0') {
+    const { entry } = f.info(aggregateRepo, name, version)
+    entry.source.url = aggregateUrl
+    const tag = `refs/tags/plugins/${name}/v${version}`
+    git(f.upstream, ['update-ref', tag, entry.source.commit])
+    f.routes.set(`/repos/${aggregateRepo}/git/ref/${tag.slice(5)}`, {
+      ref: tag, object: { type: 'commit', sha: entry.source.commit },
+    })
+    return listing(name, entry)
+  }
+  const a = release('@a/same')
+  const b = release('@b/same')
+  const update = release('@a/same', '1.0.1')
+  const lines = (...rows) => rows.map(({ name, versions: [entry] }) =>
+    `${aggregateUrl} ${name}\n# pin: ${aggregateUrl} ${name} ${entry.version} ${entry.source.commit}\n`).join('')
+  f.put('plugins.txt', lines(a, b))
+  ok(await f.node('tools/build-index.mjs', f.root))
+  const built = JSON.parse(f.read()).plugins
+  assert.deepEqual(built.map(({ name, versions }) => listing(name, ...versions)), [a, b])
+  ok(await f.node(tool('./sync-readmes.mjs')))
+  const both = f.snapshot(base)
+  ok(await f.validate(base, both))
+  assert.ok((await f.publication(base, both)).reason)
+  ok(await f.node(tool('./build-market-pages.mjs'), join(f.cwd, 'docs')))
+  const page = readFileSync(join(f.cwd, 'docs/plugins.html'), 'utf8')
+  for (const name of [a.name, b.name]) {
+    assert.ok(page.includes(`${aggregateUrl}/tree/plugins/${name}/v1.0.0`))
+  }
+  f.put('plugins.txt', lines(update, b))
+  ok(await f.node('tools/build-index.mjs', f.root))
+  ok(await f.node(tool('./sync-readmes.mjs')))
+  rejects(await f.validate(both, f.snapshot(both)), /do not drop shared release history/)
+  const withHistory = lines(a, b) + lines(update).split('\n')[1] + '\n'
+  f.put('plugins.txt', withHistory)
+  ok(await f.node('tools/build-index.mjs', f.root))
+  assert.deepEqual(JSON.parse(f.read()).plugins[0].versions.map(v => v.version), ['1.0.1', '1.0.0'])
+  ok(await f.node(tool('./sync-readmes.mjs')))
+  const updated = f.snapshot(both)
+  ok(await f.validate(both, updated))
+  assert.ok((await f.publication(both, updated)).reason)
+  f.put('plugins.txt', lines(update, b).replace(b.versions[0].source.commit, update.versions[0].source.commit))
+  rejects(await f.validate(), /expected # pin/)
+  f.stage(catalog(update))
+  f.put('plugins.txt', lines(update))
+  rejects(await f.validate(both, f.snapshot(both)), /cannot drop a shared listing/)
 })

@@ -2,9 +2,9 @@
 
 English | [中文](README.zh-CN.md)
 
-The official plugin market index of [Agnes Harness](https://github.com/AgnesAI-Labs/agnes-harness) (AGH). There is no central store: each plugin lives in its own GitHub repository, including plugins published by the community.
+The official plugin market index of [Agnes Harness](https://github.com/AgnesAI-Labs/agnes-harness) (AGH). Community submissions use individual GitHub repositories. Only the controlled [factory repository](tools/factory-market.md) can host multiple catalog packages.
 
-- `plugins.txt`: the source list, one Git repository per line.
+- `plugins.txt`: one source per line. Shared releases also identify their full package name.
 - `docs/index.json`: the published index, served through GitHub Pages. AGH's **Plugins → Market** reads it.
 
 ## Format
@@ -18,7 +18,7 @@ The official plugin market index of [Agnes Harness](https://github.com/AgnesAI-L
 
 For new entries and versions, copy `agnes.provides` to the index's `provides` and copy `engines.agh` exactly from the pinned root `package.json`. Keep retained versions unchanged even if they lack `engines.agh`. Older versions without `provides` stay unclassified. `publishTimestamp` records Git committer time in seconds (`%ct`), not publication time.
 
-Use `node tools/project-provides.mjs --write PACKAGE@VERSION` to fill in only `provides` for a submission. `node tools/build-index.mjs <dir-with-clones>` still rebuilds the index from local clones using one release tag per repository. Do not use the rebuild command for a submission or an existing version's metadata.
+Use `node tools/project-provides.mjs --write PACKAGE@VERSION` to fill in only `provides` for a submission. `node tools/build-index.mjs <dir-with-clones>` still rebuilds the index from local clones using one release tag per ordinary repository and the explicit pins for shared packages. Do not use the rebuild command for a submission or an existing version's metadata.
 
 ## List your plugin
 
@@ -32,7 +32,7 @@ Before opening a market PR for a new listing or version, add the `agh-plugin` To
 
 ### Release review (report only)
 
-Open the `market / review-release` report for the latest PR commit and check the findings. It scans the PR title, description, and proposed commit history for credentials, then checks added or updated indexed releases. It verifies the public `vX.Y.Z` tag and pinned commit, checks public submission proof where required, checks the root manifest, declared entry files and assets, and scans text files (including committed build output) and filenames with Gitleaks. These static checks cannot establish that a plugin is safe: they do not run plugins, install dependencies, recheck unchanged releases, or prove that binary media is safe.
+Open the `market / review-release` report for the latest PR commit and check the findings. It scans the PR title, description, and proposed commit history for credentials, then checks added or updated indexed releases. It verifies the public release tag (`vX.Y.Z` for ordinary repositories, `plugins/PACKAGE/vX.Y.Z` for the factory) and pinned commit, checks public submission proof where required, checks the root manifest, declared entry files and assets, and scans text files (including committed build output) and filenames with Gitleaks. These static checks cannot establish that a plugin is safe: they do not run plugins, install dependencies, recheck unchanged releases, or prove that binary media is safe.
 
 For automatic public admission, a plugin row's `capabilities` must be an empty object (`{}`). A package with no plugin rows does not need a capability declaration. A release requesting capabilities goes to manual review.
 
@@ -78,7 +78,7 @@ Generate the two README tables with `node tools/sync-readmes.mjs` from the marke
 
 ### Maintain historical plugin types
 
-Start from current `main`. Run `node tools/project-provides.mjs --check --historical` to report missing fields or `node tools/project-provides.mjs --write --historical` to fill them from pinned Git objects. Only use `--historical` for existing releases. If the exact release tag is missing or points elsewhere, the tool requires the pin to equal or be an ancestor of the listed repository's default branch tip.
+Start from current `main`. Run `node tools/project-provides.mjs --check --historical` to report missing fields or `node tools/project-provides.mjs --write --historical` to fill them from pinned Git objects. Only use `--historical` for existing releases. Factory releases always require the package tag. For ordinary repositories, if the exact release tag is missing or points elsewhere, the tool requires the pin to equal or be an ancestor of the listed repository's default branch tip.
 
 Pass one or more `PACKAGE@VERSION` arguments to process a smaller batch. GitHub allows 60 unauthenticated REST requests per hour per IP, shared with other requests. A check exits unsuccessfully when it reports pending writes. If a selected version cannot be verified, the tool reports why and writes nothing. Retry or select a verifiable batch. Leave fields missing when there is no proof or no declaration.
 

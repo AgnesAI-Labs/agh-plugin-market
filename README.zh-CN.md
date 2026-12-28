@@ -147,7 +147,7 @@
 | [agh&#45;startup&#45;secret](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-startup-secret` | `1.5.2` |
 | [agh&#45;prompt&#45;coach](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-prompt-coach` | `0.4.29` |
 | [agh&#45;find&#45;plugin](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-find-plugin` | `0.4.0` |
-| [agh&#45;xdpool](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-xdpool` | `3.5.8` |
+| [agh&#45;xdpool](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-xdpool` | `3.6.0` |
 | [&#64;aerovato&#47;operator&#45;codex](https://github.com/AgnesAI-Labs/agh-plugins) | `@aerovato/operator-codex` | `0.6.1` |
 | [&#64;omagents&#47;omagents&#45;codex](https://github.com/AgnesAI-Labs/agh-plugins) | `@omagents/omagents-codex` | `0.25.1` |
 | [awesome&#45;gaussian&#45;skills](https://github.com/AgnesAI-Labs/agh-plugins) | `awesome-gaussian-skills` | `0.9.12` |

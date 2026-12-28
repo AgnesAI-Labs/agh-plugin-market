@@ -7,6 +7,7 @@ import { join } from 'node:path'
 import test from 'node:test'
 import { fileURLToPath } from 'node:url'
 import { promisify } from 'node:util'
+import { initialPlan, readPlan, reviewLimit } from './market-migrations.mjs'
 import { aggregateRepo, aggregateUrl, parseSources, releaseTag } from './market-sources.mjs'
 import { readmeLocales, replaceReadmeTable } from './readme-tables.mjs'
 
@@ -629,6 +630,70 @@ test('the required workflow rejects a moved PR and reports only against the even
   assert.match(result.stdout, new RegExp(`validator tools/validate-index.mjs ${base} ${head}`))
   assert.match(result.stderr, new RegExp(`statuses/${head}.*state=success`))
   assert.equal(result.stderr.includes(`statuses/${newer}`), false)
+})
+
+function initialMapping() {
+  const table = readFileSync(tool('./factory-market.md'), 'utf8')
+  const rows = table.matchAll(/^\| (\S+) \| (\S+) \| (\S+) \| ([a-f0-9]{40}) \|$/gm)
+  const packages = Array.from(rows, ([, name, repo, version, commit]) =>
+    ({ name, from: `https://github.com/AgnesAI-Labs/${repo}`, versions: [{ version, commit }] }))
+  return { format: 1, target: aggregateUrl, packages }
+}
+
+test('the reviewed table pins the exact initial plan and both scan budgets', () => {
+  const plan = initialMapping()
+  const bytes = Buffer.from(json(plan))
+  assert.equal(plan.packages.length, 21)
+  assert.ok(initialPlan(bytes))
+  assert.equal(readPlan(bytes).size, 21)
+  const apply = plan.packages.map(({ name, versions }) => ({ name, url: aggregateUrl, ...versions[0] }))
+  const rollback = plan.packages.map(({ name, from, versions: [v] }) =>
+    ({ name, url: from, tagVersion: v.version, commit: v.commit }))
+  for (const normal of [6, 12]) {
+    for (const group of [apply, rollback]) {
+      assert.equal(reviewLimit(group, normal, () => bytes), 21)
+      assert.equal(reviewLimit(group.slice(1), normal, () => bytes), normal)
+      assert.equal(reviewLimit([group[1], ...group.slice(1)], normal, () => bytes), normal)
+      assert.equal(reviewLimit(group, normal, () => Buffer.from(json(plan) + ' ')), normal)
+    }
+  }
+})
+
+test('only a complete, byte-exact initial import can accompany a new allowlist', async (t) => {
+  const f = await fixture(t)
+  const plan = initialMapping()
+  const stage = (count) => {
+    const lines = []
+    const plugins = plan.packages.map(({ name, from, versions: [{ version, commit }] }, i) => {
+      const url = i < count ? aggregateUrl : from
+      const source = i < count ? `${url} ${name}` : url
+      lines.push(source, `# pin: ${source} ${version} ${commit}`)
+      return listing(name, { version, source: { type: 'git', url, commit } })
+    })
+    f.stage(catalog(...plugins))
+    f.put('plugins.txt', lines.join('\n') + '\n')
+  }
+  stage(0)
+  const base = f.snapshot()
+  f.put('market-migrations.json', json(plan))
+  const withPlan = f.snapshot(base)
+  stage(7)
+  rejects(await f.validate(base, f.snapshot(base)), /complete initial/)
+  rejects(await f.validate(withPlan, f.snapshot(withPlan)), /1–6 releases/)
+  stage(21)
+  const moved = f.snapshot(base)
+  assert.ok((await f.publication(base, moved)).reason)
+  // No Topic is served. Reaching the remote check proves structural validation
+  // succeeded without ever fetching a real plugin in the unit test.
+  rejects(await f.validate(base, moved), /required GitHub Topic/)
+  f.put('market-migrations.json', json({ ...plan, packages: plan.packages.slice(1) }))
+  rejects(await f.validate(base, f.snapshot(base)), /separately/)
+  f.put('market-migrations.json', json(plan))
+  f.put('docs/index.json', json({ ...JSON.parse(f.read()), title: 'unrelated' }))
+  rejects(await f.validate(base, f.snapshot(base)), /only exact allowlisted/)
+  stage(21)
+  f.put('extra.txt', 'extra')
+  rejects(await f.validate(base, f.snapshot(base)), /data-only diff/)
 })
 
 test('a trusted package migration round-trips the catalog and independently verifies both tags', async (t) => {

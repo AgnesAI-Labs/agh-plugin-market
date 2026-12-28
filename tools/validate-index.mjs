@@ -5,7 +5,8 @@ import { resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { isDeepStrictEqual as equal } from 'node:util'
 import { aggregateUrl, packageName, parseSources, sourceKey, stableVersion as version } from './market-sources.mjs'
-import { dataPaths, migrationFiles, planPath, readPlan } from './market-migrations.mjs'
+import { dataPaths, initialCount, initialPlan, migrationFiles, planPath, readPlan } from './market-migrations.mjs'
+import { verifyInitialReleases } from './verify-initial-releases.mjs'
 import { providesChange } from './index-provides.mjs'
 import { canonicalRepository } from './public-submission.mjs'
 import {
@@ -192,28 +193,43 @@ export async function validateCatalog({ base, head, generatedOnly = false } = {}
     fail('Update both contribution tutorials together: docs/submit-plugin.md and docs/submit-plugin.zh-CN.md')
   }
   const previous = validateIndex(base)
+  const bootstrap = paths.includes(planPath) && paths.length > 1
   if (paths.includes(planPath)) {
-    if (paths.length !== 1 || generatedOnly) throw new Error('review the migration allowlist separately')
-    readPlan(readCatalogFile(planPath, head))
-    return current.entries.size
+    if (generatedOnly || (bootstrap && (git('ls-tree', base, '--', planPath).length ||
+        fileMode(head, planPath) !== '100644' || !initialPlan(readCatalogFile(planPath, head))))) {
+      fail('review the migration allowlist separately')
+    }
+    if (!bootstrap) {
+      readPlan(readCatalogFile(planPath, head))
+      return current.entries.size
+    }
   }
   const previousUrls = new Map(previous.plugins.map((row) => [row.name, row.repository.url]))
   const moved = current.plugins.filter(({ name, repository }) => previousUrls.has(name) &&
     canonicalRepository(previousUrls.get(name)) !== canonicalRepository(repository.url))
+  if (bootstrap && (moved.length !== initialCount || previousUrls.get(moved[0].name) === aggregateUrl)) {
+    fail('expected the complete initial source migration')
+  }
   if (moved.length) {
     if (generatedOnly) fail('Source migrations require manual review')
-    if (paths.some((path) => !dataPaths.includes(path) || fileMode(base, path) !== fileMode(head, path)) ||
-        !git('ls-tree', base, '--', planPath).length) {
+    const changes = bootstrap ? paths.filter((path) => path !== planPath) : paths
+    if (changes.some((path) => !dataPaths.includes(path) || fileMode(base, path) !== fileMode(head, path)) ||
+        (!bootstrap && !git('ls-tree', base, '--', planPath).length)) {
       fail('do not change the source repository without a separate trusted migration allowlist and a data-only diff')
     }
     const names = moved.map(({ name }) => name)
-    const { files, selected } = migrationFiles(previous, (path) => readCatalogFile(path, base), names,
+    const read = (path) => readCatalogFile(path, bootstrap && path === planPath ? head : base)
+    const { files, selected } = migrationFiles(previous, read, names,
       previousUrls.get(names[0]) === aggregateUrl)
     for (const [path, bytes] of files) {
       if (!bytes.equals(readCatalogFile(path, head))) fail(`${path}: expected only exact allowlisted source changes`)
     }
-    const readMetadata = readReleaseMetadata()
     for (const repo of new Set(selected.map(({ release }) => canonicalRepository(release.source.url)))) await validateTopic(repo)
+    if (selected.length === initialCount) {
+      verifyInitialReleases(selected)
+      return current.entries.size
+    }
+    const readMetadata = readReleaseMetadata()
     for (const { name, release } of selected) {
       verifyReleaseMetadata(name, release, await readMetadata(name, release), { newRelease: true })
     }

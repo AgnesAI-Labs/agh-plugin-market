@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto'
 import { isDeepStrictEqual as equal } from 'node:util'
 import { indexTokens } from './index-provides.mjs'
 import { canonicalRepository } from './public-submission.mjs'
@@ -9,6 +10,32 @@ export const planPath = 'market-migrations.json'
 export const dataPaths = ['plugins.txt', 'docs/index.json', ...Object.keys(readmeLocales)]
 export const json = (value) => JSON.stringify(value, null, 2) + '\n'
 export const pinsOf = (row) => row.versions.map(({ version, source }) => ({ version, commit: source.commit }))
+
+// Exact bytes of the initial reviewed plan (see factory-market.md). Neither
+// the candidate branch nor a future larger plan can raise the ordinary limit.
+export const initialCount = 21
+export function initialPlan(bytes) {
+  return createHash('sha256').update(bytes).digest('hex') ===
+    '1ec5d8276d21f2f730d77e63ea361cd3eb7aac827cf4c8076267ea829230fbb7'
+}
+
+// Report-only scanners must cover the same set on the way in and out.
+export function reviewLimit(candidates, normal, loadPlan) {
+  if (candidates?.length !== initialCount) return normal
+  try {
+    const bytes = loadPlan()
+    if (!initialPlan(bytes)) return normal
+    const mappings = readPlan(bytes)
+    for (const { name, url, version, tagVersion, commit } of candidates) {
+      const row = mappings.get(name)
+      if (!row || (url !== aggregateUrl && url !== row.from) ||
+          !equal(row.versions, [{ version: version ?? tagVersion, commit }])) return normal
+      mappings.delete(name)
+    }
+    if (!mappings.size) return initialCount
+  } catch { /* Missing or invalid plans never increase the review budget. */ }
+  return normal
+}
 
 export function readPlan(bytes) {
   const plan = JSON.parse(bytes)
@@ -55,7 +82,8 @@ function rewriteUrls({ index, text }, updated) {
 // Regenerate every allowed byte from trusted inputs. A migration cannot edit a
 // release, reorder listings, mix directions, or carry an unrelated submission.
 export function migrationFiles(previous, read, names, rollback) {
-  const mappings = readPlan(read(planPath))
+  const bytes = read(planPath)
+  const mappings = readPlan(bytes)
   const index = structuredClone(previous.index)
   const replacements = new Map()
   const selected = []
@@ -79,7 +107,9 @@ export function migrationFiles(previous, read, names, rollback) {
       selected.push({ name, release })
     }
   }
-  if (!selected.length || selected.length > 6) throw new Error('migrate 1–6 releases per review')
+  if (!selected.length || (selected.length > 6 && !(selected.length === initialCount && initialPlan(bytes)))) {
+    throw new Error('migrate 1–6 releases or the complete reviewed initial plan')
+  }
   const sources = previous.lines.map(({ raw, key, url, version, commit }) => {
     const replacement = replacements.get(key)
     if (!replacement) return raw

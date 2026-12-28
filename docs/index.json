@@ -974,7 +974,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.24.0",
@@ -987,7 +993,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.23.34",
@@ -1000,7 +1012,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.23.33",
@@ -2411,7 +2429,10 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["ui","service"]
+          "provides": [
+            "ui",
+            "service"
+          ]
         },
         {
           "version": "0.25.1",
@@ -2424,7 +2445,51 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["ui","service"]
+          "provides": [
+            "ui",
+            "service"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@agh-android/agh-android-bridge",
+      "title": {
+        "en": "@agh-android/agh-android-bridge",
+        "zh-cn": "@agh-android/agh-android-bridge"
+      },
+      "description": {
+        "en": "Shared native browser transport for the AGH Android mobile host: framed IPC to the application-private native socket plus native capability reporting.",
+        "zh-cn": "Shared native browser transport for the AGH Android mobile host: framed IPC to the application-private native socket plus native capability reporting."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.3.0",
+          "publishTimestamp": 1797594134,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "440253e7ed34709677350fa1976d3f346b0554fd"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
         }
       ]
     }

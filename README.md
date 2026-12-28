@@ -121,36 +121,36 @@ Do not add or change `engines.agh` in a type-maintenance PR. Missing or invalid 
 | [BugX Autonomous Code Review](https://github.com/Bencibr/agh-plugin-bugx) | `@bencibr/bugx` | `0.1.4` |
 | [ClipNote](https://github.com/gulimaoxkxin/clipnote-browser-extension) | `@gulimaoxkxin/clipnote` | `1.1.5` |
 | [AGH Post&#45;training](https://github.com/AgnesAI-Labs/agh-app-posttrain) | `@agh/posttrain-plugin` | `0.24.1` |
-| [&#64;tencentcloud&#47;tmeet](https://github.com/AgnesAI-Labs/tmeet) | `@tencentcloud/tmeet` | `1.1.5` |
-| [&#64;mnemon&#45;dev&#47;agh&#45;mnemon](https://github.com/AgnesAI-Labs/agh-mnemon) | `@mnemon-dev/agh-mnemon` | `0.1.0` |
-| [&#64;anysearch&#47;anysearch&#45;dsh](https://github.com/AgnesAI-Labs/anysearch-dsh) | `@anysearch/anysearch-dsh` | `0.2.0` |
-| [&#64;open&#45;pets&#47;agent&#45;events](https://github.com/AgnesAI-Labs/agent-events) | `@open-pets/agent-events` | `5.0.0` |
-| [bloomtutor&#45;dsh](https://github.com/AgnesAI-Labs/bloomtutor-dsh) | `bloomtutor-dsh` | `0.1.0` |
-| [huashu&#45;excel](https://github.com/AgnesAI-Labs/huashu-excel) | `huashu-excel` | `1.1.0` |
-| [de&#45;anthropocentric&#45;research&#45;engine](https://github.com/AgnesAI-Labs/de-anthropocentric-research-engine) | `de-anthropocentric-research-engine` | `4.0.1` |
+| [&#64;tencentcloud&#47;tmeet](https://github.com/AgnesAI-Labs/agh-plugins) | `@tencentcloud/tmeet` | `1.1.5` |
+| [&#64;mnemon&#45;dev&#47;agh&#45;mnemon](https://github.com/AgnesAI-Labs/agh-plugins) | `@mnemon-dev/agh-mnemon` | `0.1.0` |
+| [&#64;anysearch&#47;anysearch&#45;dsh](https://github.com/AgnesAI-Labs/agh-plugins) | `@anysearch/anysearch-dsh` | `0.2.0` |
+| [&#64;open&#45;pets&#47;agent&#45;events](https://github.com/AgnesAI-Labs/agh-plugins) | `@open-pets/agent-events` | `5.0.0` |
+| [bloomtutor&#45;dsh](https://github.com/AgnesAI-Labs/agh-plugins) | `bloomtutor-dsh` | `0.1.0` |
+| [huashu&#45;excel](https://github.com/AgnesAI-Labs/agh-plugins) | `huashu-excel` | `1.1.0` |
+| [de&#45;anthropocentric&#45;research&#45;engine](https://github.com/AgnesAI-Labs/agh-plugins) | `de-anthropocentric-research-engine` | `4.0.1` |
 | [Agnes Desktop Pet](https://github.com/wblxr408/agh-desktop-pet) | `@wblxr408/desktop-pet` | `0.1.3` |
 | [&#64;leozhang325&#47;ddtcorex&#45;maestro&#45;skills](https://github.com/leozhang325/agh-ddtcorex-maestro-skills) | `@leozhang325/ddtcorex-maestro-skills` | `5.2.0` |
 | [&#64;yuhe520521&#47;connect&#45;workbuddy](https://github.com/yuhe520521/agh-connect-workbuddy) | `@yuhe520521/connect-workbuddy` | `1.0.0` |
 | [WeCom channel](https://github.com/yuzigewmy/agh-plugin-wecom) | `@yuzigewmy/channel-wecom` | `0.1.2` |
-| [&#64;titanwings&#47;distilly](https://github.com/AgnesAI-Labs/distilly) | `@titanwings/distilly` | `1.0.0` |
-| [&#64;wxg&#45;prc&#45;cpg&#47;browser&#45;skill&#45;agh&#45;plugin](https://github.com/AgnesAI-Labs/browser-skill-agh-plugin) | `@wxg-prc-cpg/browser-skill-agh-plugin` | `0.7.0` |
-| [&#64;aerovato&#47;operator&#45;claude&#45;code](https://github.com/AgnesAI-Labs/operator-claude-code) | `@aerovato/operator-claude-code` | `0.4.0` |
-| [&#64;lencx&#47;minke&#45;harness&#45;overlay](https://github.com/AgnesAI-Labs/minke-harness-overlay) | `@lencx/minke-harness-overlay` | `0.11.0` |
-| [aegis](https://github.com/AgnesAI-Labs/aegis) | `aegis` | `2.17.0` |
+| [&#64;titanwings&#47;distilly](https://github.com/AgnesAI-Labs/agh-plugins) | `@titanwings/distilly` | `1.0.0` |
+| [&#64;wxg&#45;prc&#45;cpg&#47;browser&#45;skill&#45;agh&#45;plugin](https://github.com/AgnesAI-Labs/agh-plugins) | `@wxg-prc-cpg/browser-skill-agh-plugin` | `0.7.0` |
+| [&#64;aerovato&#47;operator&#45;claude&#45;code](https://github.com/AgnesAI-Labs/agh-plugins) | `@aerovato/operator-claude-code` | `0.4.0` |
+| [&#64;lencx&#47;minke&#45;harness&#45;overlay](https://github.com/AgnesAI-Labs/agh-plugins) | `@lencx/minke-harness-overlay` | `0.11.0` |
+| [aegis](https://github.com/AgnesAI-Labs/agh-plugins) | `aegis` | `2.17.0` |
 | [WeKnora Knowledge Base](https://github.com/Onetaway/agh-weknora) | `@wxg-prc-cpg/agh-weknora` | `0.1.1` |
 | [Next AI Draw&#46;io](https://github.com/Onetaway/agh-mcp-server) | `@next-ai-drawio/agh-mcp-server` | `0.4.16` |
 | [AgentMemory](https://github.com/Onetaway/agh) | `@agentmemory/agh` | `0.9.38` |
 | [Eval Agent Workbench](https://github.com/wufangyong12138/agh-eval-plugin) | `@wufangyong12138/eval-workbench` | `1.3.6` |
 | [AGH CI&#47;CD](https://github.com/zhiFangCloud/agh-cicd-plugin) | `@zhifangcloud/agh-cicd-plugin` | `1.0.33` |
-| [tydora](https://github.com/AgnesAI-Labs/tydora) | `tydora` | `0.3.7` |
-| [&#64;agh&#45;plugin&#45;hub&#47;registry](https://github.com/AgnesAI-Labs/registry) | `@agh-plugin-hub/registry` | `0.5.0` |
-| [agh&#45;startup&#45;secret](https://github.com/AgnesAI-Labs/agh-startup-secret) | `agh-startup-secret` | `1.5.2` |
-| [agh&#45;prompt&#45;coach](https://github.com/AgnesAI-Labs/agh-prompt-coach) | `agh-prompt-coach` | `0.4.29` |
-| [agh&#45;find&#45;plugin](https://github.com/AgnesAI-Labs/agh-find-plugin) | `agh-find-plugin` | `0.4.0` |
-| [agh&#45;xdpool](https://github.com/AgnesAI-Labs/agh-xdpool) | `agh-xdpool` | `3.5.8` |
-| [&#64;aerovato&#47;operator&#45;codex](https://github.com/AgnesAI-Labs/operator-codex) | `@aerovato/operator-codex` | `0.6.1` |
-| [&#64;omagents&#47;omagents&#45;codex](https://github.com/AgnesAI-Labs/omagents-codex) | `@omagents/omagents-codex` | `0.25.1` |
-| [awesome&#45;gaussian&#45;skills](https://github.com/AgnesAI-Labs/awesome-gaussian-skills) | `awesome-gaussian-skills` | `0.9.12` |
+| [tydora](https://github.com/AgnesAI-Labs/agh-plugins) | `tydora` | `0.3.7` |
+| [&#64;agh&#45;plugin&#45;hub&#47;registry](https://github.com/AgnesAI-Labs/agh-plugins) | `@agh-plugin-hub/registry` | `0.5.0` |
+| [agh&#45;startup&#45;secret](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-startup-secret` | `1.5.2` |
+| [agh&#45;prompt&#45;coach](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-prompt-coach` | `0.4.29` |
+| [agh&#45;find&#45;plugin](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-find-plugin` | `0.4.0` |
+| [agh&#45;xdpool](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-xdpool` | `3.5.8` |
+| [&#64;aerovato&#47;operator&#45;codex](https://github.com/AgnesAI-Labs/agh-plugins) | `@aerovato/operator-codex` | `0.6.1` |
+| [&#64;omagents&#47;omagents&#45;codex](https://github.com/AgnesAI-Labs/agh-plugins) | `@omagents/omagents-codex` | `0.25.1` |
+| [awesome&#45;gaussian&#45;skills](https://github.com/AgnesAI-Labs/agh-plugins) | `awesome-gaussian-skills` | `0.9.12` |
 | [Skypilot](https://github.com/yuzigewmy/skypilot) | `@yuzigewmy/skypilot` | `0.1.2` |
 | [AGH PAA · Inference Optimization](https://github.com/AgnesAI-Labs/agh-paa-plugin) | `@agh/paa-plugin` | `0.25.1` |
 

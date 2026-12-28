@@ -1034,9 +1034,9 @@
         "zh-cn": "腾讯会议 CLI 接入：把 tmeet 的会议、录制、报告、会中控制与事件命令按只读/写入两档注册为 AGH 工具，并随包分发上游场景手册与命令参考技能。"
       },
       "author": "AgnesAI-Labs",
-      "homepage": "https://github.com/AgnesAI-Labs/tmeet",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
       "repository": {
-        "url": "https://github.com/AgnesAI-Labs/tmeet"
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
       },
       "metadata": {
         "keywords": [
@@ -1056,7 +1056,7 @@
           "publishTimestamp": 1797910651,
           "source": {
             "type": "git",
-            "url": "https://github.com/AgnesAI-Labs/tmeet",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "216d826f81ae81e3a5897c27992e1a49b547b230"
           },
           "engines": {
@@ -1080,9 +1080,9 @@
         "zh-cn": "Mnemon 跨会话持久记忆插件（AGH 版）：把记忆引擎的 remember / link / recall 协议接入 AGH，提供状态检查、记忆写入、意图感知检索与关系建边；未安装 CLI 时自动使用插件内置的本地记忆引擎。"
       },
       "author": "AgnesAI-Labs",
-      "homepage": "https://github.com/AgnesAI-Labs/agh-mnemon",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
       "repository": {
-        "url": "https://github.com/AgnesAI-Labs/agh-mnemon"
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
       },
       "metadata": {
         "keywords": [
@@ -1102,7 +1102,7 @@
           "publishTimestamp": 1797645503,
           "source": {
             "type": "git",
-            "url": "https://github.com/AgnesAI-Labs/agh-mnemon",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "0c46c9bc1424569595e7dde0e77b121b70c03a3f"
           },
           "engines": {
@@ -1126,9 +1126,9 @@
         "zh-cn": "AnySearch web search, vertical search, batch search, and cleaned URL extraction as AGH read-only tools"
       },
       "author": "AgnesAI-Labs",
-      "homepage": "https://github.com/AgnesAI-Labs/anysearch-dsh",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
       "repository": {
-        "url": "https://github.com/AgnesAI-Labs/anysearch-dsh"
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
       },
       "metadata": {
         "keywords": [
@@ -1147,7 +1147,7 @@
           "publishTimestamp": 1797651587,
           "source": {
             "type": "git",
-            "url": "https://github.com/AgnesAI-Labs/anysearch-dsh",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "8c8e255cf9261637d0d30087326129d5ee89c4ab"
           },
           "engines": {
@@ -1170,9 +1170,9 @@
         "zh-cn": "Agent 口播文案插件：五个类别的短句池（思考中/成功/失败/需授权/需提问）、可复现的随机选取，以及单行、1-140 字符、无代码/URL/路径/密钥的安全校验。"
       },
       "author": "AgnesAI-Labs",
-      "homepage": "https://github.com/AgnesAI-Labs/agent-events",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
       "repository": {
-        "url": "https://github.com/AgnesAI-Labs/agent-events"
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
       },
       "metadata": {
         "keywords": [
@@ -1192,7 +1192,7 @@
           "publishTimestamp": 1797586000,
           "source": {
             "type": "git",
-            "url": "https://github.com/AgnesAI-Labs/agent-events",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "d7dcbf7f9ace74fdfc86508d8daf06217f528cd1"
           },
           "engines": {
@@ -1216,9 +1216,9 @@
         "zh-cn": "BloomTutor for AGH: a one-on-one AI tutor that writes a syllabus, teaches one adaptive lesson at a time, and shapes the next lesson from your notes and feedback, plus six learning-method skills."
       },
       "author": "AgnesAI-Labs",
-      "homepage": "https://github.com/AgnesAI-Labs/bloomtutor-dsh",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
       "repository": {
-        "url": "https://github.com/AgnesAI-Labs/bloomtutor-dsh"
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
       },
       "metadata": {
         "keywords": [
@@ -1239,7 +1239,7 @@
           "publishTimestamp": 1797773508,
           "source": {
             "type": "git",
-            "url": "https://github.com/AgnesAI-Labs/bloomtutor-dsh",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "a919c2ee78992481cbb4fdf3206db946a4a3ee2f"
           },
           "engines": {
@@ -1262,9 +1262,9 @@
         "zh-cn": "花叔数据分析大师：体检脏表、清洗、定口径、算指标、对账、出报告，让算出来的数字经得起追问。"
       },
       "author": "AgnesAI-Labs",
-      "homepage": "https://github.com/AgnesAI-Labs/huashu-excel",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
       "repository": {
-        "url": "https://github.com/AgnesAI-Labs/huashu-excel"
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
       },
       "metadata": {
         "keywords": [
@@ -1283,7 +1283,7 @@
           "publishTimestamp": 1797730930,
           "source": {
             "type": "git",
-            "url": "https://github.com/AgnesAI-Labs/huashu-excel",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "63fce9fb0c14cb92e270367d1fd8c20d10b4c241"
           },
           "engines": {
@@ -1306,9 +1306,9 @@
         "zh-cn": "De-anthropocentric Research Engine v4 — a 271-node research skill graph for AGH, covering research tactics, auditing, hypothesis generation, and evidence protocols."
       },
       "author": "AgnesAI-Labs",
-      "homepage": "https://github.com/AgnesAI-Labs/de-anthropocentric-research-engine",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
       "repository": {
-        "url": "https://github.com/AgnesAI-Labs/de-anthropocentric-research-engine"
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
       },
       "metadata": {
         "keywords": [
@@ -1328,7 +1328,7 @@
           "publishTimestamp": 1797709259,
           "source": {
             "type": "git",
-            "url": "https://github.com/AgnesAI-Labs/de-anthropocentric-research-engine",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "db7c234e3fbff27796a29c2a37976013a6f4048a"
           },
           "engines": {
@@ -1466,9 +1466,9 @@
         "zh-cn": "Distill source material into reusable Person Profiles for AI agents."
       },
       "author": "AgnesAI-Labs",
-      "homepage": "https://github.com/AgnesAI-Labs/distilly",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
       "repository": {
-        "url": "https://github.com/AgnesAI-Labs/distilly"
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
       },
       "metadata": {
         "keywords": [
@@ -1488,7 +1488,7 @@
           "publishTimestamp": 1797513167,
           "source": {
             "type": "git",
-            "url": "https://github.com/AgnesAI-Labs/distilly",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "3682f670af20e44f935c7494b0692d244a34e564"
           },
           "engines": {
@@ -1511,9 +1511,9 @@
         "zh-cn": "BrowserSkill for Agnes Harness: registers the browser-skill agent skill and guides on-demand bsk CLI plus browser extension setup."
       },
       "author": "AgnesAI-Labs",
-      "homepage": "https://github.com/AgnesAI-Labs/browser-skill-agh-plugin",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
       "repository": {
-        "url": "https://github.com/AgnesAI-Labs/browser-skill-agh-plugin"
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
       },
       "metadata": {
         "keywords": [
@@ -1530,7 +1530,7 @@
           "publishTimestamp": 1797516296,
           "source": {
             "type": "git",
-            "url": "https://github.com/AgnesAI-Labs/browser-skill-agh-plugin",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "9d0a28f2db438509d3faaae3e1e539ab8f7ed674"
           },
           "engines": {
@@ -1553,9 +1553,9 @@
         "zh-cn": "Operator Memory for AGH: durable project and user memory rendered from operator-helper for agent-driven development."
       },
       "author": "AgnesAI-Labs",
-      "homepage": "https://github.com/AgnesAI-Labs/operator-claude-code",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
       "repository": {
-        "url": "https://github.com/AgnesAI-Labs/operator-claude-code"
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
       },
       "metadata": {
         "keywords": [
@@ -1573,7 +1573,7 @@
           "publishTimestamp": 1797711364,
           "source": {
             "type": "git",
-            "url": "https://github.com/AgnesAI-Labs/operator-claude-code",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "7d25d54b6b9ad3c3a121522556452ecb1c36b436"
           },
           "engines": {
@@ -1597,9 +1597,9 @@
         "zh-cn": "免凭据 RSS 搜索能力：把 Minke 桌面覆盖层的 minke_web_search 工具转换为 AGH 社区插件，附端点校验工具与使用技能。"
       },
       "author": "AgnesAI-Labs",
-      "homepage": "https://github.com/AgnesAI-Labs/minke-harness-overlay",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
       "repository": {
-        "url": "https://github.com/AgnesAI-Labs/minke-harness-overlay"
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
       },
       "metadata": {
         "keywords": [
@@ -1619,7 +1619,7 @@
           "publishTimestamp": 1797650771,
           "source": {
             "type": "git",
-            "url": "https://github.com/AgnesAI-Labs/minke-harness-overlay",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "8127033025baa115ddd990e6541b176316de0f27"
           },
           "engines": {
@@ -1643,9 +1643,9 @@
         "zh-cn": "Aegis method pack: disciplined engineering skills (planning, debugging, review, verification) that make AI coding agents trustworthy."
       },
       "author": "AgnesAI-Labs",
-      "homepage": "https://github.com/AgnesAI-Labs/aegis",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
       "repository": {
-        "url": "https://github.com/AgnesAI-Labs/aegis"
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
       },
       "metadata": {
         "keywords": [
@@ -1663,7 +1663,7 @@
           "publishTimestamp": 1797585175,
           "source": {
             "type": "git",
-            "url": "https://github.com/AgnesAI-Labs/aegis",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "6999027d659cdc62697fe82bcc851184b698654c"
           },
           "engines": {
@@ -1923,9 +1923,9 @@
         "zh-cn": "Tydora Markdown vault tools for AGH: notebook overview, note listing and reading, full-text search, and atomic create / replace / write / trash operations on plain Markdown files."
       },
       "author": "AgnesAI-Labs",
-      "homepage": "https://github.com/AgnesAI-Labs/tydora",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
       "repository": {
-        "url": "https://github.com/AgnesAI-Labs/tydora"
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
       },
       "metadata": {
         "keywords": [
@@ -1946,7 +1946,7 @@
           "publishTimestamp": 1797961403,
           "source": {
             "type": "git",
-            "url": "https://github.com/AgnesAI-Labs/tydora",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "d098372e8a643b1a4beab7b71390c6cd56f30aa8"
           },
           "engines": {
@@ -1970,9 +1970,9 @@
         "zh-cn": "Deterministic plugin version resolution and profile bundle planning for AGH agents: semver selectors, dist-tags, yanked exclusion, bundle ordering and entry id conflict checks."
       },
       "author": "AgnesAI-Labs",
-      "homepage": "https://github.com/AgnesAI-Labs/registry",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
       "repository": {
-        "url": "https://github.com/AgnesAI-Labs/registry"
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
       },
       "metadata": {
         "keywords": [
@@ -1991,7 +1991,7 @@
           "publishTimestamp": 1797967682,
           "source": {
             "type": "git",
-            "url": "https://github.com/AgnesAI-Labs/registry",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "0793cb3b2e00c7b50b9b1e8a5265af675ca516e6"
           },
           "engines": {
@@ -2015,9 +2015,9 @@
         "zh-cn": "长征机主题启动序列：黑幕徽章 → 五步访问授权（可选身份密码闸）→ 色散故障揭幕。AGH 侧提供配置持久化、序列时间轴渲染、访问闸校验、设置与重置工具，以及一份启动序列 Skill。"
       },
       "author": "AgnesAI-Labs",
-      "homepage": "https://github.com/AgnesAI-Labs/agh-startup-secret",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
       "repository": {
-        "url": "https://github.com/AgnesAI-Labs/agh-startup-secret"
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
       },
       "metadata": {
         "keywords": [
@@ -2036,7 +2036,7 @@
           "publishTimestamp": 1797986358,
           "source": {
             "type": "git",
-            "url": "https://github.com/AgnesAI-Labs/agh-startup-secret",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "3a8f3a8eb0d68b3983ed2b4fb049b1d8e672a62f"
           },
           "engines": {
@@ -2061,9 +2061,9 @@
         "zh-cn": "Prompt Coach — prompt method library, deterministic draft analysis, source-preserving rewrite checks and a revision-guarded personal snippet library."
       },
       "author": "AgnesAI-Labs",
-      "homepage": "https://github.com/AgnesAI-Labs/agh-prompt-coach",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
       "repository": {
-        "url": "https://github.com/AgnesAI-Labs/agh-prompt-coach"
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
       },
       "metadata": {
         "keywords": [
@@ -2082,7 +2082,7 @@
           "publishTimestamp": 1797960691,
           "source": {
             "type": "git",
-            "url": "https://github.com/AgnesAI-Labs/agh-prompt-coach",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "74fe4deed0001c72baffc60a10c402732f903c49"
           },
           "engines": {
@@ -2106,9 +2106,9 @@
         "zh-cn": "Find community agent-harness plugins from inside the agent: live GitHub plugin-topic search ranked by stars, with a curated-list fallback and ready-to-run install commands."
       },
       "author": "AgnesAI-Labs",
-      "homepage": "https://github.com/AgnesAI-Labs/agh-find-plugin",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
       "repository": {
-        "url": "https://github.com/AgnesAI-Labs/agh-find-plugin"
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
       },
       "metadata": {
         "keywords": [
@@ -2128,7 +2128,7 @@
           "publishTimestamp": 1797963265,
           "source": {
             "type": "git",
-            "url": "https://github.com/AgnesAI-Labs/agh-find-plugin",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "b5ea299afc587886d7581d256cfe58fa98d31247"
           },
           "engines": {
@@ -2151,9 +2151,9 @@
         "zh-cn": "XD 模型池（AGH 版）：把 77 家上游厂商各注册成一条 AGH 模型线路（模型选择器可直接选 <vendor>/<model>），并提供厂商注册表/复合标识解析/跨厂商替代线路/五种账号调度/失败转移计划/凭据失败判定/设备级风控退避/网关清单/看板快照工具与一份路由技能。"
       },
       "author": "AgnesAI-Labs",
-      "homepage": "https://github.com/AgnesAI-Labs/agh-xdpool",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
       "repository": {
-        "url": "https://github.com/AgnesAI-Labs/agh-xdpool"
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
       },
       "metadata": {
         "keywords": [
@@ -2168,7 +2168,7 @@
           "publishTimestamp": 1797973439,
           "source": {
             "type": "git",
-            "url": "https://github.com/AgnesAI-Labs/agh-xdpool",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "403e3f71248c3fb445916c4904397e6639bf5482"
           },
           "engines": {
@@ -2193,9 +2193,9 @@
         "zh-cn": "Operator Memory adapter for AGH: injects the Operator preamble as a context section and bundles the user/project setup skills."
       },
       "author": "AgnesAI-Labs",
-      "homepage": "https://github.com/AgnesAI-Labs/operator-codex",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
       "repository": {
-        "url": "https://github.com/AgnesAI-Labs/operator-codex"
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
       },
       "metadata": {
         "keywords": [
@@ -2215,7 +2215,7 @@
           "publishTimestamp": 1797975122,
           "source": {
             "type": "git",
-            "url": "https://github.com/AgnesAI-Labs/operator-codex",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "046030d14cb2d721a4885a3eac5f17943b2443cc"
           },
           "engines": {
@@ -2239,9 +2239,9 @@
         "zh-cn": "OmAgents catalog for AGH: the 31 bundled skills (16 OmAgents + 15 Superpowers) registered as AGH skills, the shared MCP catalog, and the deep-research CLI as a tool."
       },
       "author": "AgnesAI-Labs",
-      "homepage": "https://github.com/AgnesAI-Labs/omagents-codex",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
       "repository": {
-        "url": "https://github.com/AgnesAI-Labs/omagents-codex"
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
       },
       "metadata": {
         "keywords": [
@@ -2261,7 +2261,7 @@
           "publishTimestamp": 1797992115,
           "source": {
             "type": "git",
-            "url": "https://github.com/AgnesAI-Labs/omagents-codex",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "fe3cdcdb1ee1ba0ed667c0f903e3fced829344a2"
           },
           "engines": {
@@ -2284,9 +2284,9 @@
         "zh-cn": "3D Gaussian Splatting research skill library for AGH: 18 playbooks covering method comparison, paper reading and writing, experiment planning, training debugging, code review, compression and deployment, CAD/mesh/NeRF migration, patent drafting, spatial reasoning, and multi-agent design."
       },
       "author": "AgnesAI-Labs",
-      "homepage": "https://github.com/AgnesAI-Labs/awesome-gaussian-skills",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
       "repository": {
-        "url": "https://github.com/AgnesAI-Labs/awesome-gaussian-skills"
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
       },
       "metadata": {
         "keywords": [
@@ -2308,7 +2308,7 @@
           "publishTimestamp": 1797961803,
           "source": {
             "type": "git",
-            "url": "https://github.com/AgnesAI-Labs/awesome-gaussian-skills",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "2b9c2288e1f21a78dec944d55e31c17b914b349a"
           },
           "engines": {

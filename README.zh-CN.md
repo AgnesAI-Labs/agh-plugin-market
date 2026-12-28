@@ -153,5 +153,6 @@
 | [awesome&#45;gaussian&#45;skills](https://github.com/AgnesAI-Labs/agh-plugins) | `awesome-gaussian-skills` | `0.9.12` |
 | [Skypilot](https://github.com/yuzigewmy/skypilot) | `@yuzigewmy/skypilot` | `0.1.2` |
 | [AGH 推理优化](https://github.com/AgnesAI-Labs/agh-paa-plugin) | `@agh/paa-plugin` | `0.25.1` |
+| [agh&#45;coding&#45;tools&#45;mcp](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-coding-tools-mcp` | `0.1.0` |
 
 <!-- market-catalog:end -->

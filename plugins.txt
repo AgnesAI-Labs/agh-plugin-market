@@ -95,3 +95,5 @@ https://github.com/yuzigewmy/skypilot
 https://github.com/AgnesAI-Labs/agh-paa-plugin
 # pin: https://github.com/AgnesAI-Labs/agh-paa-plugin 0.25.1 13025b0dc7e43bbadbd0f84a9eb4fc18680d733e
 # pin: https://github.com/yuzigewmy/skypilot 0.1.2 cd47e496bd7bf078c9e4170cd0bf27ce5210a01a
+https://github.com/AgnesAI-Labs/agh-plugins agh-coding-tools-mcp
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-coding-tools-mcp 0.1.0 4360b57a54566a6d3de754202e617df3a7f79021

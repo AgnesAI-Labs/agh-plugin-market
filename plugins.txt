@@ -95,3 +95,5 @@ https://github.com/yuzigewmy/skypilot
 https://github.com/AgnesAI-Labs/agh-paa-plugin
 # pin: https://github.com/AgnesAI-Labs/agh-paa-plugin 0.25.1 13025b0dc7e43bbadbd0f84a9eb4fc18680d733e
 # pin: https://github.com/yuzigewmy/skypilot 0.1.2 cd47e496bd7bf078c9e4170cd0bf27ce5210a01a
+https://github.com/AgnesAI-Labs/agh-plugins @michengai/agh-skills-manager
+# pin: https://github.com/AgnesAI-Labs/agh-plugins @michengai/agh-skills-manager 1.5.19 6eb262e472ef9b30210b8a8113aaf0d00889ea4b

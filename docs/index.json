@@ -974,7 +974,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.24.0",
@@ -987,7 +993,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.23.34",
@@ -1000,7 +1012,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.23.33",
@@ -2411,7 +2429,10 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["ui","service"]
+          "provides": [
+            "ui",
+            "service"
+          ]
         },
         {
           "version": "0.25.1",
@@ -2424,7 +2445,51 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["ui","service"]
+          "provides": [
+            "ui",
+            "service"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-plugin-wallpaper-engine-parallax",
+      "title": {
+        "en": "agh-plugin-wallpaper-engine-parallax",
+        "zh-cn": "agh-plugin-wallpaper-engine-parallax"
+      },
+      "description": {
+        "en": "3D parallax offsets for wallpaper layers, the mascot, native UI regions and plugin-registered element groups: cursor-driven depth in percent of the screen diagonal.",
+        "zh-cn": "3D parallax offsets for wallpaper layers, the mascot, native UI regions and plugin-registered element groups: cursor-driven depth in percent of the screen diagonal."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.5.6",
+          "publishTimestamp": 1798491201,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "eb6a423bae3128c3b8f01d16d76c6b3c9d67897e"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "ui"
+          ]
         }
       ]
     }

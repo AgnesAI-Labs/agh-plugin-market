@@ -149,7 +149,7 @@
 | [agh&#45;find&#45;plugin](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-find-plugin` | `0.4.0` |
 | [agh&#45;xdpool](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-xdpool` | `3.5.8` |
 | [&#64;aerovato&#47;operator&#45;codex](https://github.com/AgnesAI-Labs/agh-plugins) | `@aerovato/operator-codex` | `0.6.1` |
-| [&#64;omagents&#47;omagents&#45;codex](https://github.com/AgnesAI-Labs/agh-plugins) | `@omagents/omagents-codex` | `0.25.1` |
+| [&#64;omagents&#47;omagents&#45;codex](https://github.com/AgnesAI-Labs/agh-plugins) | `@omagents/omagents-codex` | `0.25.4` |
 | [awesome&#45;gaussian&#45;skills](https://github.com/AgnesAI-Labs/agh-plugins) | `awesome-gaussian-skills` | `0.9.12` |
 | [Skypilot](https://github.com/yuzigewmy/skypilot) | `@yuzigewmy/skypilot` | `0.1.2` |
 | [AGH 推理优化](https://github.com/AgnesAI-Labs/agh-paa-plugin) | `@agh/paa-plugin` | `0.25.1` |

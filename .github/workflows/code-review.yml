@@ -9,6 +9,7 @@ on:
     paths:
       - '.github/workflows/code-review.yml'
       - '.github/actions/install-gitleaks/action.yml'
+      - 'tools/market-sources.mjs'
       - 'tools/review-code.mjs'
       - 'tools/code-review-rules*.yml'
       - 'tools/code-review-rules.test.*'

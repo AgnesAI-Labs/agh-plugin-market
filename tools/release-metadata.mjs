@@ -1,6 +1,7 @@
 import { isUtf8 } from 'node:buffer'
 import { createHash } from 'node:crypto'
 import { isDeepStrictEqual } from 'node:util'
+import { aggregateRepo, releaseTag } from './market-sources.mjs'
 import { canonicalRepository } from './public-submission.mjs'
 
 export const fullSha = /^[0-9a-f]{40}$/
@@ -96,8 +97,7 @@ async function gitObject(repo, kind, sha, signal) {
   return value
 }
 
-async function tagMatches(repo, version, sha, signal) {
-  const tag = `tags/v${encodeURIComponent(version)}`
+async function tagMatches(repo, tag, sha, signal) {
   const ref = await githubJson(repo, `git/ref/${tag}`, `refs/${tag}`, signal, true)
   if (ref === undefined) return false
   if (ref?.ref !== `refs/${tag}`) throw new Error(`GitHub did not return refs/${tag}`)
@@ -111,9 +111,10 @@ async function tagMatches(repo, version, sha, signal) {
   }
 }
 
-async function verifyRepositoryPin(repo, version, sha, historical, signal) {
-  if (await tagMatches(repo, version, sha, signal)) return
-  if (!historical) throw new Error(`refs/tags/v${version} in the listed repository does not resolve to the pinned commit`)
+async function verifyRepositoryPin(repo, name, version, sha, historical, signal) {
+  const tag = `tags/${releaseTag(repo, name, version)}`
+  if (await tagMatches(repo, tag, sha, signal)) return
+  if (!historical || repo === aggregateRepo) throw new Error(`refs/${tag} in the listed repository does not resolve to the pinned commit`)
 
   // Omitting the `sha` filter starts the list at the repository's default branch HEAD.
   const commits = await githubJson(repo, 'commits?per_page=1', 'default HEAD', signal)
@@ -178,7 +179,7 @@ export function readReleaseMetadata({ historical = false } = {}) {
     const key = `${repo}#${sha}`
     try {
       const signal = AbortSignal.timeout(15_000)
-      await verifyRepositoryPin(repo, version, sha, historical, signal)
+      await verifyRepositoryPin(repo, name, version, sha, historical, signal)
       if (!manifests.has(key)) manifests.set(key, pinnedManifest(repo, sha, signal))
       const { pkg, publishTimestamp } = await manifests.get(key)
       return { provides: manifestProvides(pkg, { name, version }), publishTimestamp, aghRange: pkg.engines?.agh }

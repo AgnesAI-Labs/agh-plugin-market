@@ -5,10 +5,14 @@ export function withoutProvides(release) {
   return rest
 }
 
+export function indexTokens(text) {
+  return text.matchAll(/"(?:[^"\\]|\\[\s\S])*"|[{}\[\],:]|[^\s{}\[\],:"]+/g)
+}
+
 // The input has already passed JSON.parse. Look only at the root plugins array,
 // each row's versions array, and the fields immediately inside a release object.
 function releaseLocations(text) {
-  const tokens = text.matchAll(/"(?:[^"\\]|\\[\s\S])*"|[{}\[\],:]|[^\s{}\[\],:"]+/g)
+  const tokens = indexTokens(text)
   let token = tokens.next().value
   const take = () => {
     const current = token

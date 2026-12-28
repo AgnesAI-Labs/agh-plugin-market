@@ -1,5 +1,6 @@
 import { readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
+import { aggregateUrl, aggregateRepo, releaseTag } from './market-sources.mjs'
 import { catalogRows, safeUnicode } from './catalog-rows.mjs'
 
 const locales = [
@@ -96,6 +97,8 @@ function build(site) {
   for (const [i, locale] of locales.entries()) {
     const rows = catalogRows(plugins, locale.key).map((entry) => ({
       ...entry,
+      url: entry.url === aggregateUrl
+        ? `${aggregateUrl}/tree/${releaseTag(aggregateRepo, entry.name, entry.version)}` : entry.url,
       name: escapeMarkup(entry.name),
       title: escapeMarkup(entry.title),
     }))

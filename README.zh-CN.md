@@ -2,9 +2,9 @@
 
 [English](README.md) | 中文
 
-[Agnes Harness](https://github.com/AgnesAI-Labs/agnes-harness)（AGH）的官方插件市场索引。AGH 不做中心化商店：每个插件都放在自己的 GitHub 仓库里，社区发布的插件也可以收录。
+[Agnes Harness](https://github.com/AgnesAI-Labs/agnes-harness)（AGH）的官方插件市场索引。社区投稿使用独立 GitHub 仓库。只有受控的[工厂总仓](tools/factory-market.md)允许多个包共用一个仓库。
 
-- `plugins.txt`：来源列表，一行一个 Git 仓库。
+- `plugins.txt`：一行一个来源，总仓行同时写完整包名。
 - `docs/index.json`：对外发布的索引，经 GitHub Pages 提供，AGH 的「插件 → 市场」读取它。
 
 ## 格式
@@ -18,7 +18,7 @@
 
 新收录的插件和新增版本必须从固定提交的根 `package.json` 复制 `agnes.provides` 到索引的 `provides`，并原样复制 `engines.agh`。保留的旧版本即使没有 `engines.agh`，也保持不变。没有 `provides` 的历史版本保持未分类。`publishTimestamp` 记录 Git 提交者时间（`%ct`），单位为秒，不是发版或上架时间。
 
-投稿时运行 `node tools/project-provides.mjs --write PACKAGE@VERSION`，该命令只生成 `provides`。`node tools/build-index.mjs <放各仓库克隆的目录>` 仍可从本地克隆重建索引，每个仓库取一个发版 tag。不要用重建命令投稿或补录历史类型。
+投稿时运行 `node tools/project-provides.mjs --write PACKAGE@VERSION`，该命令只生成 `provides`。`node tools/build-index.mjs <放各仓库克隆的目录>` 仍可从本地克隆重建索引，普通仓每仓取一个发版 tag，总仓按包读取明确固定的版本。不要用重建命令投稿或补录历史类型。
 
 ## 上架你的插件
 
@@ -32,7 +32,7 @@
 
 ### 发版审核（仅报告）
 
-打开 `market / review-release` 链接，查看 PR 最新提交的报告和具体发现。它扫描 PR 标题、描述和拟合入的提交历史中的凭据，再审核索引里新增或更新的版本。它核对公开的 `vX.Y.Z` tag 与固定提交，在需要时验证公开投稿的授权文件，检查根清单、声明入口和资源，并用 Gitleaks 扫描文本文件（含已提交的构建产物）和文件名。这些静态检查不能证明插件安全：它们不运行插件、不安装依赖、不重查未改动的版本，也不保证二进制媒体安全。
+打开 `market / review-release` 链接，查看 PR 最新提交的报告和具体发现。它扫描 PR 标题、描述和拟合入的提交历史中的凭据，再审核索引里新增或更新的版本。它核对公开的发版标签（普通仓用 `vX.Y.Z`，工厂总仓用 `plugins/完整包名/vX.Y.Z`）与固定提交，在需要时验证公开投稿的授权文件，检查根清单、声明入口和资源，并用 Gitleaks 扫描文本文件（含已提交的构建产物）和文件名。这些静态检查不能证明插件安全：它们不运行插件、不安装依赖、不重查未改动的版本，也不保证二进制媒体安全。
 
 公开投稿走自动准入时，插件行的 `capabilities` 必须是空对象（`{}`）。没有插件行的包无需声明能力；申请了能力的版本转人工审核。
 
@@ -78,7 +78,7 @@
 
 ### 维护历史版本类型
 
-从最新的 `main` 开始。运行 `node tools/project-provides.mjs --check --historical` 查看缺失项，或运行 `node tools/project-provides.mjs --write --historical` 从固定 Git 对象补录。只对已上架版本使用 `--historical`。如果对应的发版 tag 缺失或指向其他提交，固定提交必须是所列仓库默认分支的当前提交，或是该提交的祖先。
+从最新的 `main` 开始。运行 `node tools/project-provides.mjs --check --historical` 查看缺失项，或运行 `node tools/project-provides.mjs --write --historical` 从固定 Git 对象补录。只对已上架版本使用 `--historical`。总仓始终要求对应包的发版标签。普通仓如果对应的发版 tag 缺失或指向其他提交，固定提交必须是所列仓库默认分支的当前提交，或是该提交的祖先。
 
 可追加一个或多个 `PACKAGE@VERSION` 参数分批操作。GitHub 对同一 IP 的匿名 REST 请求总计每小时最多允许 60 次。有待补录的字段时，检查命令会以非零状态退出。任何选中版本无法核验时，工具会报告原因且不写入结果。可重试或选择能核验的批次。缺少证据或声明的版本不补录。
 

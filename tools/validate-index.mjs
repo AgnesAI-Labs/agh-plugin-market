@@ -4,6 +4,8 @@ import { readFileSync, lstatSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { isDeepStrictEqual as equal } from 'node:util'
+import { aggregateUrl, packageName, parseSources, sourceKey, stableVersion as version } from './market-sources.mjs'
+import { dataPaths, migrationFiles, planPath, readPlan } from './market-migrations.mjs'
 import { providesChange } from './index-provides.mjs'
 import { canonicalRepository } from './public-submission.mjs'
 import {
@@ -14,8 +16,6 @@ import { readmeLocales, replaceReadmeTable } from './readme-tables.mjs'
 
 // AGH community-discovery.ts limits the uncompressed response body to 2 MiB.
 const maxBytes = 2 * 1024 * 1024
-const version = /^(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)$/
-const packageName = /^(?:@[a-z0-9][a-z0-9._-]*\/)?[a-z0-9][a-z0-9._-]*$/
 const indexPath = 'docs/index.json'
 const git = (...args) => execFileSync('git', args, {
   maxBuffer: maxBytes + 1024, timeout: 60_000, env: { ...process.env, GIT_NO_REPLACE_OBJECTS: '1' },
@@ -37,36 +37,6 @@ export function readCatalogFile(path, ref) {
   return readFileSync(path)
 }
 
-function repository(url, where) {
-  const repo = canonicalRepository(url)
-  if (!repo) fail(`${where}: expected https://github.com/OWNER/REPO`)
-  return repo
-}
-
-function readSources(ref) {
-  const urls = new Set()
-  const pins = new Map()
-  for (const [i, raw] of readCatalogFile('plugins.txt', ref).toString('utf8').split('\n').entries()) {
-    const where = `plugins.txt:${i + 1}`
-    const line = raw.trim()
-    if (!line) continue
-    if (line.startsWith('# pin:')) {
-      const [url, release, commit, extra] = line.slice(6).trim().split(/\s+/)
-      const key = repository(url, where)
-      if (!version.test(release) || !sha.test(commit) || extra) fail(`${where}: expected # pin: URL VERSION COMMIT`)
-      if (!pins.has(key)) pins.set(key, new Map())
-      const releases = pins.get(key)
-      if (releases.has(release)) fail(`${where}: duplicate pin`)
-      releases.set(release, commit)
-    } else if (!line.startsWith('#')) {
-      const key = repository(line, where)
-      if (urls.has(key)) fail(`${where}: duplicate repository`)
-      urls.add(key)
-    }
-  }
-  return { urls, pins }
-}
-
 function indexedDocument(ref) {
   const raw = readCatalogFile(indexPath, ref)
   if (!isUtf8(raw)) fail(`${indexPath}: expected UTF-8 JSON`)
@@ -75,7 +45,7 @@ function indexedDocument(ref) {
 }
 
 export function validateIndex(ref) {
-  const { urls, pins } = readSources(ref)
+  const { listings, pins, lines } = parseSources(readCatalogFile('plugins.txt', ref).toString('utf8'))
   const document = indexedDocument(ref)
   const { index } = document
   if (!object(index) || index.format !== 1 || !Array.isArray(index.plugins)) fail(`${indexPath}: expected format 1 with a plugins array`)
@@ -86,29 +56,35 @@ export function validateIndex(ref) {
     if (!object(row) || typeof row.name !== 'string' || row.name.length > 214 || !packageName.test(row.name)) fail(`${where}: invalid package name`)
     if (names.has(row.name)) fail(`${where}: duplicate package name ${row.name}`)
     names.add(row.name)
-    const key = repository(row.repository?.url, where)
-    if (!urls.delete(key)) fail(`${where}: repository duplicated or not listed in plugins.txt (${key})`)
+    const key = sourceKey(row.repository?.url, row.name, where)
+    if (!listings.delete(key)) fail(`${where}: repository duplicated or not listed in plugins.txt (${key})`)
     if (!Array.isArray(row.versions) || !row.versions.length) fail(`${where}: expected at least one version`)
     if ((row.title !== undefined && !text(row.title)) || (row.description !== undefined && !text(row.description)) || (row.author !== undefined && typeof row.author !== 'string')) fail(`${where}: invalid title, description or author`)
     const releases = new Map()
     for (const entry of row.versions) {
       if (!object(entry) || typeof entry.version !== 'string' || entry.version.length > 128 || !version.test(entry.version) || releases.has(entry.version)) fail(`${where}: invalid or duplicate stable version`)
       const source = entry.source
-      if (source?.type !== 'git' || repository(source.url, where) !== key || typeof source.commit !== 'string' || !sha.test(source.commit)) fail(`${where}: expected a Git source in the same repository with a full commit SHA`)
+      if (source?.type !== 'git' || sourceKey(source.url, row.name, where) !== key || typeof source.commit !== 'string' || !sha.test(source.commit)) fail(`${where}: expected a Git source in the same repository with a full commit SHA`)
+      if (source.url === aggregateUrl && pins.get(key)?.get(entry.version) !== source.commit) {
+        fail(`${row.name}@${entry.version}: expected # pin: URL FACTORY_PACKAGE VERSION COMMIT`)
+      }
       if (Object.hasOwn(entry, 'provides') && !validProvides(entry.provides)) {
         fail(`${row.name}@${entry.version}: expected 1–8 distinct documented provides types`)
       }
       releases.set(entry.version, entry)
     }
+    if (row.repository.url === aggregateUrl && row.versions.some((v, i) => i && !newerRelease(row.versions[i - 1].version, v.version))) {
+      fail(`${where}: list shared releases newest first`)
+    }
     entries.set(key, { name: row.name, releases })
   }
-  if (urls.size) fail(`plugins.txt: missing from the index: ${[...urls].join(', ')}`)
+  if (listings.size) fail(`plugins.txt: missing from the index: ${[...listings.keys()].join(', ')}`)
   for (const [key, releases] of pins) {
     for (const [release, commit] of releases) {
       if (entries.get(key)?.releases.get(release)?.source.commit !== commit) fail(`plugins.txt: pin does not match the index for ${key}@${release}`)
     }
   }
-  return { ...document, entries, pins, plugins: index.plugins }
+  return { ...document, entries, pins, lines, plugins: index.plugins }
 }
 
 function validateReadmes(plugins, head, base, generatedOnly) {
@@ -149,13 +125,13 @@ function changedPaths(base, head) {
   return head ? tracked : [...tracked, ...nulList(git('ls-files', '--others', '--exclude-standard', '-z'))]
 }
 
-function indexMode(ref) {
-  if (!ref) return (lstatSync(indexPath).mode & 0o111) ? '100755' : '100644'
-  return git('ls-tree', ref, '--', indexPath).toString().split(' ')[0]
+function fileMode(ref, path = indexPath) {
+  if (!ref) return (lstatSync(path).mode & 0o111) ? '100755' : '100644'
+  return git('ls-tree', ref, '--', path).toString().split(' ')[0]
 }
 
 function metadataOnly(base, head, paths) {
-  return paths.length === 1 && paths[0] === indexPath && indexMode(base) === indexMode(head)
+  return paths.length === 1 && paths[0] === indexPath && fileMode(base) === fileMode(head)
 }
 
 const releaseKey = ({ name, release }) => JSON.stringify([name, canonicalRepository(release.source.url), release.version])
@@ -216,6 +192,33 @@ export async function validateCatalog({ base, head, generatedOnly = false } = {}
     fail('Update both contribution tutorials together: docs/submit-plugin.md and docs/submit-plugin.zh-CN.md')
   }
   const previous = validateIndex(base)
+  if (paths.includes(planPath)) {
+    if (paths.length !== 1 || generatedOnly) throw new Error('review the migration allowlist separately')
+    readPlan(readCatalogFile(planPath, head))
+    return current.entries.size
+  }
+  const previousUrls = new Map(previous.plugins.map((row) => [row.name, row.repository.url]))
+  const moved = current.plugins.filter(({ name, repository }) => previousUrls.has(name) &&
+    canonicalRepository(previousUrls.get(name)) !== canonicalRepository(repository.url))
+  if (moved.length) {
+    if (generatedOnly) fail('Source migrations require manual review')
+    if (paths.some((path) => !dataPaths.includes(path) || fileMode(base, path) !== fileMode(head, path)) ||
+        !git('ls-tree', base, '--', planPath).length) {
+      fail('do not change the source repository without a separate trusted migration allowlist and a data-only diff')
+    }
+    const names = moved.map(({ name }) => name)
+    const { files, selected } = migrationFiles(previous, (path) => readCatalogFile(path, base), names,
+      previousUrls.get(names[0]) === aggregateUrl)
+    for (const [path, bytes] of files) {
+      if (!bytes.equals(readCatalogFile(path, head))) fail(`${path}: expected only exact allowlisted source changes`)
+    }
+    const readMetadata = readReleaseMetadata()
+    for (const repo of new Set(selected.map(({ release }) => canonicalRepository(release.source.url)))) await validateTopic(repo)
+    for (const { name, release } of selected) {
+      verifyReleaseMetadata(name, release, await readMetadata(name, release), { newRelease: true })
+    }
+    return current.entries.size
+  }
   const metadata = providesChange(previous, current)
   if (metadata) {
     if (generatedOnly) fail('Metadata maintenance requires manual review and cannot be published automatically')
@@ -231,9 +234,10 @@ export async function validateCatalog({ base, head, generatedOnly = false } = {}
   }
 
   const submissions = new Map()
-  const previousRepos = new Map([...previous.entries].map(([key, row]) => [row.name, key]))
+  for (const [key, { name }] of previous.entries) {
+    if (previousUrls.get(name) === aggregateUrl && !current.entries.has(key)) fail(`${name}: cannot drop a shared listing`)
+  }
   for (const [key, { name, releases }] of current.entries) {
-    if (previousRepos.has(name) && previousRepos.get(name) !== key) fail(`${name}: do not change the source repository of a listed package`)
     const old = previous.entries.get(key)
     if (old && old.name !== name) fail(`${key}: do not change the package identity of a listed repository`)
     const added = []
@@ -251,15 +255,17 @@ export async function validateCatalog({ base, head, generatedOnly = false } = {}
     }
     if (old) {
       const removed = [...old.releases.keys()].filter((version) => !releases.has(version))
+      if (removed.length && previousUrls.get(name) === aggregateUrl) fail(`${name}: do not drop shared release history`)
       if (removed.length && (!added.length || removed.some((version) => !added.some((release) => newerRelease(release.version, version))))) {
         fail(`${key}: do not drop versions without an explicitly pinned newer replacement`)
       }
     }
+    if (added.length && added[0].source.url === aggregateUrl && generatedOnly) fail('Shared releases require manual review')
     if (added.length) submissions.set(key, { name, releases: added })
   }
   const readMetadata = readReleaseMetadata()
-  for (const [key, { name, releases }] of submissions) {
-    await validateTopic(key)
+  for (const { name, releases } of submissions.values()) {
+    await validateTopic(canonicalRepository(releases[0].source.url))
     for (const release of releases) {
       verifyReleaseMetadata(name, release, await readMetadata(name, release), { newRelease: true })
     }

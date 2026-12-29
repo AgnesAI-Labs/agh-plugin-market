@@ -871,6 +871,27 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-at-file",
+        "icon": "file-text",
+        "zh": [
+          "用路径片段查找工作区里的配置文件，生成路径引用",
+          "配置文件名",
+          "路径引用"
+        ],
+        "en": [
+          "Find a workspace configuration file by partial name and create a path reference",
+          "Partial filename",
+          "Path reference"
+        ],
+        "gallery": [
+          {
+            "thumb": "caa2b6d3226eb757b89313fbed43a0bee611966ca2e76e986af133b4ab67f420",
+            "src": "9a7899c39df325597775083790adcbcc89143743d7297cb5c72a2ee06a2d8e08"
+          }
+        ],
+        "factoryDigest": "5e404e92ae7f8c27b8d439166d31f0697c3183af663a720ec0a81bccba99b2b6"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4923,52 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-at-file",
+      "title": {
+        "en": "agh-at-file",
+        "zh-cn": "agh-at-file"
+      },
+      "description": {
+        "en": "工作区 @ 路径引用：按名/按路径片段检索工作区路径，并把已输入的 @path 标记为只含路径与类型的引用，从不读取文件内容。",
+        "zh-cn": "工作区 @ 路径引用：按名/按路径片段检索工作区路径，并把已输入的 @path 标记为只含路径与类型的引用，从不读取文件内容。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "workspace",
+          "path-index",
+          "mentions",
+          "references"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.7.0",
+          "publishTimestamp": 1797698379,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "9f6a1067bf0b6c12929ba4adea4a57d9bff9d72d"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

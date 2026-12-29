@@ -11,7 +11,23 @@
   "metadata": {
     "categories": {},
     "labels": {},
-    "sortKeys": {}
+    "sortKeys": {},
+    "showcases": [
+      {
+        "id": "@leozhang325/yunmiao-studymate",
+        "icon": "file-text",
+        "zh": [
+          "给矩阵乘法安排循序渐进的课程",
+          "矩阵乘法",
+          "学习计划"
+        ],
+        "en": [
+          "Plan a sequence of lessons on matrix multiplication",
+          "Matrix multiplication",
+          "Study plan"
+        ]
+      }
+    ]
   },
   "plugins": [
     {

@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-codex-subscription",
+        "icon": "file-text",
+        "zh": [
+          "说明订阅登录和按量计费的配置区别及排查顺序",
+          "账户类型",
+          "配置对照"
+        ],
+        "en": [
+          "Explain subscription sign-in versus metered setup and how to check the configuration",
+          "Account type",
+          "Setup comparison"
+        ],
+        "factoryDigest": "aff23509f31184dfe3169a33831fcb6a8a9f446099c68c21c4940d89463ba880"
       }
     ],
     "sortKeys": {}
@@ -4897,6 +4912,53 @@
             "type": "git",
             "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "78939eb038908118d57b7203db13ad9b379d4bd6"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-codex-subscription",
+      "title": {
+        "en": "agh-codex-subscription",
+        "zh-cn": "agh-codex-subscription"
+      },
+      "description": {
+        "en": "ChatGPT/Codex subscription playbook for AGH: account and OAuth readiness, quota reading freshness, rounded runway estimate, run-out risk bands and response preferences over a local subscription snapshot",
+        "zh-cn": "ChatGPT/Codex subscription playbook for AGH: account and OAuth readiness, quota reading freshness, rounded runway estimate, run-out risk bands and response preferences over a local subscription snapshot"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "chatgpt",
+          "codex",
+          "subscription",
+          "oauth",
+          "quota",
+          "runway",
+          "forecast"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "3.4.0",
+          "publishTimestamp": 1797686273,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "fd8c79af941a2c1ce29b4f768ec6270ce4f10e28"
           },
           "engines": {
             "agh": ">=0.1.0 <0.2.0"

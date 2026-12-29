@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "aghfind-mcp",
+        "icon": "globe",
+        "zh": [
+          "用检索服务查找适合整理会议纪要的插件",
+          "会议纪要",
+          "候选插件"
+        ],
+        "en": [
+          "Search the plugin directory for tools that organize meeting minutes",
+          "Meeting notes",
+          "Plugin shortlist"
+        ],
+        "factoryDigest": "f3c6c29e00a00f5083e2dccbcae0f5767b42f671aa2bb391370e0ee6136cb969"
       }
     ],
     "sortKeys": {}
@@ -4903,6 +4918,55 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "aghfind-mcp",
+      "title": {
+        "en": "aghfind-mcp",
+        "zh-cn": "aghfind-mcp"
+      },
+      "description": {
+        "en": "AGH 社区插件：把 dshfind.com 的插件检索 MCP 服务（stdio，npx dshfind-mcp）声明为 AGH 连接，并提供连接就绪自检与插件检索使用约定技能。",
+        "zh-cn": "AGH 社区插件：把 dshfind.com 的插件检索 MCP 服务（stdio，npx dshfind-mcp）声明为 AGH 连接，并提供连接就绪自检与插件检索使用约定技能。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "mcp",
+          "model-context-protocol",
+          "plugin-search",
+          "plugin-discovery",
+          "plugin-catalog",
+          "dshfind"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798166208,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "df3fdc37f9af00560d1594c643ad5c31ef8f835d"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "mcp"
           ]
         }
       ]

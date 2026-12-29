@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "@linxin666/agh-client-ui-market",
+        "icon": "sparkles",
+        "zh": [
+          "从创意工坊目录中找一款浅色皮肤，查看详情",
+          "皮肤目录",
+          "皮肤详情"
+        ],
+        "en": [
+          "Find a light skin in the workshop catalog and inspect its details",
+          "Skin catalog",
+          "Skin details"
+        ],
+        "factoryDigest": "364d5b3b4c19ed9298f07f6626e4845f88b1939ebc3dc551875be8f7fd7b3316"
       }
     ],
     "sortKeys": {}
@@ -4903,6 +4918,53 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@linxin666/agh-client-ui-market",
+      "title": {
+        "en": "@linxin666/agh-client-ui-market",
+        "zh-cn": "@linxin666/agh-client-ui-market"
+      },
+      "description": {
+        "en": "创意工坊市场：浏览 https://dsh-market.com 的皮肤、宠物、预设与社区插件目录，并把资产原子安装到 AGH 主页目录。",
+        "zh-cn": "创意工坊市场：浏览 https://dsh-market.com 的皮肤、宠物、预设与社区插件目录，并把资产原子安装到 AGH 主页目录。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "market",
+          "catalog",
+          "asset-installer",
+          "workshop"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.41",
+          "publishTimestamp": 1798497616,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "62464cc77ad42e0ac6144a44600287e9e7805353"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "ui"
           ]
         }
       ]

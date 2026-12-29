@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "@aerovato/operator-deepseek",
+        "icon": "file-text",
+        "zh": [
+          "把项目约定的测试命令整理成下次会话可用的长期记录",
+          "测试约定",
+          "项目记忆"
+        ],
+        "en": [
+          "Record the project's agreed test command for future sessions",
+          "Test convention",
+          "Project memory"
+        ],
+        "factoryDigest": "89f09e7729992003063e68e55a3a5764c4f74ce1ba67303a94a722291c5907ed"
       }
     ],
     "sortKeys": {}
@@ -4903,6 +4918,47 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@aerovato/operator-deepseek",
+      "title": {
+        "en": "@aerovato/operator-deepseek",
+        "zh-cn": "@aerovato/operator-deepseek"
+      },
+      "description": {
+        "en": "Operator Memory plugin for Agnes Harness: durable project and user context maintained as readable Markdown.",
+        "zh-cn": "Operator Memory plugin for Agnes Harness: durable project and user context maintained as readable Markdown."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.5.1",
+          "publishTimestamp": 1798063254,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "090c74228d6abc3bfcc5dd4d42f0ffbbffb89bf6"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills",
+            "ui"
           ]
         }
       ]

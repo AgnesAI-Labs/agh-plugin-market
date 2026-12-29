@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "@agentrq/agh-plugin-agentrq",
+        "icon": "message-square",
+        "zh": [
+          "在 AgentRQ 工作区查找与发布准备有关的任务",
+          "发布准备",
+          "任务列表"
+        ],
+        "en": [
+          "Find release preparation tasks in the AgentRQ workspace",
+          "Release prep",
+          "Matching tasks"
+        ],
+        "factoryDigest": "c71d3eadabeff0bbebbd9c4d4c7735ac92a8b69b1bd0d2c82bb3c8d4aa642d99"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4917,52 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@agentrq/agh-plugin-agentrq",
+      "title": {
+        "en": "@agentrq/agh-plugin-agentrq",
+        "zh-cn": "@agentrq/agh-plugin-agentrq"
+      },
+      "description": {
+        "en": "AgentRQ 任务管理器接入：把 AgentRQ 工作区的 MCP 服务（任务、记忆、技能、站点工具、帮助）声明为 AGH 连接，并提供工作区接入状态与协作约定说明。",
+        "zh-cn": "AgentRQ 任务管理器接入：把 AgentRQ 工作区的 MCP 服务（任务、记忆、技能、站点工具、帮助）声明为 AGH 连接，并提供工作区接入状态与协作约定说明。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "mcp",
+          "agentrq",
+          "task-manager",
+          "workspace"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.8",
+          "publishTimestamp": 1797596946,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "6718eb75c9b245cd58aae5d9783fedeac43f6273"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

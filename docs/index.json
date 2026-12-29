@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-anchored-standard",
+        "icon": "file-text",
+        "zh": [
+          "区分首轮必须带上的项目约束和下一轮再加载的上下文",
+          "项目说明",
+          "分阶段上下文"
+        ],
+        "en": [
+          "Separate the initial project constraints from context to load on the next turn",
+          "Project brief",
+          "Staged context"
+        ],
+        "factoryDigest": "f019faa84e7d4492416897a8b5723c56d14de59d85dcf50f0e7484bd37b9c19b"
       }
     ],
     "sortKeys": {}
@@ -4897,6 +4912,46 @@
             "type": "git",
             "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "78939eb038908118d57b7203db13ad9b379d4bd6"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-anchored-standard",
+      "title": {
+        "en": "agh-anchored-standard",
+        "zh-cn": "agh-anchored-standard"
+      },
+      "description": {
+        "en": "Two-phase anchored preset for AGH: minimal first-request catalog, then on-demand tool and skill discovery",
+        "zh-cn": "Two-phase anchored preset for AGH: minimal first-request catalog, then on-demand tool and skill discovery"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797565653,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "952b3f1de3a78bd926efde1c08b4f429738afc4f"
           },
           "engines": {
             "agh": ">=0.1.0 <0.2.0"

@@ -11,7 +11,23 @@
   "metadata": {
     "categories": {},
     "labels": {},
-    "sortKeys": {}
+    "sortKeys": {},
+    "showcases": [
+      {
+        "id": "@leozhang325/xiangyixie-teamlead",
+        "icon": "code",
+        "zh": [
+          "把日历组件改版拆成可独立验收的任务",
+          "组件改版",
+          "任务分工"
+        ],
+        "en": [
+          "Break a calendar redesign into tasks with acceptance criteria",
+          "Redesign brief",
+          "Task breakdown"
+        ]
+      }
+    ]
   },
   "plugins": [
     {

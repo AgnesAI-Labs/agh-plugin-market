@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-harness-remote-p2p",
+        "icon": "code",
+        "zh": [
+          "把这条示例消息分成有序片段，再按序还原并核对内容",
+          "测试消息",
+          "分片往返结果"
+        ],
+        "en": [
+          "Split a sample message into ordered chunks and check that it reassembles intact",
+          "Test message",
+          "Round trip"
+        ],
+        "factoryDigest": "f0fd2e26bc31a08626beaa8ae447988d137a3f2c6dcd6cfe60677233924b81af"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4917,52 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-harness-remote-p2p",
+      "title": {
+        "en": "agh-harness-remote-p2p",
+        "zh-cn": "agh-harness-remote-p2p"
+      },
+      "description": {
+        "en": "Remote Harness P2P 协议原语：配对密钥校验、房间标识派生、有序分片编解码、信令帧校验与双向认证标签，全部基于 Node 内置 Web Crypto。",
+        "zh-cn": "Remote Harness P2P 协议原语：配对密钥校验、房间标识派生、有序分片编解码、信令帧校验与双向认证标签，全部基于 Node 内置 Web Crypto。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "webrtc",
+          "p2p",
+          "pairing",
+          "chunking"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.6.12",
+          "publishTimestamp": 1797527777,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "dfa4daea6032546611f9c6b97a4811944b78d13d"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

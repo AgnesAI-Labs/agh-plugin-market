@@ -24,7 +24,7 @@ Submit a separate PR to `main` for human review. After merge and Pages publicati
 
 For new entries and versions, copy `agnes.provides` to the index's `provides` and copy `engines.agh` exactly from the pinned root `package.json`. Keep retained versions unchanged even if they lack `engines.agh`. Older versions without `provides` stay unclassified. `publishTimestamp` records Git committer time in seconds (`%ct`), not publication time.
 
-Use `node tools/project-provides.mjs --write PACKAGE@VERSION` to fill in only `provides` for a submission. `node tools/build-index.mjs <dir-with-clones>` still rebuilds the index from local clones using one release tag per ordinary repository and the explicit pins for shared packages. Do not use the rebuild command for a submission or an existing version's metadata.
+Use `node tools/project-provides.mjs --write PACKAGE@VERSION` to fill in only `provides` for a submission. `node tools/build-index.mjs <dir-with-clones>` still rebuilds the index from local clones using the latest tag plus indexed and pinned releases for ordinary repositories, and explicit pins for shared packages. Fetch historical tags before rebuilding. Do not use the rebuild command for a submission or an existing version's metadata.
 
 ## List your plugin
 

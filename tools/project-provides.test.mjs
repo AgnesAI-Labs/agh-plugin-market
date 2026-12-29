@@ -514,6 +514,32 @@ test('the local rebuild reads provides and committer time from the exact tagged 
   assert.deepEqual(f.requests, [])
 })
 
+test('ordinary rebuild retains pinned and previously listed releases and rejects a moved tag', async (t) => {
+  const f = await fixture(t)
+  installBuilder(f)
+  const name = '@example/upstream'
+  const releases = ['1.0.0', '1.1.0', '2.0.0'].map(v => f.info('example/upstream', name, v).entry)
+  const [old, pinned, latest] = releases
+  const url = old.source.url
+  const tag = (entry, sha = entry.source.commit) => git(f.upstream, ['update-ref', 'refs/tags/v' + entry.version, sha])
+  tag(old)
+  f.put('plugins.txt', url + '\n')
+  const rebuild = () => f.node('tools/build-index.mjs', f.root)
+  ok(await rebuild())
+  tag(pinned)
+  tag(latest)
+  f.put('plugins.txt', `${url}\n# pin: ${url} ${pinned.version} ${pinned.source.commit}\n`)
+  ok(await rebuild())
+  const before = f.read()
+  assert.deepEqual(JSON.parse(before).plugins[0].versions.map(v => v.source.commit),
+    [latest, pinned, old].map(v => v.source.commit))
+  ok(await rebuild())
+  assert.deepEqual(f.read(), before)
+  tag(old, latest.source.commit)
+  rejects(await rebuild(), /pinned commit/)
+  assert.deepEqual(f.read(), before)
+})
+
 test('release review still requires the tag, author delegation and scanning, and compares indexed types', async (t) => {
   const f = await fixture(t)
   const name = '@example/plugin'

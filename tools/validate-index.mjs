@@ -55,6 +55,29 @@ const icons = new Set(['code', 'file-text', 'globe', 'message-square', 'send', '
 const phrase = (value) => Array.isArray(value) && value.length === 3 &&
   value.every((part) => typeof part === 'string' && part.trim() && [...part].length <= 256)
 
+// A digest authenticates the bytes, not the existence of a WebP image frame.
+function hasFrame(bytes) {
+  let frame = false
+  for (let pos = 12; pos < bytes.length;) {
+    if (pos + 8 > bytes.length) return false
+    const kind = bytes.toString('latin1', pos, pos + 4)
+    const length = bytes.readUInt32LE(pos + 4)
+    const start = pos + 8
+    pos = start + length + (length % 2)
+    if (pos > bytes.length) return false
+    if (kind === 'VP8 ') {
+      if (frame || length <= 10 || bytes[start] & 1 || bytes.readUIntLE(start + 3, 3) !== 0x2a019d ||
+          !(bytes.readUInt16LE(start + 6) & 0x3fff) || !(bytes.readUInt16LE(start + 8) & 0x3fff) ||
+          (bytes.readUIntLE(start, 3) >>> 5) > length - 10) return false
+      frame = true
+    } else if (kind === 'VP8L') {
+      if (frame || length <= 5 || bytes[start] !== 0x2f || bytes[start + 4] & 0xe0) return false
+      frame = true
+    }
+  }
+  return frame
+}
+
 export function validateShowcases(rows, names, read) {
   if (rows === undefined) return
   if (!Array.isArray(rows)) fail('metadata.showcases must be an array')
@@ -77,7 +100,7 @@ export function validateShowcases(rows, names, read) {
         if (typeof hash !== 'string' || !/^[a-f0-9]{64}$/.test(hash)) fail('Expected a WebP SHA-256')
         const bytes = read(`docs/gallery/${hash}.webp`)
         if (bytes.length > 512 * 1024 || bytes.toString('latin1', 0, 4) !== 'RIFF' ||
-            bytes.toString('latin1', 8, 12) !== 'WEBP' || bytes.readUInt32LE(4) !== bytes.length - 8 ||
+            bytes.toString('latin1', 8, 12) !== 'WEBP' || bytes.readUInt32LE(4) !== bytes.length - 8 || !hasFrame(bytes) ||
             createHash('sha256').update(bytes).digest('hex') !== hash) fail(`${row.id}: invalid WebP or digest`)
       }
     }

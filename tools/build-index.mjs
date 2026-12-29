@@ -21,6 +21,9 @@ const text = (value, locales, key) => {
   return zh ? { en: value, 'zh-cn': zh } : value
 }
 
+const indexPath = join(root, 'docs/index.json')
+const previous = existsSync(indexPath) ? JSON.parse(readFileSync(indexPath, 'utf8')) : {}
+const history = new Map((previous.plugins ?? []).map(p => [p.repository?.url, p]))
 const { listings, pins } = parseSources(readFileSync(join(root, 'plugins.txt'), 'utf8'))
 const plugins = [...listings].map(([key, { url, name }]) => {
   const repo = join(dir, url.split('/').pop())
@@ -29,10 +32,25 @@ const plugins = [...listings].map(([key, { url, name }]) => {
   if (!name) {
     const tag = git(repo, 'tag', '--list', 'v*', '--sort=-v:refname').split('\n')[0]
     if (!stableVersion.test(tag.slice(1))) throw new Error(`${url}: expected a stable vX.Y.Z release tag`)
-    releases.push(localRelease(repo, tag))
+    // A rebuild can discover a new tag, but it cannot silently repoint or drop indexed versions.
+    const prior = history.get(url)
+    const expected = new Map(pins.get(key))
+    for (const { version, source } of prior?.versions ?? []) {
+      if (!stableVersion.test(version) || source.url !== url || !/^[a-f0-9]{40}$/.test(source.commit) ||
+          (expected.has(version) && expected.get(version) !== source.commit)) {
+        throw new Error(`${url}: invalid or conflicting pin for ${version}`)
+      }
+      expected.set(version, source.commit)
+    }
+    const latest = localRelease(repo, tag, prior?.name, expected.get(tag.slice(1)))
+    releases.push(latest)
+    expected.delete(tag.slice(1))
+    for (const [version, commit] of expected) {
+      releases.push(localRelease(repo, `v${version}`, latest.pkg.name, commit))
+    }
   }
   if (!releases.length) throw new Error(`${name}: missing factory pin`)
-  if (name) releases.sort((a, b) => newerRelease(a.pkg.version, b.pkg.version) ? -1 : 1)
+  releases.sort((a, b) => newerRelease(a.pkg.version, b.pkg.version) ? -1 : 1)
   const { pkg } = releases[0]
   const versions = releases.map(({ pkg, commit }) => {
     if (!pkg.agnes) throw new Error(`${url}: package.json has no agnes declaration`)
@@ -62,8 +80,7 @@ const plugins = [...listings].map(([key, { url, name }]) => {
 })
 
 // Editorial placement belongs to the market, never to a submitted package manifest.
-const indexPath = join(root, 'docs/index.json')
-const { featured, showcases } = existsSync(indexPath) ? JSON.parse(readFileSync(indexPath, 'utf8')).metadata ?? {} : {}
+const { featured, showcases } = previous.metadata ?? {}
 const index = {
   format: 1,
   title: { en: 'Agnes Harness official plugins', 'zh-cn': 'Agnes Harness 官方插件' },

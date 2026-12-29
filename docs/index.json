@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-desktop-client-ui",
+        "icon": "code",
+        "zh": [
+          "桌面客户端启动后白屏，按修复手册列出排查顺序",
+          "白屏现象",
+          "排查清单"
+        ],
+        "en": [
+          "Use the desktop repair guide to triage a blank window at startup",
+          "Blank window",
+          "Diagnostic steps"
+        ],
+        "factoryDigest": "b52637c964d5e1ad6edab4e9f5a2a631c1d0325988c43b230a8326f44d155ba1"
       }
     ],
     "sortKeys": {}
@@ -4897,6 +4912,46 @@
             "type": "git",
             "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "78939eb038908118d57b7203db13ad9b379d4bd6"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-desktop-client-ui",
+      "title": {
+        "en": "agh-desktop-client-ui",
+        "zh-cn": "agh-desktop-client-ui"
+      },
+      "description": {
+        "en": "Desktop repair knowledge for the harness: the repair-mode manual and six bilingual incident playbooks as one skill with bundled references.",
+        "zh-cn": "Desktop repair knowledge for the harness: the repair-mode manual and six bilingual incident playbooks as one skill with bundled references."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797513667,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "63c24edce1e2849dfbf5081223960dee0fae2a5b"
           },
           "engines": {
             "agh": ">=0.1.0 <0.2.0"

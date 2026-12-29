@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-plugin-wallpaper-engine-about-notice",
+        "icon": "file-text",
+        "zh": [
+          "查看壁纸引擎的版本和更新说明",
+          "版本信息",
+          "更新说明"
+        ],
+        "en": [
+          "Read the wallpaper engine version and update notes",
+          "Version",
+          "Release notes"
+        ],
+        "factoryDigest": "b2a821374a806d12187ad3b6a4b4977384493141e725e56c4ad49e06a17b4800"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4917,52 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-plugin-wallpaper-engine-about-notice",
+      "title": {
+        "en": "agh-plugin-wallpaper-engine-about-notice",
+        "zh-cn": "agh-plugin-wallpaper-engine-about-notice"
+      },
+      "description": {
+        "en": "About & Update Notice data for the Wallpaper Engine desktop shell: a read-only, cached repository star count plus whitelist-guarded access to the two contact QR images and the update-notice image.",
+        "zh-cn": "About & Update Notice data for the Wallpaper Engine desktop shell: a read-only, cached repository star count plus whitelist-guarded access to the two contact QR images and the update-notice image."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "wallpaper-engine",
+          "about",
+          "star-count",
+          "qr-code",
+          "update-notice"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.5.6",
+          "publishTimestamp": 1798476983,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "68d4e7cf10e684f7776ce16a816ead4f7955c2f1"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

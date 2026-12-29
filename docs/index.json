@@ -871,6 +871,27 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "pi-working-activity",
+        "icon": "message-square",
+        "zh": [
+          "预览助手运行任务时的中英文状态短语",
+          "运行任务",
+          "双语状态行"
+        ],
+        "en": [
+          "Preview bilingual activity phrases while an assistant works on a task",
+          "Running task",
+          "Activity line"
+        ],
+        "gallery": [
+          {
+            "thumb": "bcaea120d97a0f3e0f36480576b9b2b3c2ecd2ee6bd5f746caf7058a2fc97b9d",
+            "src": "b60b1af49a3c2316aaa2bba4611af3f651e16ffcdffac1bc8a274b2dfeac31a9"
+          }
+        ],
+        "factoryDigest": "857211f290c750581a93f872df32af619cc35c76e46ec96b283284ca355705ec"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4923,51 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pi-working-activity",
+      "title": {
+        "en": "pi-working-activity",
+        "zh-cn": "pi-working-activity"
+      },
+      "description": {
+        "en": "Live working line for AGH agents: playful bilingual phrases, running tool and elapsed time, a compact context/todo/job HUD, frame presets and persisted settings.",
+        "zh-cn": "Live working line for AGH agents: playful bilingual phrases, running tool and elapsed time, a compact context/todo/job HUD, frame presets and persisted settings."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "working-indicator",
+          "status-line",
+          "activity",
+          "spinner"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.10.0",
+          "publishTimestamp": 1797681812,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "74f77ccb628ec9bc3e443c595df365d67660d1a0"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

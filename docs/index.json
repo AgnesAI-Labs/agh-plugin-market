@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-cost-meter",
+        "icon": "file-text",
+        "zh": [
+          "按模型单价和本次会话用量拆解输入与输出费用",
+          "会话用量",
+          "费用明细"
+        ],
+        "en": [
+          "Break down input and output charges by model rate for this session",
+          "Session usage",
+          "Cost breakdown"
+        ],
+        "factoryDigest": "1e0bda2316330ba6bc7da4be4a66e13ee5d0024b4cbe44e6ac8df517cd96489e"
       }
     ],
     "sortKeys": {}
@@ -4897,6 +4912,50 @@
             "type": "git",
             "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "78939eb038908118d57b7203db13ad9b379d4bd6"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-cost-meter",
+      "title": {
+        "en": "agh-cost-meter",
+        "zh-cn": "agh-cost-meter"
+      },
+      "description": {
+        "en": "Session cost accounting for AGH: a bundled multi-vendor per-token price catalog with long-context tiers, estimation rules, and local ledger rollups, delivered as the cost-meter skill.",
+        "zh-cn": "Session cost accounting for AGH: a bundled multi-vendor per-token price catalog with long-context tiers, estimation rules, and local ledger rollups, delivered as the cost-meter skill."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "cost",
+          "billing",
+          "usage",
+          "pricing"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.9.120",
+          "publishTimestamp": 1797637389,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "314f883c4edb89661cd6f7f20c54f2760af8cfb0"
           },
           "engines": {
             "agh": ">=0.1.0 <0.2.0"

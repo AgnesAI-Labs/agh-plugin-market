@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "aghmarket",
+        "icon": "globe",
+        "zh": [
+          "在社区目录搜索笔记插件，查看安装目标",
+          "笔记关键词",
+          "插件详情"
+        ],
+        "en": [
+          "Search the community catalog for note plugins and check install targets",
+          "Notes query",
+          "Plugin details"
+        ],
+        "factoryDigest": "0087b5c03232fa8a8fe09537b8067fc190bf6cc88ae78531dc7ae56b0f73c2c3"
       }
     ],
     "sortKeys": {}
@@ -4903,6 +4918,53 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "aghmarket",
+      "title": {
+        "en": "aghmarket",
+        "zh-cn": "aghmarket"
+      },
+      "description": {
+        "en": "在对话里逛公开社区插件目录：按关键词或分类搜索、查看条目详情与安装目标，先校验 agnes 清单再执行安装；右侧栏面板只读，安装工具会改动机器环境。 · Browse a public community plugin index from chat: search, inspect an entry and its install target, and install only after the agnes-manifest check; the sidebar panel is read-only, the install tool changes the machine.",
+        "zh-cn": "在对话里逛公开社区插件目录：按关键词或分类搜索、查看条目详情与安装目标，先校验 agnes 清单再执行安装；右侧栏面板只读，安装工具会改动机器环境。 · Browse a public community plugin index from chat: search, inspect an entry and its install target, and install only after the agnes-manifest check; the sidebar panel is read-only, the install tool changes the machine."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "marketplace",
+          "market",
+          "plugin-manager",
+          "catalog",
+          "discovery"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.89.1",
+          "publishTimestamp": 1798470406,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "b07ea2d0deefcbed58b7d748d049d2807a8b3257"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "ui"
           ]
         }
       ]

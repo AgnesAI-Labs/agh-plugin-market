@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "@agentmemory/mcp",
+        "icon": "code",
+        "zh": [
+          "检查 AgentMemory 的 MCP 连接，说明记忆如何写入与读回",
+          "连接配置",
+          "读写自检步骤"
+        ],
+        "en": [
+          "Check the AgentMemory MCP connection and explain how to write and read a memory",
+          "MCP settings",
+          "Read/write checks"
+        ],
+        "factoryDigest": "c9ae930f7cf431e2bce18be304de978b9498bdfb64e41d0f519fd0177d0950e3"
       }
     ],
     "sortKeys": {}
@@ -4903,6 +4918,54 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@agentmemory/mcp",
+      "title": {
+        "en": "@agentmemory/mcp",
+        "zh-cn": "@agentmemory/mcp"
+      },
+      "description": {
+        "en": "AGH 社区插件：把 AgentMemory 的 standalone MCP 服务声明为 AGH 连接，并提供连接自检与记忆读写约定技能。",
+        "zh-cn": "AGH 社区插件：把 AgentMemory 的 standalone MCP 服务声明为 AGH 连接，并提供连接自检与记忆读写约定技能。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "mcp",
+          "agentmemory",
+          "memory",
+          "persistent-memory",
+          "mcp-server"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.9.39",
+          "publishTimestamp": 1797943413,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "afa97d75570349f6cc4fb45a4a118fd73f0b1b62"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "mcp"
           ]
         }
       ]

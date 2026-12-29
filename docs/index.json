@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-my-app",
+        "icon": "globe",
+        "zh": [
+          "通过行情服务查询示例股票的最新报价和更新时间",
+          "股票代码",
+          "报价摘要"
+        ],
+        "en": [
+          "Look up the latest market quote and its timestamp for a sample ticker",
+          "Ticker",
+          "Quote summary"
+        ],
+        "factoryDigest": "11a5646dac3e928111f127ebf4e731561d5aa561a423cd97ec00a7c6af600da4"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4917,52 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-my-app",
+      "title": {
+        "en": "agh-my-app",
+        "zh-cn": "agh-my-app"
+      },
+      "description": {
+        "en": "AGH 社区插件：把 Market Research Cockpit（mrd）的实时行情 MCP 服务接入 AGH，并附带一份盘面研究工作流技能。",
+        "zh-cn": "AGH 社区插件：把 Market Research Cockpit（mrd）的实时行情 MCP 服务接入 AGH，并附带一份盘面研究工作流技能。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "mcp",
+          "market-data",
+          "quotes",
+          "research"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.4.0",
+          "publishTimestamp": 1797647912,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "7415320caa02226590c1cb4994f5678f55c846a3"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

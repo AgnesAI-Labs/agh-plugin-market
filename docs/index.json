@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "@minglink/agh-jailbreak-workflow",
+        "icon": "code",
+        "zh": [
+          "检查这张工作流图里哪些节点缺少必需输入或连线",
+          "工作流图",
+          "缺失项"
+        ],
+        "en": [
+          "Check the workflow graph for missing inputs and disconnected steps",
+          "Workflow graph",
+          "Missing links"
+        ],
+        "factoryDigest": "6e442da170feb15eb81bc2eb35ad43663dc59aaf886d675d8d79f1bcf539e347"
       }
     ],
     "sortKeys": {}
@@ -4897,6 +4912,51 @@
             "type": "git",
             "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "78939eb038908118d57b7203db13ad9b379d4bd6"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@minglink/agh-jailbreak-workflow",
+      "title": {
+        "en": "@minglink/agh-jailbreak-workflow",
+        "zh-cn": "@minglink/agh-jailbreak-workflow"
+      },
+      "description": {
+        "en": "一份技能说明：读懂、核对并校验本地工作流库里的可视化工作流图（步骤、资源、输入与连线），在动手执行前指出会阻塞的地方。",
+        "zh-cn": "一份技能说明：读懂、核对并校验本地工作流库里的可视化工作流图（步骤、资源、输入与连线），在动手执行前指出会阻塞的地方。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "workflow",
+          "visual-workflow",
+          "graph",
+          "validation",
+          "skill"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.4.0",
+          "publishTimestamp": 1797568912,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "30bfefd11b0101e7d457ea28152e7f5a49ab04ea"
           },
           "engines": {
             "agh": ">=0.1.0 <0.2.0"

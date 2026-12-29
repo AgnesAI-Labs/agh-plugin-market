@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-claude-preset",
+        "icon": "code",
+        "zh": [
+          "查看 Claude Code 行为预设对代码搜索工具的选择建议",
+          "搜索任务",
+          "工具选择建议"
+        ],
+        "en": [
+          "Review the Claude Code preset's guidance on choosing code search tools",
+          "Search task",
+          "Tool guidance"
+        ],
+        "factoryDigest": "0ee68981dd648e69d283ecb45617bc9d3eb1913f72af2f074081383a3167fd63"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4917,52 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-claude-preset",
+      "title": {
+        "en": "agh-claude-preset",
+        "zh-cn": "agh-claude-preset"
+      },
+      "description": {
+        "en": "Claude Code behavioral preset for AGH: persona system prompt, search-tool discipline, plan structure and 9-section context compaction, toggled per profile.",
+        "zh-cn": "Claude Code behavioral preset for AGH: persona system prompt, search-tool discipline, plan structure and 9-section context compaction, toggled per profile."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agh",
+          "claude-code",
+          "preset",
+          "system-prompt",
+          "compaction"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.4",
+          "publishTimestamp": 1798022041,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "1c3da190b958e38bfb75b2049258af37df640518"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "@next-ai-drawio/mcp-server",
+        "icon": "code",
+        "zh": [
+          "查看 Draw.io 的 MCP 启动方式和连接要求",
+          "MCP 声明",
+          "连接信息"
+        ],
+        "en": [
+          "Inspect how to start and connect the Draw.io MCP server",
+          "MCP definition",
+          "Connection details"
+        ],
+        "factoryDigest": "de4197ece5bbc12414d40a3011dd497fb7671b9a85158b0c2b1b36fecb447dbb"
       }
     ],
     "sortKeys": {}
@@ -4903,6 +4918,57 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@next-ai-drawio/mcp-server",
+      "title": {
+        "en": "@next-ai-drawio/mcp-server",
+        "zh-cn": "@next-ai-drawio/mcp-server"
+      },
+      "description": {
+        "en": "AGH 社区插件：把 Next AI Draw.io 的 stdio MCP 服务声明为 AGH 连接，并提供本机启动自检与 draw.io 绘图工作流技能。",
+        "zh-cn": "AGH 社区插件：把 Next AI Draw.io 的 stdio MCP 服务声明为 AGH 连接，并提供本机启动自检与 draw.io 绘图工作流技能。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "mcp",
+          "mcp-server",
+          "drawio",
+          "draw.io",
+          "diagrams.net",
+          "diagram",
+          "flowchart",
+          "architecture-diagram"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.17",
+          "publishTimestamp": 1798506916,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "356cf7ddbf709ace3f5479e671cf4049d8211e21"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "mcp"
           ]
         }
       ]

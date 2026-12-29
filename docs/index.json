@@ -11,7 +11,23 @@
   "metadata": {
     "categories": {},
     "labels": {},
-    "sortKeys": {}
+    "sortKeys": {},
+    "showcases": [
+      {
+        "id": "@leozhang325/cc-safety-net",
+        "icon": "code",
+        "zh": [
+          "检查待执行的文件操作是否会误删数据",
+          "文件操作",
+          "风险提示"
+        ],
+        "en": [
+          "Check a file operation for accidental data deletion",
+          "File operation",
+          "Risk warning"
+        ]
+      }
+    ]
   },
   "plugins": [
     {

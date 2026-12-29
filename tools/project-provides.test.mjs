@@ -504,9 +504,11 @@ test('the local rebuild reads provides and committer time from the exact tagged 
   assert.equal(plugin.name, name)
   assert.deepEqual(plugin.versions, [{ ...entry, engines: { agh: '>=1.2.0' } }])
   for (const featured of [[name, 'official:@future/another-tool'], []]) {
-    f.put('docs/index.json', json({ ...rebuilt, metadata: { featured } }))
+    const showcases = [{ id: name, icon: 'code', en: ['a', 'b', 'c'], zh: ['甲', '乙', '丙'] }]
+    f.put('docs/index.json', json({ ...rebuilt, metadata: { featured, showcases } }))
     ok(await f.node('tools/build-index.mjs', f.root))
     assert.deepEqual(JSON.parse(f.read()).metadata.featured, featured)
+    assert.deepEqual(JSON.parse(f.read()).metadata.showcases, showcases)
   }
   assert.equal(existsSync(f.sentinel), false)
   assert.deepEqual(f.requests, [])

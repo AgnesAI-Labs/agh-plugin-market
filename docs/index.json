@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "@wxg-prc-cpg/browser-skill-plugin",
+        "icon": "globe",
+        "zh": [
+          "用 BrowserSkill 打开测试页并确认搜索框是否可见",
+          "测试页面",
+          "可见性检查"
+        ],
+        "en": [
+          "Open the test page with BrowserSkill and check if search is visible",
+          "Test page",
+          "Visibility check"
+        ],
+        "factoryDigest": "5d2a24178cbee63a55610fc01be2de53140f68981e58acdc71872df701d8d9e9"
       }
     ],
     "sortKeys": {}
@@ -4897,6 +4912,49 @@
             "type": "git",
             "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "78939eb038908118d57b7203db13ad9b379d4bd6"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@wxg-prc-cpg/browser-skill-plugin",
+      "title": {
+        "en": "@wxg-prc-cpg/browser-skill-plugin",
+        "zh-cn": "@wxg-prc-cpg/browser-skill-plugin"
+      },
+      "description": {
+        "en": "Bundles the BrowserSkill browser-automation skill (bsk CLI) as an AGH plugin, with PATH healing and setup guidance",
+        "zh-cn": "Bundles the BrowserSkill browser-automation skill (bsk CLI) as an AGH plugin, with PATH healing and setup guidance"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "browserskill",
+          "browser-automation",
+          "skill"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.7.1",
+          "publishTimestamp": 1797940018,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "907da114a37ba9b0a6883d11e98838820b728388"
           },
           "engines": {
             "agh": ">=0.1.0 <0.2.0"

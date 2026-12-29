@@ -2558,6 +2558,21 @@
       },
       "versions": [
         {
+          "version": "2.18.0",
+          "publishTimestamp": 1798168548,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "0c1996a243c9de70fd66ab7f99fd732016ebda81"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        },
+        {
           "version": "2.17.0",
           "publishTimestamp": 1797585175,
           "source": {

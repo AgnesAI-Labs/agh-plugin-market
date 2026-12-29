@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-bili-humanism",
+        "icon": "file-text",
+        "zh": [
+          "把这段观察整理成证据信笺，区分原话和个人理解",
+          "观察摘录",
+          "证据信笺"
+        ],
+        "en": [
+          "Turn these observations into an evidence note separating quotes from interpretation",
+          "Observations",
+          "Evidence note"
+        ],
+        "factoryDigest": "e340d46b5e0a53f0ec494224d2137a34caa3294bf9494b5079c84fa0d1ce7225"
       }
     ],
     "sortKeys": {}
@@ -4903,6 +4918,46 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-bili-humanism",
+      "title": {
+        "en": "agh-bili-humanism",
+        "zh-cn": "agh-bili-humanism"
+      },
+      "description": {
+        "en": "用多彩的人类世界训练 AGH 人格：证据信笺、专用人格札记与人类授权的账号写入",
+        "zh-cn": "用多彩的人类世界训练 AGH 人格：证据信笺、专用人格札记与人类授权的账号写入"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.11.6",
+          "publishTimestamp": 1798114069,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "69f406354c8805b1a3b9a8a7a4833e4d2d1fa6e9"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool"
           ]
         }
       ]

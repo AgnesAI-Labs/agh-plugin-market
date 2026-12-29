@@ -871,6 +871,27 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "@wenbin_wb/agh-bridge",
+        "icon": "globe",
+        "zh": [
+          "检查同一局域网内手机访问工作区需要哪些连接设置",
+          "局域网环境",
+          "连接步骤"
+        ],
+        "en": [
+          "Check what a phone on the same LAN needs to reach my workspace",
+          "LAN setup",
+          "Connection steps"
+        ],
+        "gallery": [
+          {
+            "thumb": "8fc6923ccb996adc1505cfa32c7305755ce73c115edd2901ae633e8feb79ae9a",
+            "src": "3a4307b81122d539d466402b4d917447386fd867750281c0f71f8ffaa91c6d83"
+          }
+        ],
+        "factoryDigest": "338adc23c3ce4e30935ef3fb5cc2a480621c8fdab21ddb754920c958ffe7eaf3"
       }
     ],
     "sortKeys": {}
@@ -4903,6 +4924,60 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@wenbin_wb/agh-bridge",
+      "title": {
+        "en": "@wenbin_wb/agh-bridge",
+        "zh-cn": "@wenbin_wb/agh-bridge"
+      },
+      "description": {
+        "en": "AGH 远程连接插件：一键局域网/公网访问工作区（前置代理 + Cloudflare 隧道）与微信 / QQ / 飞书 / Telegram 机器人网关，自带鉴权、SSE 保活、移动端页面适配与隧道自动重启。",
+        "zh-cn": "AGH 远程连接插件：一键局域网/公网访问工作区（前置代理 + Cloudflare 隧道）与微信 / QQ / 飞书 / Telegram 机器人网关，自带鉴权、SSE 保活、移动端页面适配与隧道自动重启。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "remote",
+          "tunnel",
+          "cloudflare",
+          "mobile",
+          "wechat",
+          "qq",
+          "feishu",
+          "telegram",
+          "二维码",
+          "远程连接"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "2.17.13",
+          "publishTimestamp": 1797898526,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "605392325c0115aba21e7b7c2b4a720987f9dad8"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "service",
+            "ui"
           ]
         }
       ]

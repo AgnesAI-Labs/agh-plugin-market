@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-coding-tools-mcp",
+        "icon": "code",
+        "zh": [
+          "列出编码运行时可用的 MCP 工具，指出哪些适合查看项目文件",
+          "编码工具服务",
+          "工具清单"
+        ],
+        "en": [
+          "List the coding runtime MCP tools and identify those for inspecting project files",
+          "Coding runtime",
+          "Tool list"
+        ],
+        "factoryDigest": "4746a525e9eea35cc3c9ff6fcda89fcb424e3ad9c3d8d13d16136eedf4f2450e"
       }
     ],
     "sortKeys": {}
@@ -4903,6 +4918,51 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-coding-tools-mcp",
+      "title": {
+        "en": "agh-coding-tools-mcp",
+        "zh-cn": "agh-coding-tools-mcp"
+      },
+      "description": {
+        "en": "AGH 社区插件：把 coding-tools-mcp 这个 model-neutral 编码代理运行时 MCP 服务接入 AGH，并提供启动器运行环境自检。",
+        "zh-cn": "AGH 社区插件：把 coding-tools-mcp 这个 model-neutral 编码代理运行时 MCP 服务接入 AGH，并提供启动器运行环境自检。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "mcp",
+          "model-context-protocol",
+          "coding-agent",
+          "launcher"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797588726,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "4360b57a54566a6d3de754202e617df3a7f79021"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool"
           ]
         }
       ]

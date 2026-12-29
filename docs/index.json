@@ -11,7 +11,23 @@
   "metadata": {
     "categories": {},
     "labels": {},
-    "sortKeys": {}
+    "sortKeys": {},
+    "showcases": [
+      {
+        "id": "@leozhang325/media-desk",
+        "icon": "sparkles",
+        "zh": [
+          "把书展灵感扩写成口播脚本和分镜",
+          "活动灵感",
+          "口播分镜"
+        ],
+        "en": [
+          "Turn a book fair idea into narration and a storyboard",
+          "Event idea",
+          "Storyboard"
+        ]
+      }
+    ]
   },
   "plugins": [
     {

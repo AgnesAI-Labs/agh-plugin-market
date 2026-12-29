@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "@agh-android/agh-android-bridge",
+        "icon": "code",
+        "zh": [
+          "说明安卓浏览器桥如何把网页请求转交给原生客户端",
+          "网页请求",
+          "桥接流程"
+        ],
+        "en": [
+          "Trace how the Android browser bridge hands a page request to the native client",
+          "Page request",
+          "Bridge flow"
+        ],
+        "factoryDigest": "0ca29a630e5fa6b8cb3753870d7c4f14663fcd95b7b73220eeab64465eee849e"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4917,47 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@agh-android/agh-android-bridge",
+      "title": {
+        "en": "@agh-android/agh-android-bridge",
+        "zh-cn": "@agh-android/agh-android-bridge"
+      },
+      "description": {
+        "en": "Shared native browser transport for the AGH Android mobile host: framed IPC to the application-private native socket plus native capability reporting.",
+        "zh-cn": "Shared native browser transport for the AGH Android mobile host: framed IPC to the application-private native socket plus native capability reporting."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.3.0",
+          "publishTimestamp": 1797594134,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "440253e7ed34709677350fa1976d3f346b0554fd"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "@linxin666/agh-client-ui-task-board-team",
+        "icon": "code",
+        "zh": [
+          "用「@linxin666/agh-client-ui-task-board-team」演示team_hub_status，说明输入和结果",
+          "team_hub_status",
+          "team_hub_status 使用示例"
+        ],
+        "en": [
+          "Show how to use @linxin666/agh-client-ui-task-board-team for team_hub_status with sample input and output",
+          "team_hub_status",
+          "team_hub_status walkthrough"
+        ],
+        "factoryDigest": "9c4217631d707a45bb93840587d4e2c25a16fda907e54c049470d7c25c8eb109"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4917,47 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@linxin666/agh-client-ui-task-board-team",
+      "title": {
+        "en": "@linxin666/agh-client-ui-task-board-team",
+        "zh-cn": "@linxin666/agh-client-ui-task-board-team"
+      },
+      "description": {
+        "en": "Team collaboration provider for the Agnes Harness task board: register this host with a team hub, claim issues assigned to its bound members under a lease, settle the execution verdict back, and exchange comments and decision questions with the team reviewer.",
+        "zh-cn": "Team collaboration provider for the Agnes Harness task board: register this host with a team hub, claim issues assigned to its bound members under a lease, settle the execution verdict back, and exchange comments and decision questions with the team reviewer."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.41",
+          "publishTimestamp": 1798539762,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "1e4a5b617f72930a5f9f1254b1af884f5a32096b"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

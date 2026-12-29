@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "aghmarket",
+        "icon": "globe",
+        "zh": [
+          "在社区目录找会话归档插件，给出安装和验证命令",
+          "会话归档",
+          "安装指南"
+        ],
+        "en": [
+          "Find a session archiving plugin and show how to install and verify it",
+          "Session archive",
+          "Install guide"
+        ],
+        "factoryDigest": "08cc070b2c518237a2ce7b7403acaa1d02169172841706fa656128559c529992"
       }
     ],
     "sortKeys": {}
@@ -4897,6 +4912,51 @@
             "type": "git",
             "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "78939eb038908118d57b7203db13ad9b379d4bd6"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "aghmarket",
+      "title": {
+        "en": "aghmarket",
+        "zh-cn": "aghmarket"
+      },
+      "description": {
+        "en": "在对话里逛社区插件目录：按关键词或分类找到插件、看清它做什么，再拿宿主自己的安装命令装好并验证。只读目录，不擅自安装。 · Browse the curated community plugin catalog from chat: find a plugin, read what it does, then install it with the host's own package manager and verify it loaded.",
+        "zh-cn": "在对话里逛社区插件目录：按关键词或分类找到插件、看清它做什么，再拿宿主自己的安装命令装好并验证。只读目录，不擅自安装。 · Browse the curated community plugin catalog from chat: find a plugin, read what it does, then install it with the host's own package manager and verify it loaded."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "marketplace",
+          "market",
+          "plugin-manager",
+          "catalog",
+          "discovery"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.88.4",
+          "publishTimestamp": 1797516008,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "f03f33431772f2eed49c7edf89ded5f5fc09a56b"
           },
           "engines": {
             "agh": ">=0.1.0 <0.2.0"

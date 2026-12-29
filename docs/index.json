@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "polaris-plugin-hello",
+        "icon": "message-square",
+        "zh": [
+          "用“测试小组”试跑问候工具，查看返回的欢迎语",
+          "测试小组",
+          "欢迎语"
+        ],
+        "en": [
+          "Try the greeting tool with the name Test Team and show its reply",
+          "Test Team",
+          "Greeting"
+        ],
+        "factoryDigest": "a6139b161a5b2a4606245dcdef61f3f9f7f47bddec049d6dc399ddbf1479deb2"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4917,53 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "polaris-plugin-hello",
+      "title": {
+        "en": "polaris-plugin-hello",
+        "zh-cn": "polaris-plugin-hello"
+      },
+      "description": {
+        "en": "Minimal hello panel plugin for AGH, ported from the Polaris seed template: one configurable greeting exposed as read-only tools, two query services and a short usage skill.",
+        "zh-cn": "Minimal hello panel plugin for AGH, ported from the Polaris seed template: one configurable greeting exposed as read-only tools, two query services and a short usage skill."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "hello",
+          "panel",
+          "template",
+          "seed-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797893548,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "bd22e2ff00c515756feff3dcf91c4144c024fc5a"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "service",
             "skills"
           ]
         }

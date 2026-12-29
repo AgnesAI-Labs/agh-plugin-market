@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-see-now",
+        "icon": "sparkles",
+        "zh": [
+          "把演示屏幕里发生变化的画面拼成一张过程图",
+          "测试屏幕",
+          "关键帧拼图"
+        ],
+        "en": [
+          "Combine changed frames from a demo screen into a single contact sheet",
+          "Demo screen",
+          "Key frames"
+        ],
+        "factoryDigest": "2c9d489155820a200e7dae1e126cfcaa2207dff87dab6dbc07db6675b68b8ea4"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4917,54 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-see-now",
+      "title": {
+        "en": "agh-see-now",
+        "zh-cn": "agh-see-now"
+      },
+      "description": {
+        "en": "让 AI 实时看见屏幕或摄像头：按画面变化挑帧，只把变了的那些帧拼成一张图。",
+        "zh-cn": "让 AI 实时看见屏幕或摄像头：按画面变化挑帧，只把变了的那些帧拼成一张图。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "screen-capture",
+          "vision",
+          "ffmpeg",
+          "realtime",
+          "token-efficient",
+          "multimodal"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.2",
+          "publishTimestamp": 1797634235,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "a1a3540f5aa03fe2c0d1860ae70a6fbadebd8349"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

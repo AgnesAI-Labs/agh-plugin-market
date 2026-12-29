@@ -166,3 +166,5 @@ https://github.com/AgnesAI-Labs/agh-plugins @yunmiao/studymate
 # pin: https://github.com/AgnesAI-Labs/agh-plugins @yunmiao/studymate 2.2.0 d5e9107a098e154328042ec76d5d0310fa589046
 https://github.com/AgnesAI-Labs/agh-plugins dingtalk-message
 # pin: https://github.com/AgnesAI-Labs/agh-plugins dingtalk-message 0.3.0 78939eb038908118d57b7203db13ad9b379d4bd6
+https://github.com/AgnesAI-Labs/agh-plugins agh-desktop-office
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-desktop-office 0.1.0 4d93b6a099a5a2b0868feeab68310f4d204df3be

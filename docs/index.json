@@ -871,6 +871,27 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-desktop-office",
+        "icon": "file-text",
+        "zh": [
+          "在 Office 模板库里找一份发布会会议纪要模板",
+          "会议纪要",
+          "Word 模板"
+        ],
+        "en": [
+          "Find a Word meeting minutes template for a launch event",
+          "Meeting minutes",
+          "Word template"
+        ],
+        "gallery": [
+          {
+            "thumb": "03d56c9ee3789556e9561e101f898a24ca8414da89a3ce7d43f59c481dc5d12c",
+            "src": "8a8211da8b1627eaf7f1aecd1e237a23a74d1eb914cbcae101013312d2b62833"
+          }
+        ],
+        "factoryDigest": "22d1a357c74df8cd7b3ecea2975a8796a392b3a6ebbd40a1c20b8df472412614"
       }
     ],
     "sortKeys": {}
@@ -4903,6 +4924,54 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-desktop-office",
+      "title": {
+        "en": "agh-desktop-office",
+        "zh-cn": "agh-desktop-office"
+      },
+      "description": {
+        "en": "Bundled Word and Excel Office templates with paragraph-level editing and seven business writing skills for AGH.",
+        "zh-cn": "Bundled Word and Excel Office templates with paragraph-level editing and seven business writing skills for AGH."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "office",
+          "docx",
+          "xlsx",
+          "templates",
+          "skills"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798456787,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "4d93b6a099a5a2b0868feeab68310f4d204df3be"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "ui"
           ]
         }
       ]

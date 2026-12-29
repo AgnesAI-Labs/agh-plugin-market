@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "@linxin666/agh-ssh",
+        "icon": "code",
+        "zh": [
+          "列出已配置的 SSH 主机，确认测试机别名",
+          "主机配置",
+          "主机清单"
+        ],
+        "en": [
+          "List configured SSH hosts to find the test server alias",
+          "SSH config",
+          "Host list"
+        ],
+        "factoryDigest": "ff26c92a12f7fd21773a2eba7596e56497f49ce66c22871c7226d9f0dcbe46e7"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4917,47 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@linxin666/agh-ssh",
+      "title": {
+        "en": "@linxin666/agh-ssh",
+        "zh-cn": "@linxin666/agh-ssh"
+      },
+      "description": {
+        "en": "Remote SSH operations for Agnes Harness: a host registry (import from ~/.ssh/config), agent tools for exec / upload / download / local port-forward tunnels / cluster execution, driven by the system OpenSSH client.",
+        "zh-cn": "Remote SSH operations for Agnes Harness: a host registry (import from ~/.ssh/config), agent tools for exec / upload / download / local port-forward tunnels / cluster execution, driven by the system OpenSSH client."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.41",
+          "publishTimestamp": 1798528582,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "297efdb263a78d678d24aec48bf3f35dbb2815f2"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

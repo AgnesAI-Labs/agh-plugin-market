@@ -11,7 +11,29 @@
   "metadata": {
     "categories": {},
     "labels": {},
-    "sortKeys": {}
+    "sortKeys": {},
+    "showcases": [
+      {
+        "id": "@leozhang325/fact-memory",
+        "icon": "file-text",
+        "zh": [
+          "检索上次保存的书展时间和地点",
+          "书展关键词",
+          "事实记录"
+        ],
+        "en": [
+          "Retrieve the saved time and venue of a book fair",
+          "Book fair query",
+          "Saved facts"
+        ],
+        "gallery": [
+          {
+            "src": "9d02ffaebe78a277afb5d3a52bfcd19230c73d3716b460ffbcc990785cb06f4f",
+            "thumb": "fcaf76d569d5968d148ce3ecf1b0c40f4111b13e795f9b1869871ec59aa2f33c"
+          }
+        ]
+      }
+    ]
   },
   "plugins": [
     {

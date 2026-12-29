@@ -871,6 +871,27 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "@runzhliu/agh-alertmanager",
+        "icon": "send",
+        "zh": [
+          "根据磁盘空间告警拟定处理计划，先不发送群消息",
+          "磁盘告警",
+          "待确认计划"
+        ],
+        "en": [
+          "Draft a response plan for a disk space alert without notifying the group",
+          "Disk alert",
+          "Draft plan"
+        ],
+        "gallery": [
+          {
+            "thumb": "cee8712ad06e18363e6813228b7e305aaa0dce94ccc7f4fdec54bd93a6eb9cd4",
+            "src": "fe0cd30d37022fbebbd8d8fd01073bdacdc8c726a6f0742b78e7fb5abb2c3121"
+          }
+        ],
+        "factoryDigest": "745947732e82d94ef86cebe7d15a1f9083e9da2766aff9c2a1e1e49c4e8f939c"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4923,47 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@runzhliu/agh-alertmanager",
+      "title": {
+        "en": "@runzhliu/agh-alertmanager",
+        "zh-cn": "@runzhliu/agh-alertmanager"
+      },
+      "description": {
+        "en": "Alertmanager incident intake, durable plans and controlled group dispatch for Agnes Harness.",
+        "zh-cn": "Alertmanager incident intake, durable plans and controlled group dispatch for Agnes Harness."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798004635,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "568ff27095acfc80b569ac035e908f062444b055"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

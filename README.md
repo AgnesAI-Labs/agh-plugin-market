@@ -7,6 +7,12 @@ The official plugin market index of [Agnes Harness](https://github.com/AgnesAI-L
 - `plugins.txt`: one source per line. Shared releases also identify their full package name.
 - `docs/index.json`: the published index, served through GitHub Pages. AGH's **Plugins → Market** reads it.
 
+## Manage featured plugins
+
+On a branch in this repository, market maintainers edit only the top-level `metadata.featured` in [docs/index.json](docs/index.json). List distinct IDs in display order. Use the exact indexed `name` for a market plugin. For any built-in or official plugin, prefix its full package name with `official:`, for example `official:@agnes/browser`. Mix both sources freely. Clients skip unavailable host entries without promoting same-named packages from other sources. A missing or empty list means no featured plugins. Move entries to reorder, remove an entry to stop featuring it before delisting, or set `[]` to clear. There is no count limit. The existing 2 MiB index limit still applies.
+
+Submit a separate PR to `main` for human review. After merge and Pages publication, refresh the market in an updated AGH client. Featured cards lead the default Discover view. Search, filters, personal favorites and installation permissions stay unchanged. Plugin manifests, listing submissions, automatic releases and external forks cannot set placement.
+
 ## Format
 
 `index.json` follows format 1 of the DeepSeek Harness plugin market index (`packages/util/plugin-market-index` in DSH), so the same readers and validators apply. There are four AGH-specific differences:

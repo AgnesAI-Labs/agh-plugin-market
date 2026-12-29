@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "@linxin666/agh-client-ui-browser-view",
+        "icon": "globe",
+        "zh": [
+          "列出浏览器标签页，确认要查看的页面",
+          "浏览器会话",
+          "标签页列表"
+        ],
+        "en": [
+          "List browser tabs to identify the page to inspect",
+          "Browser session",
+          "Open tabs"
+        ],
+        "factoryDigest": "9953e43b46dfe8d638de259b45eb3bc2179424a9c5fccd2e8cb3ab1e8bdd2574"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4917,52 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@linxin666/agh-client-ui-browser-view",
+      "title": {
+        "en": "@linxin666/agh-client-ui-browser-view",
+        "zh-cn": "@linxin666/agh-client-ui-browser-view"
+      },
+      "description": {
+        "en": "Live browser view for AGH: agent-driven CDP browser with page snapshot, ref-targeted actions, console/network readback and screenshots returned as image blocks.",
+        "zh-cn": "Live browser view for AGH: agent-driven CDP browser with page snapshot, ref-targeted actions, console/network readback and screenshots returned as image blocks."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "browser",
+          "cdp",
+          "chromium",
+          "screenshot",
+          "automation"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.41",
+          "publishTimestamp": 1798476175,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "16870f8f51efacae29f7b67a6fbe71becffbcf19"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

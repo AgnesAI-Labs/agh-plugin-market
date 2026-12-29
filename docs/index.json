@@ -3381,6 +3381,322 @@
           ]
         }
       ]
+    },
+    {
+      "name": "agh-reverse-skill",
+      "title": {
+        "en": "agh-reverse-skill",
+        "zh-cn": "agh-reverse-skill"
+      },
+      "description": {
+        "en": "Complete reverse-skill (88 bundled skills) for AGH — authorized reverse engineering, pentesting and security research skill pack.",
+        "zh-cn": "Complete reverse-skill (88 bundled skills) for AGH — authorized reverse engineering, pentesting and security research skill pack."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "reverse-engineering",
+          "pentest",
+          "security-research",
+          "ctf",
+          "skill"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.2.2",
+          "publishTimestamp": 1797674879,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "5f2b0f0a3307a66682267434da2c69be5de50f39"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-claude-style",
+      "title": {
+        "en": "agh-claude-style",
+        "zh-cn": "agh-claude-style"
+      },
+      "description": {
+        "en": "Claude Code Desktop 风格配色主题：AGH Web 界面的六套配色方案、皮肤 CSS 与主题工具",
+        "zh-cn": "Claude Code Desktop 风格配色主题：AGH Web 界面的六套配色方案、皮肤 CSS 与主题工具"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "theme",
+          "palette",
+          "claude",
+          "claude-code",
+          "desktop-theme",
+          "web-ui"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.23.4",
+          "publishTimestamp": 1797633526,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "65bf64a4161f9cdef8ae9986dc384bfa551e16ae"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-campaign-memory",
+      "title": {
+        "en": "agh-campaign-memory",
+        "zh-cn": "agh-campaign-memory"
+      },
+      "description": {
+        "en": "战役记忆（campaign memory）：九模式的跨会话打法资产库——模型侧写/检索/全文/清单/删除七个记忆工具，按模式作用域跨会话沉淀；开场召回块（<agh-campaign-memory> 标记）给出本工作区高频记忆；FTS5 trigram 多词 OR 检索、bm25×30 天热度半衰混排、预览截断+全文按需读取、命中即计数；detect 30 天 / fingerprint 180 天时效与过期清理、同题刷新带回执、工作区超限冷淘汰归档。",
+        "zh-cn": "战役记忆（campaign memory）：九模式的跨会话打法资产库——模型侧写/检索/全文/清单/删除七个记忆工具，按模式作用域跨会话沉淀；开场召回块（<agh-campaign-memory> 标记）给出本工作区高频记忆；FTS5 trigram 多词 OR 检索、bm25×30 天热度半衰混排、预览截断+全文按需读取、命中即计数；detect 30 天 / fingerprint 180 天时效与过期清理、同题刷新带回执、工作区超限冷淘汰归档。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agh",
+          "campaign-memory",
+          "session-scoped",
+          "memory"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.2.0",
+          "publishTimestamp": 1797620388,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "79a7ad81cb499b1db1e5a5c27ae25c75c0080b3e"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-remote-engine",
+      "title": {
+        "en": "agh-remote-engine",
+        "zh-cn": "agh-remote-engine"
+      },
+      "description": {
+        "en": "远程电脑客户端协议引擎：配对邀请解析、加密配对、线路探测、绑定仓库与选路通道表，供 AGH 侧车与智能体工具共用。",
+        "zh-cn": "远程电脑客户端协议引擎：配对邀请解析、加密配对、线路探测、绑定仓库与选路通道表，供 AGH 侧车与智能体工具共用。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "remote-computer",
+          "client-protocol",
+          "e2ee",
+          "pairing"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797609334,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "4429f4adacc10b709d79a57697d68503bacc4fce"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-free-search-research-deepresearch",
+      "title": {
+        "en": "agh-free-search-research-deepresearch",
+        "zh-cn": "agh-free-search-research-deepresearch"
+      },
+      "description": {
+        "en": "Deep research method for AGH: plans 3-6 non-overlapping sub-questions into a cited-report brief and normalizes the finished report into a deduplicated source list.",
+        "zh-cn": "Deep research method for AGH: plans 3-6 non-overlapping sub-questions into a cited-report brief and normalizes the finished report into a deduplicated source list."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agh",
+          "free-search",
+          "deep-research",
+          "research",
+          "agent"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797578774,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "739580fb46426f69d107894314e0aa3e20897299"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "100x-engineer-skill",
+      "title": {
+        "en": "100x-engineer-skill",
+        "zh-cn": "100x-engineer-skill"
+      },
+      "description": {
+        "en": "Skill playbooks that plan the work before coding and prove it works before calling it done.",
+        "zh-cn": "Skill playbooks that plan the work before coding and prove it works before calling it done."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agent-skills",
+          "skills",
+          "planning",
+          "verification",
+          "prototype",
+          "code-review"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1798204594,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "964bfe6f2a0e3c3cf1283320dfb303031a11a0d5"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "helloagents",
+      "title": {
+        "en": "helloagents",
+        "zh-cn": "helloagents"
+      },
+      "description": {
+        "en": "HelloAGENTS 工作流技能包：为 AGH 提供 14 个按任务激活的质量技能、命令式工作流入口（ask/auto/plan/build/qa/prd/init/commit 等）与项目知识库规范。",
+        "zh-cn": "HelloAGENTS 工作流技能包：为 AGH 提供 14 个按任务激活的质量技能、命令式工作流入口（ask/auto/plan/build/qa/prd/init/commit 等）与项目知识库规范。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "3.1.9",
+          "publishTimestamp": 1797649879,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "c261f8f327208030c3b9c02d626646f3e0995929"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
     }
   ]
 }

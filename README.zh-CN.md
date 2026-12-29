@@ -178,5 +178,12 @@
 | [&#64;michengai&#47;agh&#45;archive&#45;manager](https://github.com/AgnesAI-Labs/agh-plugins) | `@michengai/agh-archive-manager` | `1.10.3` |
 | [agh&#45;craft&#45;anything](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-craft-anything` | `0.7.3` |
 | [&#64;michengai&#47;agh&#45;skills&#45;manager](https://github.com/AgnesAI-Labs/agh-plugins) | `@michengai/agh-skills-manager` | `1.5.19` |
+| [agh&#45;reverse&#45;skill](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-reverse-skill` | `1.2.2` |
+| [agh&#45;claude&#45;style](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-claude-style` | `0.23.4` |
+| [agh&#45;campaign&#45;memory](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-campaign-memory` | `1.2.0` |
+| [agh&#45;remote&#45;engine](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-remote-engine` | `0.1.0` |
+| [agh&#45;free&#45;search&#45;research&#45;deepresearch](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-free-search-research-deepresearch` | `0.1.0` |
+| [100x&#45;engineer&#45;skill](https://github.com/AgnesAI-Labs/agh-plugins) | `100x-engineer-skill` | `0.2.0` |
+| [helloagents](https://github.com/AgnesAI-Labs/agh-plugins) | `helloagents` | `3.1.9` |
 
 <!-- market-catalog:end -->

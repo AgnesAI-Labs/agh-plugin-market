@@ -17,6 +17,486 @@
     ],
     "showcases": [
       {
+        "id": "agh-super-kanban",
+        "icon": "file-text",
+        "zh": [
+          "把本轮交付整理成看板，标出受阻任务和验收证据",
+          "交付记录",
+          "四列任务看板"
+        ],
+        "en": [
+          "Organize this delivery into a kanban board with blockers and acceptance evidence",
+          "Delivery notes",
+          "Four-column board"
+        ],
+        "factoryDigest": "16340f8bda2b640dbabb5da0cb19d2f2c385a9074f349d9fba6059b677e97313"
+      },
+      {
+        "id": "agh-engramory",
+        "icon": "file-text",
+        "zh": [
+          "把项目启动约定保存成 Markdown 记忆，并检查索引",
+          "启动约定",
+          "记忆与索引"
+        ],
+        "en": [
+          "Save the project startup convention as Markdown memory and check its index",
+          "Startup notes",
+          "Indexed memory"
+        ],
+        "factoryDigest": "0c781486570e375f38faf7e90ae536337bee21751906fe1b0fe2a5bd29be4d32"
+      },
+      {
+        "id": "@ayanehana/agh-reasoning-effort",
+        "icon": "sparkles",
+        "zh": [
+          "对照当前模型家族查看支持的推理强度档位",
+          "模型家族",
+          "推理档位"
+        ],
+        "en": [
+          "Check which reasoning effort levels are available for this model family",
+          "Model family",
+          "Effort levels"
+        ],
+        "factoryDigest": "579005a9a584a7d6593e7bc32f64308a0ee9fc53a7275a2d34d8d64325eacecc"
+      },
+      {
+        "id": "agh-config-manager",
+        "icon": "file-text",
+        "zh": [
+          "迁移到新电脑前备份 AGH 配置，说明恢复步骤",
+          "当前配置",
+          "备份与恢复指南"
+        ],
+        "en": [
+          "Back up AGH settings before moving to a new computer and explain how to restore them",
+          "Current settings",
+          "Backup and guide"
+        ],
+        "factoryDigest": "40f5e4304a4d74ea0ac06740b4e760898cdfc2a5a36797ed1871a507898f3c57"
+      },
+      {
+        "id": "terrain",
+        "icon": "code",
+        "zh": [
+          "在 Terrain 项目知识中检索登录模块的历史决策",
+          "登录模块",
+          "相关决策"
+        ],
+        "en": [
+          "Search Terrain project knowledge for earlier decisions about sign-in",
+          "Sign-in module",
+          "Decision records"
+        ],
+        "factoryDigest": "47c8a53ac2dd1da4fa46d7cfa1f3a267e867ab5b1c72741dc31ff109760d6d28"
+      },
+      {
+        "id": "100x-engineer-skill",
+        "icon": "code",
+        "zh": [
+          "为缓存改造先写实施计划，再列出上线前需要的验证证据",
+          "缓存改造",
+          "计划与验收项"
+        ],
+        "en": [
+          "Plan a cache change before coding and specify the evidence needed before release",
+          "Cache change",
+          "Plan and checks"
+        ],
+        "factoryDigest": "83e667e70334e2489071b9f28916c189c8e037a7dba0dbfacbc0614f8003e7a5"
+      },
+      {
+        "id": "agh-research-report",
+        "icon": "file-text",
+        "zh": [
+          "将调研资料编成报告，让每条核心结论都能追溯到证据",
+          "调研资料",
+          "可核验报告"
+        ],
+        "en": [
+          "Build a research report linking each main finding to its supporting evidence",
+          "Research notes",
+          "Traceable report"
+        ],
+        "factoryDigest": "96438e6e638971052fe7ccb6358322fc2f49471181418073dce62de33266d2bd"
+      },
+      {
+        "id": "@mengbot/mem",
+        "icon": "file-text",
+        "zh": [
+          "将部署流程整理成一张本地 Markdown 知识卡",
+          "部署笔记",
+          "知识卡片"
+        ],
+        "en": [
+          "Save deployment notes as a knowledge card in the local Markdown vault",
+          "Deployment notes",
+          "Knowledge card"
+        ],
+        "factoryDigest": "bb561de3ea2e8b41ce270aa9016009346a717ae971002dcda6676fa377e44eef"
+      },
+      {
+        "id": "agh-notify-me",
+        "icon": "send",
+        "zh": [
+          "配置任务需要审批时的系统通知，并说明如何测试",
+          "审批事件",
+          "通知配置"
+        ],
+        "en": [
+          "Set up desktop notifications for approval requests and explain how to test them",
+          "Approval event",
+          "Notification setup"
+        ],
+        "factoryDigest": "5af849a25457f081a7375a81e3238455c8ac26a7bddbcb21ab9ffc4f150f36e3"
+      },
+      {
+        "id": "agh-bloom-theme",
+        "icon": "sparkles",
+        "zh": [
+          "从 Bloom 配色中选一款适合夜间阅读的深色主题",
+          "夜间阅读",
+          "深色配色方案"
+        ],
+        "en": [
+          "Pick a dark Bloom palette for reading at night",
+          "Night reading",
+          "Dark palette"
+        ],
+        "factoryDigest": "1582d1077e4d970955c280ac05cf86870799bbf5b966356bbc78327af31f028f"
+      },
+      {
+        "id": "@agh-plugin-hub/schemas",
+        "icon": "code",
+        "zh": [
+          "查出插件包定义里必填的字段，对照示例检查缺项",
+          "插件包示例",
+          "缺失字段"
+        ],
+        "en": [
+          "Compare a sample bundle with its schema and list missing required fields",
+          "Sample bundle",
+          "Missing fields"
+        ],
+        "factoryDigest": "4db644bacab356657d087ffa87a1745305d301f9e908755a57eb49814ffd6f31"
+      },
+      {
+        "id": "agh-liketavern",
+        "icon": "message-square",
+        "zh": [
+          "载入旅店老板角色卡和小镇世界书，开始一段对话",
+          "角色卡与世界书",
+          "角色对话"
+        ],
+        "en": [
+          "Load the innkeeper card and town lorebook to start a conversation",
+          "Card and lorebook",
+          "Roleplay"
+        ],
+        "factoryDigest": "3091dc1c98dba1054469dc09dd44fc357e1e17166a43a5fe8760fa6ad3e6eb2f"
+      },
+      {
+        "id": "agh-status-rotator",
+        "icon": "message-square",
+        "zh": [
+          "预览任务运行时的状态栏短语，挑一个喜欢的词包",
+          "运行阶段",
+          "短语预览"
+        ],
+        "en": [
+          "Preview status phrases for a running task and choose a phrase pack",
+          "Running phase",
+          "Phrase preview"
+        ],
+        "factoryDigest": "606ae80c52381bdb6c938719bf5caf708ff81e160c9e7a7bced28400e7ff92da"
+      },
+      {
+        "id": "@open-pets/claude",
+        "icon": "sparkles",
+        "zh": [
+          "核对 Claude Code 完成任务时会触发哪种桌宠反应",
+          "任务完成事件",
+          "桌宠反应"
+        ],
+        "en": [
+          "Check how the pet reacts when a Claude Code task finishes",
+          "Task completion",
+          "Pet reaction"
+        ],
+        "factoryDigest": "d045e9d24eb4d737f80c6e63f9183c25658a8d4c3411de44c7796c05354ff6f7"
+      },
+      {
+        "id": "@michengai/agh-agency-agents",
+        "icon": "message-square",
+        "zh": [
+          "从专家目录中挑选适合评审移动端交互的角色",
+          "移动端交互",
+          "专家候选"
+        ],
+        "en": [
+          "Find specialists in the agency directory for reviewing mobile interactions",
+          "Mobile UX",
+          "Expert shortlist"
+        ],
+        "factoryDigest": "4981695f5a9d012ad6feb4a860663f9c051fd4e33195c2913e1df6f5d535654a"
+      },
+      {
+        "id": "@vibeinging/agh-canvas-tools",
+        "icon": "file-text",
+        "zh": [
+          "为当前会话的方案画布保存一版修订并列出版本记录",
+          "方案画布",
+          "修订记录"
+        ],
+        "en": [
+          "Save a revision of the session canvas and list its version history",
+          "Plan canvas",
+          "Version history"
+        ],
+        "factoryDigest": "08903fb71421fefd186bab23f60d724c61ad80c410ef880b43c8ac9b312373ff"
+      },
+      {
+        "id": "@michengai/agh-archive-manager",
+        "icon": "file-text",
+        "zh": [
+          "查找已归档的设计讨论并列出可恢复的会话",
+          "设计讨论",
+          "归档会话"
+        ],
+        "en": [
+          "Search archived design discussions and list sessions available to restore",
+          "Design discussion",
+          "Archived sessions"
+        ],
+        "factoryDigest": "ae757243ad3fa0957b81d9249948291633d5a8f60add79a93bea799adf2f1599"
+      },
+      {
+        "id": "@mebular/agh-plugin",
+        "icon": "message-square",
+        "zh": [
+          "在 Mebular 任务图中找出发布任务的前置依赖",
+          "发布任务",
+          "依赖关系"
+        ],
+        "en": [
+          "Find prerequisites for the release task in the Mebular task graph",
+          "Release task",
+          "Dependencies"
+        ],
+        "factoryDigest": "f713dfa9994d1194f29524ffa7454c9e8b1dd47de9fccda815d984af58f2b52e"
+      },
+      {
+        "id": "agh-craft-anything",
+        "icon": "code",
+        "zh": [
+          "分析我的示例页面，整理出可复用的布局和组件结构",
+          "自有示例页",
+          "组件结构"
+        ],
+        "en": [
+          "Analyze my sample page and outline its reusable layout and components",
+          "My sample page",
+          "Component outline"
+        ],
+        "factoryDigest": "6a2d9787a3c0eb0c9d786fcb8624e7ba8ce1899b22eded37ab5316ec354ffeea"
+      },
+      {
+        "id": "agh-reverse-skill",
+        "icon": "file-text",
+        "zh": [
+          "按主题整理随包技能目录，只列出文档名称与用途",
+          "技能目录",
+          "文档索引"
+        ],
+        "en": [
+          "Group bundled skill documents by topic and list their names and purposes",
+          "Skill catalog",
+          "Document index"
+        ],
+        "factoryDigest": "cd15926646e623d130a5c737abcc0988917a9111a4c8a30d8ba12d25b2e5462e"
+      },
+      {
+        "id": "managed-agents",
+        "icon": "globe",
+        "zh": [
+          "列出自托管 SandBase 运行时提供的智能体管理能力",
+          "运行时连接",
+          "可用操作"
+        ],
+        "en": [
+          "List agent management operations exposed by the self-hosted SandBase runtime",
+          "Runtime connection",
+          "Available operations"
+        ],
+        "factoryDigest": "66600f68962723a550126378429da82226737b98f97e6e6647866c7c4eaea8a8"
+      },
+      {
+        "id": "@michengai/agh-skills-manager",
+        "icon": "file-text",
+        "zh": [
+          "盘点工作区技能，按用途分组并找出重复项",
+          "工作区技能",
+          "分类清单"
+        ],
+        "en": [
+          "Inventory workspace skills, group them by purpose and flag duplicates",
+          "Workspace skills",
+          "Grouped inventory"
+        ],
+        "factoryDigest": "5fe5bb82ccce42be54bbab96972177e782c549873f5dcbd186a45bf11b56a72c"
+      },
+      {
+        "id": "google-trends-for-agent",
+        "icon": "globe",
+        "zh": [
+          "比较两个搜索词近一个月的 Google Trends 热度走势",
+          "两个关键词",
+          "趋势对比"
+        ],
+        "en": [
+          "Compare Google Trends interest for two queries over the past month",
+          "Two queries",
+          "Trend comparison"
+        ],
+        "factoryDigest": "296b5cb1e6798f7f555192c8cd83930986eac0602f725e1b698a227cab6282a2"
+      },
+      {
+        "id": "helloagents",
+        "icon": "code",
+        "zh": [
+          "为这次重构选择合适的质量检查技能，列出执行顺序",
+          "重构计划",
+          "检查步骤"
+        ],
+        "en": [
+          "Select quality skills for this refactor and order the checks",
+          "Refactor plan",
+          "Quality checks"
+        ],
+        "factoryDigest": "3320fc89f27e9dd7123a2d7206f12a3aa1206bf829e7797e35049c65d89f5495"
+      },
+      {
+        "id": "agh-claude-style",
+        "icon": "sparkles",
+        "zh": [
+          "列出桌面配色主题中的六个方案，挑一款适合夜间阅读的",
+          "夜间阅读",
+          "配色建议"
+        ],
+        "en": [
+          "Compare the six desktop palettes and suggest one for reading at night",
+          "Night reading",
+          "Palette choice"
+        ],
+        "factoryDigest": "55004ac486f8e0314260b7ea19fce4f2401fc8f0181c78dd7ed173431edf655c"
+      },
+      {
+        "id": "agh-campaign-memory",
+        "icon": "file-text",
+        "zh": [
+          "从过往战役记忆中找出解决构建超时的做法",
+          "构建超时",
+          "可复用经验"
+        ],
+        "en": [
+          "Search campaign memory for past approaches to build timeouts",
+          "Build timeout",
+          "Past tactics"
+        ],
+        "factoryDigest": "73310ef99e39cc7dea495ee48b2cd4e7304750fb99af573e88664e5fcf89229c"
+      },
+      {
+        "id": "agh-remote-engine",
+        "icon": "globe",
+        "zh": [
+          "解析模拟配对邀请，说明有哪些候选连接线路",
+          "测试邀请",
+          "线路列表"
+        ],
+        "en": [
+          "Parse a sample pairing invitation and list its candidate connection routes",
+          "Test invitation",
+          "Route list"
+        ],
+        "factoryDigest": "dc8571e26739fac3fdbaedb9b46ec383d7dac94ecfc42cca0a8f98f9dc72ff7a"
+      },
+      {
+        "id": "deeptide",
+        "icon": "code",
+        "zh": [
+          "把这张页面截图拆成需要逐像素核对的布局和样式项",
+          "界面截图",
+          "还原清单"
+        ],
+        "en": [
+          "Break a screen reference into layout and style checks for pixel accuracy",
+          "Screen reference",
+          "Fidelity checklist"
+        ],
+        "factoryDigest": "20fb802c9a79d3fe239082c206787f56c83d5dd9493d8683489695fbf7b0b805"
+      },
+      {
+        "id": "agh-computer-use-win",
+        "icon": "globe",
+        "zh": [
+          "在测试桌面查看当前浏览器窗口，列出页面上的操作按钮",
+          "测试窗口",
+          "可见控件"
+        ],
+        "en": [
+          "Inspect the browser in the test desktop and list the visible action buttons",
+          "Test window",
+          "Visible controls"
+        ],
+        "factoryDigest": "371c2ea06d41809e58fc626fd90baa3c19d690cc8fcf300346c56aebf312b4cd"
+      },
+      {
+        "id": "@yunmiao/studymate",
+        "icon": "file-text",
+        "zh": [
+          "用课程设计技能编排一周的线性代数入门练习",
+          "线性代数",
+          "七天学习计划"
+        ],
+        "en": [
+          "Design a week of introductory linear algebra exercises",
+          "Linear algebra",
+          "Study plan"
+        ],
+        "factoryDigest": "9d19ba4db6b820ecde610889860e6071ad65df2eb44320cbef74be71ea8e728b"
+      },
+      {
+        "id": "agh-free-search-research-deepresearch",
+        "icon": "globe",
+        "zh": [
+          "把城市通勤调研拆成互不重复的检索方向，标出证据缺口",
+          "通勤调研",
+          "检索计划"
+        ],
+        "en": [
+          "Plan distinct research tracks for urban commuting and flag evidence gaps",
+          "Commute study",
+          "Research plan"
+        ],
+        "factoryDigest": "f3a2c4332cde0d89b5e7cecbb714c917d3a4e89dca033fe50d209dc576a06daf"
+      },
+      {
+        "id": "dingtalk-message",
+        "icon": "send",
+        "zh": [
+          "把本周发布摘要整理成给钉钉群机器人的 Markdown 消息",
+          "发布摘要",
+          "钉钉消息草稿"
+        ],
+        "en": [
+          "Format this release summary as a Markdown draft for a DingTalk group bot",
+          "Release notes",
+          "Message draft"
+        ],
+        "factoryDigest": "f798b39427c1dc10ffa1c9ab0970081963aeaf6f25dad4b2f8911eb1d4c12988"
+      },
+      {
         "id": "@yuzigewmy/channel-dingtalk",
         "icon": "send",
         "zh": [

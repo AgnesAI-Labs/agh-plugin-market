@@ -2720,6 +2720,346 @@
           ]
         }
       ]
+    },
+    {
+      "name": "@ayanehana/agh-reasoning-effort",
+      "title": {
+        "en": "@ayanehana/agh-reasoning-effort",
+        "zh-cn": "@ayanehana/agh-reasoning-effort"
+      },
+      "description": {
+        "en": "Reasoning-effort guidance and model-family runner slider for AGH: known wire maps, paste-ready reasoningEfforts YAML, and 16-frame runner animation.",
+        "zh-cn": "Reasoning-effort guidance and model-family runner slider for AGH: known wire maps, paste-ready reasoningEfforts YAML, and 16-frame runner animation."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "reasoning-effort",
+          "thinking-level",
+          "model-selector",
+          "slider",
+          "ui"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.2",
+          "publishTimestamp": 1798352801,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "30327abf129be625f00156a8eea233820ce3e189"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "service",
+            "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-config-manager",
+      "title": {
+        "en": "agh-config-manager",
+        "zh-cn": "agh-config-manager"
+      },
+      "description": {
+        "en": "Backup, restore, import, migrate and sync your AGH configuration. AGH 配置一键备份、恢复、导入、迁移与同步插件。",
+        "zh-cn": "Backup, restore, import, migrate and sync your AGH configuration. AGH 配置一键备份、恢复、导入、迁移与同步插件。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "backup",
+          "restore",
+          "export",
+          "import",
+          "migrate",
+          "sync",
+          "configuration"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.18.0",
+          "publishTimestamp": 1798216453,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "102450fce160c898ca342b064aa051951fb0dc9f"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@mengbot/mem",
+      "title": {
+        "en": "@mengbot/mem",
+        "zh-cn": "@mengbot/mem"
+      },
+      "description": {
+        "en": "AGH 社区插件：本地 Markdown 记忆核心（Memory Eternal）。对话沉淀的知识卡落在本机 Markdown Vault，可 git 管理；模型通过 memory_vault_recall 按需召回，经 memory_vault_review 人工审核，会话草稿走 memory_vault_note。",
+        "zh-cn": "AGH 社区插件：本地 Markdown 记忆核心（Memory Eternal）。对话沉淀的知识卡落在本机 Markdown Vault，可 git 管理；模型通过 memory_vault_recall 按需召回，经 memory_vault_review 人工审核，会话草稿走 memory_vault_note。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "agh",
+          "memory",
+          "knowledge-base",
+          "vault",
+          "markdown",
+          "knowledge-graph",
+          "rag",
+          "second-brain"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.61.27",
+          "publishTimestamp": 1798130503,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "bf5b9b82658b5a90c268a28c708e2724c85cce64"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-notify-me",
+      "title": {
+        "en": "agh-notify-me",
+        "zh-cn": "agh-notify-me"
+      },
+      "description": {
+        "en": "离开页面也能收到提醒：一轮结束或需要审批时发系统通知，并通过外部推送网关（Apprise / Bark / Gotify / Telegram 等）转发，支持提交前预览与投递记录。",
+        "zh-cn": "离开页面也能收到提醒：一轮结束或需要审批时发系统通知，并通过外部推送网关（Apprise / Bark / Gotify / Telegram 等）转发，支持提交前预览与投递记录。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "notification",
+          "desktop-notification",
+          "webhook",
+          "apprise",
+          "bark",
+          "gotify",
+          "telegram",
+          "reminder",
+          "approval"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.28.17",
+          "publishTimestamp": 1798098970,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "2d12e20b908f8dcfb0c6919c84817a496e7963fa"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-bloom-theme",
+      "title": {
+        "en": "agh-bloom-theme",
+        "zh-cn": "agh-bloom-theme"
+      },
+      "description": {
+        "en": "Bloom 莫兰迪玻璃主题皮肤：15 套中国风 OKLCH 配色（明暗各一档）、按 WCAG AA 校准的主色/底色对比度、玻璃质感与四张壁纸，零运行时依赖。",
+        "zh-cn": "Bloom 莫兰迪玻璃主题皮肤：15 套中国风 OKLCH 配色（明暗各一档）、按 WCAG AA 校准的主色/底色对比度、玻璃质感与四张壁纸，零运行时依赖。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agh",
+          "theme",
+          "skin",
+          "oklch",
+          "glassmorphism",
+          "morandi",
+          "accessibility"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.35.0",
+          "publishTimestamp": 1798085666,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "f924f1e5c2a3e02a860cf6a7b3a7773c01e4ed55"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@agh-plugin-hub/schemas",
+      "title": {
+        "en": "@agh-plugin-hub/schemas",
+        "zh-cn": "@agh-plugin-hub/schemas"
+      },
+      "description": {
+        "en": "Portable bundle, profile and Hub API schemas for AGH plugins, exposed as local validation tools",
+        "zh-cn": "Portable bundle, profile and Hub API schemas for AGH plugins, exposed as local validation tools"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "schema",
+          "manifest",
+          "profile",
+          "validator",
+          "hub"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.5.0",
+          "publishTimestamp": 1798055663,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "5103404f172b16ef3c688abd6bc6ced2e623ae39"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-liketavern",
+      "title": {
+        "en": "agh-liketavern",
+        "zh-cn": "agh-liketavern"
+      },
+      "description": {
+        "en": "Tavern mode for AGH: SillyTavern character cards, worldbooks, long-term memory, world state and branchable story state as agent tools plus one bundled skill.",
+        "zh-cn": "Tavern mode for AGH: SillyTavern character cards, worldbooks, long-term memory, world state and branchable story state as agent tools plus one bundled skill."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "tavern",
+          "character-card",
+          "lorebook",
+          "memory",
+          "roleplay"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.7.0",
+          "publishTimestamp": 1797972012,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "63b4196fe31f3b4913f190ce5ff83eae7f3fd434"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
     }
   ]
 }

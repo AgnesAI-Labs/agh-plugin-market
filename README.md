@@ -164,5 +164,12 @@ Do not add or change `engines.agh` in a type-maintenance PR. Missing or invalid 
 | [agh&#45;engramory](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-engramory` | `2.2.2` |
 | [terrain](https://github.com/AgnesAI-Labs/agh-plugins) | `terrain` | `0.9.7` |
 | [agh&#45;research&#45;report](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-research-report` | `0.5.8` |
+| [&#64;ayanehana&#47;agh&#45;reasoning&#45;effort](https://github.com/AgnesAI-Labs/agh-plugins) | `@ayanehana/agh-reasoning-effort` | `1.0.2` |
+| [agh&#45;config&#45;manager](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-config-manager` | `0.18.0` |
+| [&#64;mengbot&#47;mem](https://github.com/AgnesAI-Labs/agh-plugins) | `@mengbot/mem` | `0.61.27` |
+| [agh&#45;notify&#45;me](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-notify-me` | `1.28.17` |
+| [agh&#45;bloom&#45;theme](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-bloom-theme` | `0.35.0` |
+| [&#64;agh&#45;plugin&#45;hub&#47;schemas](https://github.com/AgnesAI-Labs/agh-plugins) | `@agh-plugin-hub/schemas` | `0.5.0` |
+| [agh&#45;liketavern](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-liketavern` | `0.7.0` |
 
 <!-- market-catalog:end -->

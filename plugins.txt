@@ -108,3 +108,17 @@ https://github.com/AgnesAI-Labs/agh-plugins terrain
 # pin: https://github.com/AgnesAI-Labs/agh-plugins terrain 0.9.7 749bd74b5ff662185247c3032c64dd7e605a322e
 https://github.com/AgnesAI-Labs/agh-plugins agh-research-report
 # pin: https://github.com/AgnesAI-Labs/agh-plugins agh-research-report 0.5.8 c1a5aa561c11ef5ce987b9a297f8b64e8fca5cd0
+https://github.com/AgnesAI-Labs/agh-plugins @ayanehana/agh-reasoning-effort
+# pin: https://github.com/AgnesAI-Labs/agh-plugins @ayanehana/agh-reasoning-effort 1.0.2 30327abf129be625f00156a8eea233820ce3e189
+https://github.com/AgnesAI-Labs/agh-plugins agh-config-manager
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-config-manager 0.18.0 102450fce160c898ca342b064aa051951fb0dc9f
+https://github.com/AgnesAI-Labs/agh-plugins @mengbot/mem
+# pin: https://github.com/AgnesAI-Labs/agh-plugins @mengbot/mem 0.61.27 bf5b9b82658b5a90c268a28c708e2724c85cce64
+https://github.com/AgnesAI-Labs/agh-plugins agh-notify-me
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-notify-me 1.28.17 2d12e20b908f8dcfb0c6919c84817a496e7963fa
+https://github.com/AgnesAI-Labs/agh-plugins agh-bloom-theme
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-bloom-theme 0.35.0 f924f1e5c2a3e02a860cf6a7b3a7773c01e4ed55
+https://github.com/AgnesAI-Labs/agh-plugins @agh-plugin-hub/schemas
+# pin: https://github.com/AgnesAI-Labs/agh-plugins @agh-plugin-hub/schemas 0.5.0 5103404f172b16ef3c688abd6bc6ced2e623ae39
+https://github.com/AgnesAI-Labs/agh-plugins agh-liketavern
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-liketavern 0.7.0 63b4196fe31f3b4913f190ce5ff83eae7f3fd434

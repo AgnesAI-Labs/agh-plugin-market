@@ -978,7 +978,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.24.0",
@@ -991,7 +997,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.23.34",
@@ -1004,7 +1016,13 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["skills","tool","ui","service","bundle"]
+          "provides": [
+            "skills",
+            "tool",
+            "ui",
+            "service",
+            "bundle"
+          ]
         },
         {
           "version": "0.23.33",
@@ -2168,6 +2186,23 @@
       },
       "versions": [
         {
+          "version": "3.6.0",
+          "publishTimestamp": 1798308220,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "8d11af64c58d22a9539ced02cb15ba16230f96f6"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "model-adapter"
+          ]
+        },
+        {
           "version": "3.5.8",
           "publishTimestamp": 1797973439,
           "source": {
@@ -2260,6 +2295,21 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.25.4",
+          "publishTimestamp": 1798018943,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "9943fb1e8d077d20cdde6019d212f24408e66318"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        },
         {
           "version": "0.25.1",
           "publishTimestamp": 1797992115,
@@ -2415,7 +2465,10 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["ui","service"]
+          "provides": [
+            "ui",
+            "service"
+          ]
         },
         {
           "version": "0.25.1",
@@ -2428,7 +2481,243 @@
           "engines": {
             "agh": ">=0.1.0 <0.2.0"
           },
-          "provides": ["ui","service"]
+          "provides": [
+            "ui",
+            "service"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-pentester",
+      "title": {
+        "en": "agh-pentester",
+        "zh-cn": "agh-pentester"
+      },
+      "description": {
+        "en": "授权渗透测试工作台：按会话记录资产、发现、凭据、攻击目标与事实，并在复核通过后生成报告；附带资产侦察与交战准则技能。",
+        "zh-cn": "授权渗透测试工作台：按会话记录资产、发现、凭据、攻击目标与事实，并在复核通过后生成报告；附带资产侦察与交战准则技能。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "security",
+          "pentest",
+          "recon",
+          "findings",
+          "report"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "10.12.0",
+          "publishTimestamp": 1798445552,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "f237e23730eb5d1cef4bb6db28676fb32e45b497"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-super-kanban",
+      "title": {
+        "en": "agh-super-kanban",
+        "zh-cn": "agh-super-kanban"
+      },
+      "description": {
+        "en": "AI 任务看板：把会话里的交付整理成待办、进行中、受阻、已完成四列卡片，跟踪目标、子任务、证据、验收与交付系列。",
+        "zh-cn": "AI 任务看板：把会话里的交付整理成待办、进行中、受阻、已完成四列卡片，跟踪目标、子任务、证据、验收与交付系列。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "kanban",
+          "task-tracking",
+          "project-management",
+          "ai-agent",
+          "session",
+          "productivity"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.13.1",
+          "publishTimestamp": 1798378663,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "8e36213b2d62f5ff48e180e079e935321c2ab039"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-engramory",
+      "title": {
+        "en": "agh-engramory",
+        "zh-cn": "agh-engramory"
+      },
+      "description": {
+        "en": "AGH 长期记忆插件：把记忆存成普通 markdown 文件，自动注入受上限约束的记忆索引，并在写工具调用前（tool_call 钩子）确定性地拦住超限增长；支持 companion（大肥鱼模式）与压缩前提醒。",
+        "zh-cn": "AGH 长期记忆插件：把记忆存成普通 markdown 文件，自动注入受上限约束的记忆索引，并在写工具调用前（tool_call 钩子）确定性地拦住超限增长；支持 companion（大肥鱼模式）与压缩前提醒。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "agh",
+          "memory",
+          "agent-memory",
+          "long-term-memory",
+          "engramory",
+          "markdown"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "2.2.2",
+          "publishTimestamp": 1798362531,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "14c826351c88720856336a7433805457d9b9cd6c"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "terrain",
+      "title": {
+        "en": "terrain",
+        "zh-cn": "terrain"
+      },
+      "description": {
+        "en": "Terrain project knowledge for AGH: in-process search and reading of .terrain Markdown knowledge, pack metadata, freshness and codegraph drift checks, Graphify/Understand status, local knowledge Q&A retrieval, and the bundled Terrain playbooks.",
+        "zh-cn": "Terrain project knowledge for AGH: in-process search and reading of .terrain Markdown knowledge, pack metadata, freshness and codegraph drift checks, Graphify/Understand status, local knowledge Q&A retrieval, and the bundled Terrain playbooks."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.9.7",
+          "publishTimestamp": 1798214276,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "749bd74b5ff662185247c3032c64dd7e605a322e"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-research-report",
+      "title": {
+        "en": "agh-research-report",
+        "zh-cn": "agh-research-report"
+      },
+      "description": {
+        "en": "Verifiable research-report engine for AGH: content-addressed evidence ledger, tamper-evident sealed reports with per-claim verdicts, byte-level citation checks, and a claim/evidence/verdict trail.",
+        "zh-cn": "Verifiable research-report engine for AGH: content-addressed evidence ledger, tamper-evident sealed reports with per-claim verdicts, byte-level citation checks, and a claim/evidence/verdict trail."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "research",
+          "evidence-ledger",
+          "verifiable-report",
+          "audit",
+          "citation-verification"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.5.8",
+          "publishTimestamp": 1798203740,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "c1a5aa561c11ef5ce987b9a297f8b64e8fca5cd0"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
         }
       ]
     }

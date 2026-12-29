@@ -11,7 +11,23 @@
   "metadata": {
     "categories": {},
     "labels": {},
-    "sortKeys": {}
+    "sortKeys": {},
+    "showcases": [
+      {
+        "id": "@leozhang325/ocs-bridge",
+        "icon": "message-square",
+        "zh": [
+          "检查 OCS 与本地模型服务的桥接配置",
+          "OCS 设置",
+          "接入要求"
+        ],
+        "en": [
+          "Check the bridge configuration between OCS and a local model service",
+          "OCS settings",
+          "Setup requirements"
+        ]
+      }
+    ]
   },
   "plugins": [
     {

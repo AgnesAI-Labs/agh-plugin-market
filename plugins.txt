@@ -96,3 +96,15 @@ https://github.com/yuzigewmy/skypilot
 https://github.com/AgnesAI-Labs/agh-paa-plugin
 # pin: https://github.com/AgnesAI-Labs/agh-paa-plugin 0.25.1 13025b0dc7e43bbadbd0f84a9eb4fc18680d733e
 # pin: https://github.com/yuzigewmy/skypilot 0.1.2 cd47e496bd7bf078c9e4170cd0bf27ce5210a01a
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-xdpool 3.6.0 8d11af64c58d22a9539ced02cb15ba16230f96f6
+# pin: https://github.com/AgnesAI-Labs/agh-plugins @omagents/omagents-codex 0.25.4 9943fb1e8d077d20cdde6019d212f24408e66318
+https://github.com/AgnesAI-Labs/agh-plugins agh-pentester
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-pentester 10.12.0 f237e23730eb5d1cef4bb6db28676fb32e45b497
+https://github.com/AgnesAI-Labs/agh-plugins agh-super-kanban
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-super-kanban 0.13.1 8e36213b2d62f5ff48e180e079e935321c2ab039
+https://github.com/AgnesAI-Labs/agh-plugins agh-engramory
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-engramory 2.2.2 14c826351c88720856336a7433805457d9b9cd6c
+https://github.com/AgnesAI-Labs/agh-plugins terrain
+# pin: https://github.com/AgnesAI-Labs/agh-plugins terrain 0.9.7 749bd74b5ff662185247c3032c64dd7e605a322e
+https://github.com/AgnesAI-Labs/agh-plugins agh-research-report
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-research-report 0.5.8 c1a5aa561c11ef5ce987b9a297f8b64e8fca5cd0

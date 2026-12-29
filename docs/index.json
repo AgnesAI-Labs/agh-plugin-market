@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-synapse",
+        "icon": "code",
+        "zh": [
+          "解释会话地图怎样把线程和分支组织成工作区视图",
+          "线程事件",
+          "映射说明"
+        ],
+        "en": [
+          "Explain how the session map projects threads and branches into a workspace view",
+          "Thread events",
+          "Mapping notes"
+        ],
+        "factoryDigest": "e0c7a43aa3740d16d5b3628f2e01c6335f4c011ef515fc9f3099b71002a6461b"
       }
     ],
     "sortKeys": {}
@@ -4897,6 +4912,46 @@
             "type": "git",
             "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "78939eb038908118d57b7203db13ad9b379d4bd6"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-synapse",
+      "title": {
+        "en": "agh-synapse",
+        "zh-cn": "agh-synapse"
+      },
+      "description": {
+        "en": "会话地图（Synapse）的数据与接口契约随包技能：工作区/线程/分支图、会话事件投影、正文分页与跨进程存储锁。",
+        "zh-cn": "会话地图（Synapse）的数据与接口契约随包技能：工作区/线程/分支图、会话事件投影、正文分页与跨进程存储锁。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.5.13",
+          "publishTimestamp": 1797588184,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "c09cff2b60219705fa86eed42119caac7deb395c"
           },
           "engines": {
             "agh": ">=0.1.0 <0.2.0"

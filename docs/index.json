@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-plugin-shop",
+        "icon": "globe",
+        "zh": [
+          "在插件目录查找可用的主题，并对照本机已安装列表",
+          "主题分类",
+          "安装状态"
+        ],
+        "en": [
+          "Find themes in the plugin catalog and compare them with installed packages",
+          "Theme category",
+          "Install status"
+        ],
+        "factoryDigest": "6b5176e91132005033a194ee107de7526f9bfaa47fb72a2cbbfa8288993be46f"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4917,52 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-plugin-shop",
+      "title": {
+        "en": "agh-plugin-shop",
+        "zh-cn": "agh-plugin-shop"
+      },
+      "description": {
+        "en": "Browse the AGH plugin catalogue and manage installed AGH plugins from agent tools.",
+        "zh-cn": "Browse the AGH plugin catalogue and manage installed AGH plugins from agent tools."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes",
+          "plugin-manager",
+          "plugin-marketplace",
+          "plugin-catalog",
+          "harness"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.9.6",
+          "publishTimestamp": 1797691857,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "7b205b95888a9dc326d6a9445ca6b2df2594c721"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

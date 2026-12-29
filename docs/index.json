@@ -871,6 +871,27 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-desktop-onboarding",
+        "icon": "message-square",
+        "zh": [
+          "检查首次启动引导是否已确认",
+          "引导记录",
+          "确认状态"
+        ],
+        "en": [
+          "Check whether the first-run notice was acknowledged",
+          "First-run notice",
+          "Acknowledgment"
+        ],
+        "gallery": [
+          {
+            "thumb": "c3292d69f6bbc8ea6b9e15e4ad30740078e1e55d5a771d5f4074f28833eca8ab",
+            "src": "b0de1598defed41cd95fa07178da329e2dc4930796c553600af28aafbf11da2d"
+          }
+        ],
+        "factoryDigest": "737b10c2d6aed12ba61d6a64c1e577e77e0244e83d0f07fd795c4e3185f714a2"
       }
     ],
     "sortKeys": {}
@@ -4903,6 +4924,51 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-desktop-onboarding",
+      "title": {
+        "en": "agh-desktop-onboarding",
+        "zh-cn": "agh-desktop-onboarding"
+      },
+      "description": {
+        "en": "First-run onboarding notice for AGH: the internal-testing declaration, the project introduction and its links, with a durable acknowledgement record.",
+        "zh-cn": "First-run onboarding notice for AGH: the internal-testing declaration, the project introduction and its links, with a durable acknowledgement record."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "onboarding",
+          "notice",
+          "first-run"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798457631,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "fd2906b84c04cdc6cf21b3d762e4ee2b3b838dc1"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "ui"
           ]
         }
       ]

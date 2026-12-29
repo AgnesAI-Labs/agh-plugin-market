@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-agent-compare",
+        "icon": "file-text",
+        "zh": [
+          "对比三份候选答案，列出一致结论和分歧",
+          "三份答案",
+          "对比清单"
+        ],
+        "en": [
+          "Compare three candidate answers and list agreements and differences",
+          "Three answers",
+          "Comparison"
+        ],
+        "factoryDigest": "5dbd27a7ac3151cf19b27831d39b0a07871020fd8e3c3e5f4dcade139a1c6152"
       }
     ],
     "sortKeys": {}
@@ -4903,6 +4918,51 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-agent-compare",
+      "title": {
+        "en": "agh-agent-compare",
+        "zh-cn": "agh-agent-compare"
+      },
+      "description": {
+        "en": "Compare 2-6 candidate answers, files or directories for one idea: blind or open labels, per-candidate size and digest statistics, then review and adopt a winner.",
+        "zh-cn": "Compare 2-6 candidate answers, files or directories for one idea: blind or open labels, per-candidate size and digest statistics, then review and adopt a winner."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agent-compare",
+          "comparison",
+          "blind-review",
+          "code-comparison",
+          "workflow"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "4.1.0",
+          "publishTimestamp": 1797767718,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "6df9891d1e0a34ea34f6bdeed647ad36a7d75b53"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool"
           ]
         }
       ]

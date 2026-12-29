@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "@anionex/agh-vision-toolkit",
+        "icon": "sparkles",
+        "zh": [
+          "比较改版前后的两张页面截图，标出像素变化区域",
+          "两版截图",
+          "差异区域"
+        ],
+        "en": [
+          "Compare the two page screenshots and locate changed pixels",
+          "Two screenshots",
+          "Changed regions"
+        ],
+        "factoryDigest": "cc0aa8b64bf19f71d9b02e5024c5a7183572682cefb2e33c21ee3fc457b48eb3"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4917,54 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@anionex/agh-vision-toolkit",
+      "title": {
+        "en": "@anionex/agh-vision-toolkit",
+        "zh-cn": "@anionex/agh-vision-toolkit"
+      },
+      "description": {
+        "en": "视觉工具集：图片问答、OCR、元素定位、UI 还原素材提取、像素对比、取色与 HTML 截图。",
+        "zh-cn": "视觉工具集：图片问答、OCR、元素定位、UI 还原素材提取、像素对比、取色与 HTML 截图。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "vision",
+          "ocr",
+          "grounding",
+          "ui-restoration",
+          "pixel-diff",
+          "screenshot"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.55",
+          "publishTimestamp": 1797622830,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "8acc20ac91f5521f0d39fd0d97059b7517ef8d35"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

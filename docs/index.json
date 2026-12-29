@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-plugin-marketplace",
+        "icon": "globe",
+        "zh": [
+          "在离线索引里找研究类技能，给出推荐安装命令",
+          "研究类技能",
+          "安装命令"
+        ],
+        "en": [
+          "Search the offline catalog for research skills and suggest installation commands",
+          "Research skills",
+          "Install commands"
+        ],
+        "factoryDigest": "ccf9104b879d8b1efc358ea5d342ad0361b1bc4e7a1c9393fc87db1a4a448630"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4917,51 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-plugin-marketplace",
+      "title": {
+        "en": "agh-plugin-marketplace",
+        "zh-cn": "agh-plugin-marketplace"
+      },
+      "description": {
+        "en": "AGH 插件市场索引：基于随包快照离线检索插件仓库与技能仓库，给出详情与安装命令建议。",
+        "zh-cn": "AGH 插件市场索引：基于随包快照离线检索插件仓库与技能仓库，给出详情与安装命令建议。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "marketplace",
+          "registry",
+          "skills",
+          "discovery"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.7.2",
+          "publishTimestamp": 1798037728,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "b06097ebcb9a9948e6e1db468d770df39b870e82"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

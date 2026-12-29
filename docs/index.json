@@ -11,7 +11,23 @@
   "metadata": {
     "categories": {},
     "labels": {},
-    "sortKeys": {}
+    "sortKeys": {},
+    "showcases": [
+      {
+        "id": "@leozhang325/xmanrui-im",
+        "icon": "send",
+        "zh": [
+          "核对团队常用的即时通信渠道能否接入",
+          "团队渠道",
+          "接入清单"
+        ],
+        "en": [
+          "Check which team messaging channels are supported",
+          "Team channels",
+          "Integration list"
+        ]
+      }
+    ]
   },
   "plugins": [
     {

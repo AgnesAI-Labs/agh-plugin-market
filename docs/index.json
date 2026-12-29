@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-dl-server",
+        "icon": "file-text",
+        "zh": [
+          "查看跨会话下载队列，列出尚未完成的文件",
+          "下载队列",
+          "未完成列表"
+        ],
+        "en": [
+          "Inspect the persistent download queue for unfinished files across sessions",
+          "Download queue",
+          "Pending files"
+        ],
+        "factoryDigest": "7d7fd9b311b073ae0e4ebddb0cb913064e01bd3f4c707514be9170b0ae896be4"
       }
     ],
     "sortKeys": {}
@@ -4903,6 +4918,54 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-dl-server",
+      "title": {
+        "en": "agh-dl-server",
+        "zh-cn": "agh-dl-server"
+      },
+      "description": {
+        "en": "DLS — a global, session-aware, persistent download queue for Agnes Harness.",
+        "zh-cn": "DLS — a global, session-aware, persistent download queue for Agnes Harness."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "download",
+          "downloader",
+          "queue",
+          "segmented",
+          "resume",
+          "torrent",
+          "dls"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.10.9",
+          "publishTimestamp": 1798034205,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "e3db2c96d3e0cc755110fd7b402e2629ad8835fa"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool"
           ]
         }
       ]

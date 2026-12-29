@@ -192,5 +192,6 @@
 | [deeptide](https://github.com/AgnesAI-Labs/agh-plugins) | `deeptide` | `0.11.8` |
 | [&#64;yunmiao&#47;studymate](https://github.com/AgnesAI-Labs/agh-plugins) | `@yunmiao/studymate` | `2.2.0` |
 | [dingtalk&#45;message](https://github.com/AgnesAI-Labs/agh-plugins) | `dingtalk-message` | `0.3.0` |
+| [agh&#45;plugin&#45;marketplace](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-plugin-marketplace` | `1.7.2` |
 
 <!-- market-catalog:end -->

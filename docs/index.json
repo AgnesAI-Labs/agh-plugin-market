@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "@linxin666/agh-liangshen",
+        "icon": "file-text",
+        "zh": [
+          "把这次讨论确认的交付日期记入事实清单",
+          "交付日期",
+          "事实记录"
+        ],
+        "en": [
+          "Record the agreed delivery date in the fact register",
+          "Delivery date",
+          "Fact register"
+        ],
+        "factoryDigest": "9132effb49ec2bc39b4f0fc42f0b4ac79e00e7f307195512d448ec671ccf7742"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4917,51 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@linxin666/agh-liangshen",
+      "title": {
+        "en": "@linxin666/agh-liangshen",
+        "zh-cn": "@linxin666/agh-liangshen"
+      },
+      "description": {
+        "en": "LiangShen (梁神) working discipline for AGH: a compact long-task skill plus a session key-fact register whose entries ride the working-context line next to the newest message.",
+        "zh-cn": "LiangShen (梁神) working discipline for AGH: a compact long-task skill plus a session key-fact register whose entries ride the working-context line next to the newest message."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "working-context",
+          "fact-register",
+          "long-task"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.41",
+          "publishTimestamp": 1798494857,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "57ac522f1c4b0e59da7f1b0e8836cbc30db98d7b"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

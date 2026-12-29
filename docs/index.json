@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "learn-harness-engineering",
+        "icon": "code",
+        "zh": [
+          "为代码助手设计一条先跑失败测试再修复的工作流",
+          "仓库约定",
+          "验收步骤"
+        ],
+        "en": [
+          "Design a coding workflow that reproduces a failing test before fixing it",
+          "Repository rules",
+          "Acceptance steps"
+        ],
+        "factoryDigest": "54fb1d8911e7a41923a1d936481af5a33d25f65c7cc2f549a639862e43235ae9"
       }
     ],
     "sortKeys": {}
@@ -4897,6 +4912,46 @@
             "type": "git",
             "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "78939eb038908118d57b7203db13ad9b379d4bd6"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "learn-harness-engineering",
+      "title": {
+        "en": "learn-harness-engineering",
+        "zh-cn": "learn-harness-engineering"
+      },
+      "description": {
+        "en": "Harness engineering for coding agents: a skill plus audit and scaffold tools that keep AGENTS.md/CLAUDE.md, feature state, verification gates, scope and session handoff usable.",
+        "zh-cn": "Harness engineering for coding agents: a skill plus audit and scaffold tools that keep AGENTS.md/CLAUDE.md, feature state, verification gates, scope and session handoff usable."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797512827,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "f2a6ea0ac55dd90a417e702ae9c4b9fa31f35bae"
           },
           "engines": {
             "agh": ">=0.1.0 <0.2.0"

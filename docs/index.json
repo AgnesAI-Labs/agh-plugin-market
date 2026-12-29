@@ -871,6 +871,27 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "@linxin666/agh-agents-kimi-code",
+        "icon": "code",
+        "zh": [
+          "预览用 Kimi Code 检查日期格式的调用参数",
+          "检查任务",
+          "调用预览"
+        ],
+        "en": [
+          "Preview a Kimi Code invocation for a date format check",
+          "Review task",
+          "Invocation preview"
+        ],
+        "gallery": [
+          {
+            "thumb": "90d8b6239231e1a8481a68dc3fe410c8f12b8609b16fe9f71d0b1d5d3e8a4321",
+            "src": "149977ff65e88f48283b3358b37d37ff78e9d71ac2aacab552f77658301624b3"
+          }
+        ],
+        "factoryDigest": "6d2a4fa5e4a040fe348f7ba3a24ba6667dcb7584c51e5025af144986c2adf88e"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4923,50 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@linxin666/agh-agents-kimi-code",
+      "title": {
+        "en": "@linxin666/agh-agents-kimi-code",
+        "zh-cn": "@linxin666/agh-agents-kimi-code"
+      },
+      "description": {
+        "en": "Kimi Code CLI harness adapter for AGH: plans the one-shot and ACP command lines, runs the CLI, and interprets its stream-json event stream.",
+        "zh-cn": "Kimi Code CLI harness adapter for AGH: plans the one-shot and ACP command lines, runs the CLI, and interprets its stream-json event stream."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "kimi-code",
+          "harness-adapter",
+          "acp"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.41",
+          "publishTimestamp": 1798473164,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "e67179f369781ac239c2e48b457ed9cf1fecfcbb"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

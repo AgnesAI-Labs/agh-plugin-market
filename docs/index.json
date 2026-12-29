@@ -871,6 +871,27 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-world-core",
+        "icon": "file-text",
+        "zh": [
+          "从跨会话记忆中找出上次约定的项目命名规则",
+          "项目名称",
+          "命名约定"
+        ],
+        "en": [
+          "Recall the project naming rules agreed on in a previous session",
+          "Project name",
+          "Naming rules"
+        ],
+        "gallery": [
+          {
+            "thumb": "e5b24026be1563370d8a9845bcb0f0498ae5d722dd585c344834f27cf2a1d725",
+            "src": "899a32982614c32e7a995bc0538981cfaa8adcc53a99492f9ec15911e2b2d122"
+          }
+        ],
+        "factoryDigest": "63936056e252ccc98ce36d147cb87992a6edb169caf6c7259420a9a81ef778ed"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4923,47 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-world-core",
+      "title": {
+        "en": "agh-world-core",
+        "zh-cn": "agh-world-core"
+      },
+      "description": {
+        "en": "Digital-life core for AGH: durable cross-session memory archive, notes, cognitive wiki, layered persona, world prompt, plan-next daily routine and a seven-tab world console projection.",
+        "zh-cn": "Digital-life core for AGH: durable cross-session memory archive, notes, cognitive wiki, layered persona, world prompt, plan-next daily routine and a seven-tab world console projection."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.9.1",
+          "publishTimestamp": 1797666328,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "b171d5e7c7772935a81bb75e69f7738d77b37f59"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

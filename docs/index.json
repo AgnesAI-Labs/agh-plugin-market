@@ -871,6 +871,27 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-agents",
+        "icon": "message-square",
+        "zh": [
+          "列出代码评审小队的成员和最近一次执行记录",
+          "评审小队",
+          "成员与记录"
+        ],
+        "en": [
+          "Show the code review squad and its most recent run",
+          "Review squad",
+          "Roster and run"
+        ],
+        "gallery": [
+          {
+            "thumb": "831059322e013e0d25637661dd00bb871f04dd5671cb0fa0b5842a1e25cc38fb",
+            "src": "bd6e48fe9b902550e1c491ed2438dacf2f227d31e68f1c61731a256aeffcf13a"
+          }
+        ],
+        "factoryDigest": "388f9828b3fe513666dca252d3d98285e67a438693dc1da1c39ffc8ea5948393"
       }
     ],
     "sortKeys": {}
@@ -4903,6 +4924,48 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-agents",
+      "title": {
+        "en": "agh-agents",
+        "zh-cn": "agh-agents"
+      },
+      "description": {
+        "en": "智能体小队：在 AGH 中维护可复用的小队与成员定义，并以真实 AGH 会话运行成员或整队 Lead，记录运行历史。",
+        "zh-cn": "智能体小队：在 AGH 中维护可复用的小队与成员定义，并以真实 AGH 会话运行成员或整队 Lead，记录运行历史。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.29",
+          "publishTimestamp": 1797518644,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "de1f33b444a2d584d33893b9487bfc0ded2578c4"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "ui"
           ]
         }
       ]

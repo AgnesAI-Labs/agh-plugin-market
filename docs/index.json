@@ -871,6 +871,27 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-token-monitor",
+        "icon": "file-text",
+        "zh": [
+          "统计今天会话消耗的词元和费用，看看预算还剩多少",
+          "今日会话",
+          "用量与余额"
+        ],
+        "en": [
+          "Review today's session usage and cost against the budget",
+          "Today's sessions",
+          "Usage and balance"
+        ],
+        "gallery": [
+          {
+            "thumb": "2a7deb814438ebeb180dfcd266042a901d57a002f97361ca80d19751ef7ba1b2",
+            "src": "dc7e79da1f149c916dba60ebe44885f427479022413ca692d0c3b3f5f1a409fa"
+          }
+        ],
+        "factoryDigest": "fce2f709a89621e8a669a5daa3262d56e65e245bdc20cc7b7b0385cd63c8f951"
       }
     ],
     "sortKeys": {}
@@ -4903,6 +4924,53 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-token-monitor",
+      "title": {
+        "en": "agh-token-monitor",
+        "zh-cn": "agh-token-monitor"
+      },
+      "description": {
+        "en": "Token usage, cost and budget monitoring for Agnes sessions: automatic usage capture, per-model billing rules with peak/off-peak periods and tiers, a balance ledger and budget alerts.",
+        "zh-cn": "Token usage, cost and budget monitoring for Agnes sessions: automatic usage capture, per-model billing rules with peak/off-peak periods and tiers, a balance ledger and budget alerts."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "token",
+          "usage",
+          "billing",
+          "budget",
+          "cost"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797889885,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "6ba0d535f7b15b98147b40b10dd3b1667774e326"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "ui"
           ]
         }
       ]

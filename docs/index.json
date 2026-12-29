@@ -11,7 +11,23 @@
   "metadata": {
     "categories": {},
     "labels": {},
-    "sortKeys": {}
+    "sortKeys": {},
+    "showcases": [
+      {
+        "id": "@leozhang325/ds-harness-remote",
+        "icon": "globe",
+        "zh": [
+          "了解从网页连接远程工作区的设备要求",
+          "远程工作区",
+          "设备要求"
+        ],
+        "en": [
+          "Review device requirements for web access to a remote workspace",
+          "Remote workspace",
+          "Device requirements"
+        ]
+      }
+    ]
   },
   "plugins": [
     {

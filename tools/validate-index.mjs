@@ -62,13 +62,13 @@ export function validateShowcases(rows, names, read) {
   for (const row of rows) {
     if (!object(row) || !names.has(row.id) || seen.has(row.id)) fail('Expected a unique indexed showcase ID')
     seen.add(row.id)
-    if (!Object.hasOwn(row, 'gallery')) {
-      if (Object.keys(row).length !== 4 || !icons.has(row.icon) || !phrase(row.zh) || !phrase(row.en)) {
+    if (Object.keys(row).some((key) => !['id', 'icon', 'zh', 'en', 'gallery', 'factoryDigest'].includes(key)) ||
+        (row.factoryDigest !== undefined && (typeof row.factoryDigest !== 'string' || !/^[a-f0-9]{64}$/.test(row.factoryDigest))) ||
+        !icons.has(row.icon) || !phrase(row.zh) || !phrase(row.en)) {
         fail(`${row.id}: expected icon and both localized example triples`)
-      }
-      continue
     }
-    if (Object.keys(row).length !== 2 || !Array.isArray(row.gallery) || !row.gallery.length || row.gallery.length > 8) {
+    if (!Object.hasOwn(row, 'gallery')) continue
+    if (!Array.isArray(row.gallery) || !row.gallery.length || row.gallery.length > 8) {
       fail(`${row.id}: expected 1–8 gallery pairs`)
     }
     for (const pair of row.gallery) {
@@ -76,8 +76,8 @@ export function validateShowcases(rows, names, read) {
       for (const hash of [pair.thumb, pair.src]) {
         if (typeof hash !== 'string' || !/^[a-f0-9]{64}$/.test(hash)) fail('Expected a WebP SHA-256')
         const bytes = read(`docs/gallery/${hash}.webp`)
-        if (bytes.length > 512 * 1024 || bytes.toString('ascii', 0, 4) !== 'RIFF' ||
-            bytes.toString('ascii', 8, 12) !== 'WEBP' || bytes.readUInt32LE(4) !== bytes.length - 8 ||
+        if (bytes.length > 512 * 1024 || bytes.toString('latin1', 0, 4) !== 'RIFF' ||
+            bytes.toString('latin1', 8, 12) !== 'WEBP' || bytes.readUInt32LE(4) !== bytes.length - 8 ||
             createHash('sha256').update(bytes).digest('hex') !== hash) fail(`${row.id}: invalid WebP or digest`)
       }
     }

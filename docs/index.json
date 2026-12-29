@@ -802,6 +802,17 @@
       },
       {
         "id": "@agnes-showcase/devboard",
+        "icon": "code",
+        "zh": [
+          "找出评审中还没完成会签的项目",
+          "评审记录",
+          "待会签清单"
+        ],
+        "en": [
+          "Find reviews still missing signatures",
+          "Review records",
+          "Pending signatures"
+        ],
         "gallery": [
           {
             "thumb": "48f008589d0092670310dee6952b91fd739edf29883ff39e858b45fbbfa31e87",
@@ -815,6 +826,17 @@
       },
       {
         "id": "@agnes-showcase/pharma-gmp",
+        "icon": "file-text",
+        "zh": [
+          "查看这个批次放行前未关闭的偏差",
+          "模拟批号",
+          "待处理偏差"
+        ],
+        "en": [
+          "Check unresolved deviations before batch release",
+          "Sample batch ID",
+          "Open deviations"
+        ],
         "gallery": [
           {
             "thumb": "b536f87c8156f544b87c74986155e503492020029b61ead409be15a6f1fa0124",
@@ -828,6 +850,17 @@
       },
       {
         "id": "@agnes-showcase/aerospace-quality",
+        "icon": "globe",
+        "zh": [
+          "从阀驱动需求追溯到对应试验",
+          "需求编号",
+          "试验记录"
+        ],
+        "en": [
+          "Trace a valve actuator requirement to its test",
+          "Requirement ID",
+          "Test record"
+        ],
         "gallery": [
           {
             "thumb": "b2f2a03f327df85d85995cdeafad395927541811cbb6840e55cd467ac57e2ece",

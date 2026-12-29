@@ -871,6 +871,27 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-live-compact",
+        "icon": "code",
+        "zh": [
+          "压缩过长的构建日志，保留开头和排查所需的信息",
+          "构建日志",
+          "精简输出"
+        ],
+        "en": [
+          "Shorten the build log while keeping its prefix and diagnostic context",
+          "Build log",
+          "Compact output"
+        ],
+        "gallery": [
+          {
+            "thumb": "5d08fa2ffa83be4b09c956d7d4785045ac7a01ab7756ed6edff4102bf12be20d",
+            "src": "a01059bdc7901210adcd108261471872503f7b463a44d9824fa5d745f0fdc60d"
+          }
+        ],
+        "factoryDigest": "7e83d833db098906da928dd9dab6c604e407c14d54c90ad7a0424f6035299148"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4923,50 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-live-compact",
+      "title": {
+        "en": "agh-live-compact",
+        "zh-cn": "agh-live-compact"
+      },
+      "description": {
+        "en": "In-place, prefix-preserving shrinking of long tool output in the AGH harness. Back up first, replace one arriving result, never rewrite the cached prefix.",
+        "zh-cn": "In-place, prefix-preserving shrinking of long tool output in the AGH harness. Back up first, replace one arriving result, never rewrite the cached prefix."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "compaction",
+          "context",
+          "tool-output"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.1.22",
+          "publishTimestamp": 1797757580,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "a43933d7602b2404466c368661e70e37d5aa0bc9"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

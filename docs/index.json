@@ -11,7 +11,23 @@
   "metadata": {
     "categories": {},
     "labels": {},
-    "sortKeys": {}
+    "sortKeys": {},
+    "showcases": [
+      {
+        "id": "@leozhang325/flash-presets",
+        "icon": "code",
+        "zh": [
+          "比较两套精简预设的规则和适用场景",
+          "精简预设",
+          "规则对比"
+        ],
+        "en": [
+          "Compare rules and uses of the two lightweight presets",
+          "Presets",
+          "Rule comparison"
+        ]
+      }
+    ]
   },
   "plugins": [
     {

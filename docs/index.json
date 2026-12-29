@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "@next-ai-drawio/agh",
+        "icon": "sparkles",
+        "zh": [
+          "画一张下单、付款、发货的 draw.io 流程图",
+          "订单流程",
+          "可编辑流程图"
+        ],
+        "en": [
+          "Draw the order, payment and shipping steps in draw.io",
+          "Order flow",
+          "Editable diagram"
+        ],
+        "factoryDigest": "c02ffa229d02fbe3449891e302a444b6baefa696eb962ae5fb9eb67d6f85caf8"
       }
     ],
     "sortKeys": {}
@@ -4903,6 +4918,53 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@next-ai-drawio/agh",
+      "title": {
+        "en": "@next-ai-drawio/agh",
+        "zh-cn": "@next-ai-drawio/agh"
+      },
+      "description": {
+        "en": "draw.io diagrams in Agnes: the AI draws on a live canvas you can also edit by hand, with versions and undo.",
+        "zh-cn": "draw.io diagrams in Agnes: the AI draws on a live canvas you can also edit by hand, with versions and undo."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "mcp",
+          "drawio",
+          "draw.io",
+          "diagram",
+          "architecture-diagram",
+          "flowchart"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1797936189,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "a3e4ab7de58c328840ddc7baaaab0959797bd449"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "mcp"
           ]
         }
       ]

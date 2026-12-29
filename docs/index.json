@@ -11,7 +11,23 @@
   "metadata": {
     "categories": {},
     "labels": {},
-    "sortKeys": {}
+    "sortKeys": {},
+    "showcases": [
+      {
+        "id": "@leozhang325/ssamurias-fish",
+        "icon": "message-square",
+        "zh": [
+          "回顾小鱼最近的日记与成长阶段",
+          "小鱼日记",
+          "成长阶段"
+        ],
+        "en": [
+          "Review recent fish diary entries and growth stages",
+          "Fish diary",
+          "Growth stages"
+        ]
+      }
+    ]
   },
   "plugins": [
     {

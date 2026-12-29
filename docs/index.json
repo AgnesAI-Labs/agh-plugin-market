@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "@model-go/agh-modelgo-provider",
+        "icon": "code",
+        "zh": [
+          "列出 ModelGo 接入后模型选择器里可用的模型",
+          "服务配置",
+          "模型列表"
+        ],
+        "en": [
+          "List the models available in the picker through ModelGo",
+          "Provider settings",
+          "Model list"
+        ],
+        "factoryDigest": "7bac669c57a760a04aca0fed38f2bb2b36fe88f09f0c9c6f4bd50e4330eab765"
       }
     ],
     "sortKeys": {}
@@ -4903,6 +4918,47 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@model-go/agh-modelgo-provider",
+      "title": {
+        "en": "@model-go/agh-modelgo-provider",
+        "zh-cn": "@model-go/agh-modelgo-provider"
+      },
+      "description": {
+        "en": "ModelGo model provider for AGH: the ModelGo model list in the picker, an OpenAI-compatible streaming adapter, image generation, and site diagnostics.",
+        "zh-cn": "ModelGo model provider for AGH: the ModelGo model list in the picker, an OpenAI-compatible streaming adapter, image generation, and site diagnostics."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.10.0",
+          "publishTimestamp": 1798023771,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "3fbc06f4d1a48699ae0a5482a34f6c7fba7d51aa"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "model-adapter",
+            "tool"
           ]
         }
       ]

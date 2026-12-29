@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "@ljwei-stak/agh-model-router",
+        "icon": "code",
+        "zh": [
+          "为有先后依赖的三个任务从候选模型中分配执行路线",
+          "任务依赖图",
+          "路由分配"
+        ],
+        "en": [
+          "Assign candidate model routes to three dependent tasks in this graph",
+          "Task graph",
+          "Route assignments"
+        ],
+        "factoryDigest": "87b9344084c3b2ffc2d9c908eff9d286bc895acbc88be5ecf420dfcc2a5ce986"
       }
     ],
     "sortKeys": {}
@@ -4903,6 +4918,46 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@ljwei-stak/agh-model-router",
+      "title": {
+        "en": "@ljwei-stak/agh-model-router",
+        "zh-cn": "@ljwei-stak/agh-model-router"
+      },
+      "description": {
+        "en": "模型路由工作台的确定性规划内核：任务 DAG 上的候选路由指派求解与版本号排序，以纯本地工具面提供。",
+        "zh-cn": "模型路由工作台的确定性规划内核：任务 DAG 上的候选路由指派求解与版本号排序，以纯本地工具面提供。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.87.2",
+          "publishTimestamp": 1797608383,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "40b7c46328937ef7d41f3855d135d82c3cd0e6dc"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool"
           ]
         }
       ]

@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-plugin-wallpaper-engine-mascot-avatar",
+        "icon": "sparkles",
+        "zh": [
+          "查看桌宠头像所用的媒体类型和配置",
+          "头像设置",
+          "媒体信息"
+        ],
+        "en": [
+          "Inspect the media configuration for the mascot avatar",
+          "Avatar setup",
+          "Media details"
+        ],
+        "factoryDigest": "f17654c46aedbab5224e40101ccc76fc6b6bfbff4657208b4b6eb163d736eacb"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4917,51 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-plugin-wallpaper-engine-mascot-avatar",
+      "title": {
+        "en": "agh-plugin-wallpaper-engine-mascot-avatar",
+        "zh-cn": "agh-plugin-wallpaper-engine-mascot-avatar"
+      },
+      "description": {
+        "en": "Mascot & avatar media: the single custom mascot image, the two session avatars (user / ai) and per-model assistant avatars, stored with the original single-file, whitelist and atomic-write rules.",
+        "zh-cn": "Mascot & avatar media: the single custom mascot image, the two session avatars (user / ai) and per-model assistant avatars, stored with the original single-file, whitelist and atomic-write rules."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "wallpaper-engine",
+          "mascot",
+          "avatar",
+          "media"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.5.6",
+          "publishTimestamp": 1798488191,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "589b433acae24abc7d42ed7ada28a2754b0724a8"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

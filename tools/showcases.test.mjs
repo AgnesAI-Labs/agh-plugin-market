@@ -12,9 +12,16 @@ test('showcases only accept localized examples with optional digest-bound galler
     [{ ...example, url: 'http://example.org' }], [{ ...example, gallery: [{ thumb: '../', src: 'x' }] }]]) {
     assert.throws(() => verify(rows))
   }
-  const bytes = Buffer.from('RIFF\x04\0\0\0WEBP')
-  const hash = createHash('sha256').update(bytes).digest('hex')
-  const row = { ...example, gallery: [{ thumb: hash, src: hash }] }
-  validateShowcases([row], new Set(['test']), () => bytes)
-  assert.throws(() => validateShowcases([row], new Set(['test']), () => Buffer.alloc(15)), /WebP/)
+  function check(bytes) {
+    const hash = createHash('sha256').update(bytes).digest('hex')
+    const row = { ...example, gallery: [{ thumb: hash, src: hash }] }
+    validateShowcases([row], new Set(['test']), () => bytes)
+  }
+  const valid = Buffer.from('UklGRhoAAABXRUJQVlA4TA0AAAAvAAAAEAcQERGIiP4HAA==', 'base64')
+  check(valid)
+  const truncated = valid.subarray(0, 26)
+  truncated.writeUInt32LE(truncated.length - 8, 4)
+  for (const invalid of [Buffer.alloc(15), Buffer.from('RIFF\x04\0\0\0WEBP'), truncated]) {
+    assert.throws(() => check(invalid), /WebP/)
+  }
 })

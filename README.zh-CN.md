@@ -24,7 +24,7 @@
 
 新收录的插件和新增版本必须从固定提交的根 `package.json` 复制 `agnes.provides` 到索引的 `provides`，并原样复制 `engines.agh`。保留的旧版本即使没有 `engines.agh`，也保持不变。没有 `provides` 的历史版本保持未分类。`publishTimestamp` 记录 Git 提交者时间（`%ct`），单位为秒，不是发版或上架时间。
 
-投稿时运行 `node tools/project-provides.mjs --write PACKAGE@VERSION`，该命令只生成 `provides`。`node tools/build-index.mjs <放各仓库克隆的目录>` 仍可从本地克隆重建索引，普通仓每仓取一个发版 tag，总仓按包读取明确固定的版本。不要用重建命令投稿或补录历史类型。
+投稿时运行 `node tools/project-provides.mjs --write PACKAGE@VERSION`，该命令只生成 `provides`。`node tools/build-index.mjs <放各仓库克隆的目录>` 仍可从本地克隆重建索引，普通仓校验最新标签、已收录的历史版本及固定版本，总仓按包读取明确固定的版本。重建前请拉取历史标签。不要用重建命令投稿或补录历史类型。
 
 ## 上架你的插件
 

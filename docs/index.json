@@ -11,7 +11,23 @@
   "metadata": {
     "categories": {},
     "labels": {},
-    "sortKeys": {}
+    "sortKeys": {},
+    "showcases": [
+      {
+        "id": "@leozhang325/huashu-nuwa",
+        "icon": "file-text",
+        "zh": [
+          "从公开访谈提炼决策方式，整理成可复用技能",
+          "访谈记录",
+          "思维技能"
+        ],
+        "en": [
+          "Extract decision patterns from a public interview into a reusable skill",
+          "Interview",
+          "Thinking skill"
+        ]
+      }
+    ]
   },
   "plugins": [
     {

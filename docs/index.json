@@ -11,7 +11,23 @@
   "metadata": {
     "categories": {},
     "labels": {},
-    "sortKeys": {}
+    "sortKeys": {},
+    "showcases": [
+      {
+        "id": "@leozhang325/akslcw-negative-ledger",
+        "icon": "file-text",
+        "zh": [
+          "检查当前操作是否命中过往的失败记录",
+          "操作类型",
+          "历史记录"
+        ],
+        "en": [
+          "Check an action against earlier recorded failures",
+          "Action type",
+          "Past failures"
+        ]
+      }
+    ]
   },
   "plugins": [
     {

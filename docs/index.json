@@ -11,7 +11,23 @@
   "metadata": {
     "categories": {},
     "labels": {},
-    "sortKeys": {}
+    "sortKeys": {},
+    "showcases": [
+      {
+        "id": "@leozhang325/agentero",
+        "icon": "code",
+        "zh": [
+          "查看 Agentero 使用的本地 MCP 服务地址",
+          "MCP 配置",
+          "本地端点"
+        ],
+        "en": [
+          "Check the local MCP endpoint configured for Agentero",
+          "MCP settings",
+          "Local endpoint"
+        ]
+      }
+    ]
   },
   "plugins": [
     {

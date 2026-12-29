@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "@michengai/agh-codex-suite-installer",
+        "icon": "code",
+        "zh": [
+          "按 agnes-lock.json 核对 Codex Suite 成员版本，列出缺项",
+          "锁文件",
+          "版本差异"
+        ],
+        "en": [
+          "Check Codex Suite components against agnes-lock.json for missing or mismatched versions",
+          "Lock file",
+          "Version differences"
+        ],
+        "factoryDigest": "c78a32023fa651396abb71375d88ecae5316d8c04b54526194505ef48d9671e9"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4917,50 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@michengai/agh-codex-suite-installer",
+      "title": {
+        "en": "@michengai/agh-codex-suite-installer",
+        "zh-cn": "@michengai/agh-codex-suite-installer"
+      },
+      "description": {
+        "en": "轻量 Codex Suite 迁移助手：读取 AGH profile 的 agnes-lock.json，核对十一个成员是否按锁定版本安装并启用，并生成需由操作者执行的 agh 命令清单",
+        "zh-cn": "轻量 Codex Suite 迁移助手：读取 AGH profile 的 agnes-lock.json，核对十一个成员是否按锁定版本安装并启用，并生成需由操作者执行的 agh 命令清单"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "codex-suite",
+          "profile",
+          "migration"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.140",
+          "publishTimestamp": 1798111722,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "35f2cd94b542442ead99c9235013df4cb6fbbf38"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

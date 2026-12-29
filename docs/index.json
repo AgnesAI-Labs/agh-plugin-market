@@ -11,7 +11,29 @@
   "metadata": {
     "categories": {},
     "labels": {},
-    "sortKeys": {}
+    "sortKeys": {},
+    "showcases": [
+      {
+        "id": "@leozhang325/tui",
+        "icon": "code",
+        "zh": [
+          "列出终端界面的公开入口和职责",
+          "终端组件",
+          "入口清单"
+        ],
+        "en": [
+          "List the terminal UI entry points and their roles",
+          "Terminal UI",
+          "Entry points"
+        ],
+        "gallery": [
+          {
+            "src": "e761053a7e29858446bac55b9c1c6ba6fd52ac80c8f9d982d7d4da709e0c8fbb",
+            "thumb": "bfa4a7a3f9b686bbafd18e818a0b1cde68e53202aaddd716c0495931d4ac0f9e"
+          }
+        ]
+      }
+    ]
   },
   "plugins": [
     {

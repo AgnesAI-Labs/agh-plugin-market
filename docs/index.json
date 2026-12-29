@@ -11,7 +11,29 @@
   "metadata": {
     "categories": {},
     "labels": {},
-    "sortKeys": {}
+    "sortKeys": {},
+    "showcases": [
+      {
+        "id": "@leozhang325/context",
+        "icon": "file-text",
+        "zh": [
+          "查看这段文字的上下文占用情况",
+          "示例文字",
+          "上下文报告"
+        ],
+        "en": [
+          "Inspect context usage for a sample passage",
+          "Sample passage",
+          "Context report"
+        ],
+        "gallery": [
+          {
+            "src": "b5b0b90997b8b6e6bbc31605cd28abc3707b0ed223eed07ee9dee13d72778af2",
+            "thumb": "d3ab4fe68047f96eef9c83474bb81f47258370227cd175bb62cd4416e782b7c9"
+          }
+        ]
+      }
+    ]
   },
   "plugins": [
     {

@@ -871,6 +871,27 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-plugin-wallpaper-engine-glass",
+        "icon": "sparkles",
+        "zh": [
+          "比较玻璃主题预设，选一款适合浅色背景的样式",
+          "玻璃预设",
+          "样式对比"
+        ],
+        "en": [
+          "Compare glass presets for a light background",
+          "Glass presets",
+          "Style comparison"
+        ],
+        "gallery": [
+          {
+            "thumb": "20e722dc71322247dfc921918fe0faf12fd8b65035f83b2918c80cbd24b07694",
+            "src": "606e51c32c45891f529be5a6f525fe127508cb7cf66fba96030ea50b2f4d5eb9"
+          }
+        ],
+        "factoryDigest": "d0ab25db40f84cb6afa690a898dbc0accaa173144461e8742cbb07baabfe23fb"
       }
     ],
     "sortKeys": {}
@@ -4903,6 +4924,48 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-plugin-wallpaper-engine-glass",
+      "title": {
+        "en": "agh-plugin-wallpaper-engine-glass",
+        "zh-cn": "agh-plugin-wallpaper-engine-glass"
+      },
+      "description": {
+        "en": "Liquid glass skins for the AGH web UI: translucent surfaces, sheen highlights and a readability floor over the app, sidebar, conversation, composer and dialogs, plus a profile service that reports the glass preset catalog.",
+        "zh-cn": "Liquid glass skins for the AGH web UI: translucent surfaces, sheen highlights and a readability floor over the app, sidebar, conversation, composer and dialogs, plus a profile service that reports the glass preset catalog."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.5.6",
+          "publishTimestamp": 1798487069,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "b174978caf515a030e04559ac05a002988e80d58"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "service",
+            "ui"
           ]
         }
       ]

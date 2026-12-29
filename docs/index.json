@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-vision-router",
+        "icon": "sparkles",
+        "zh": [
+          "让纯文本助手读取测试截图，指出界面里的主要按钮",
+          "界面截图",
+          "按钮说明"
+        ],
+        "en": [
+          "Use the vision route to identify the main buttons in a screenshot for a text-only assistant",
+          "UI screenshot",
+          "Button descriptions"
+        ],
+        "factoryDigest": "2f66dff01433b3969713ed4d26321c3328b060a10cf913a1cab6fefd09cfb654"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4917,56 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-vision-router",
+      "title": {
+        "en": "agh-vision-router",
+        "zh-cn": "agh-vision-router"
+      },
+      "description": {
+        "en": "Eyes for text-only agents: a provider-routed vision chain plus local pixel tools for describe, detect, ground, crop, diff, colours, OCR, tracing, long-screenshot transcription and exact pixel sampling.",
+        "zh-cn": "Eyes for text-only agents: a provider-routed vision chain plus local pixel tools for describe, detect, ground, crop, diff, colours, OCR, tracing, long-screenshot transcription and exact pixel sampling."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "vision",
+          "vision-tools",
+          "multimodal",
+          "ocr",
+          "grounding",
+          "pixel-diff",
+          "pixel-sampling",
+          "screenshot",
+          "plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "3.8.0",
+          "publishTimestamp": 1798185249,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "0f9dc83b50d81c8f387fd1e60a2800e2df822b02"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

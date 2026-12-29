@@ -11,7 +11,23 @@
   "metadata": {
     "categories": {},
     "labels": {},
-    "sortKeys": {}
+    "sortKeys": {},
+    "showcases": [
+      {
+        "id": "@leozhang325/purge",
+        "icon": "file-text",
+        "zh": [
+          "查看评测提示词预设的分类和说明",
+          "预设目录",
+          "分类说明"
+        ],
+        "en": [
+          "Review the categories and descriptions of evaluation presets",
+          "Preset catalog",
+          "Categories"
+        ]
+      }
+    ]
   },
   "plugins": [
     {

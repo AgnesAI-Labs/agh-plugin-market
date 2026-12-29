@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "envoy-dsh",
+        "icon": "file-text",
+        "zh": [
+          "阅读产品手册 PDF，摘出保修条件并注明出处",
+          "产品手册",
+          "带出处的摘要"
+        ],
+        "en": [
+          "Read the product manual PDF and cite the warranty terms",
+          "Manual PDF",
+          "Cited summary"
+        ],
+        "factoryDigest": "35e85d4cc73853d5f036ada42863c7f66ea1c95246f56b99adf9ceb57d0ff750"
       }
     ],
     "sortKeys": {}
@@ -4903,6 +4918,56 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "envoy-dsh",
+      "title": {
+        "en": "envoy-dsh",
+        "zh-cn": "envoy-dsh"
+      },
+      "description": {
+        "en": "Read pages, PDFs, Office documents, image posts, video and audio as citable material through the Envoy MCP bridge, with a bundled link-routing skill.",
+        "zh-cn": "Read pages, PDFs, Office documents, image posts, video and audio as citable material through the Envoy MCP bridge, with a bundled link-routing skill."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "agh",
+          "mcp",
+          "envoy",
+          "link-reader",
+          "multimodal",
+          "transcript",
+          "pdf"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.74",
+          "publishTimestamp": 1797894940,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "79fa633b861f79912ba5ed0620b3eeee9072273e"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "mcp"
           ]
         }
       ]

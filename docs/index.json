@@ -11,7 +11,23 @@
   "metadata": {
     "categories": {},
     "labels": {},
-    "sortKeys": {}
+    "sortKeys": {},
+    "showcases": [
+      {
+        "id": "@leozhang325/liustack-modlens",
+        "icon": "sparkles",
+        "zh": [
+          "识别活动海报中的时间和地点",
+          "活动海报",
+          "活动信息"
+        ],
+        "en": [
+          "Read the time and venue from an event poster",
+          "Event poster",
+          "Event details"
+        ]
+      }
+    ]
   },
   "plugins": [
     {

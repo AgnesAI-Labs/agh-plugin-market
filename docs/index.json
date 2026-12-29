@@ -11,7 +11,23 @@
   "metadata": {
     "categories": {},
     "labels": {},
-    "sortKeys": {}
+    "sortKeys": {},
+    "showcases": [
+      {
+        "id": "@leozhang325/deja",
+        "icon": "file-text",
+        "zh": [
+          "查找之前讨论过的导出方案",
+          "导出关键词",
+          "会话记录"
+        ],
+        "en": [
+          "Find earlier conversations about export options",
+          "Export query",
+          "Session history"
+        ]
+      }
+    ]
   },
   "plugins": [
     {

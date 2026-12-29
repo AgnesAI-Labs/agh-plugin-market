@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-whale-widget",
+        "icon": "file-text",
+        "zh": [
+          "按记账挂件的口径说明如何把每轮消耗汇总为今日用量",
+          "逐轮用量",
+          "汇总规则"
+        ],
+        "en": [
+          "Explain how the spending widget aggregates per-turn usage into daily totals",
+          "Turn usage",
+          "Daily calculation"
+        ],
+        "factoryDigest": "4379dcff3cbd190cd04b633c61cfba7b0f69b8fa4c618d3398fa58a18288fab7"
       }
     ],
     "sortKeys": {}
@@ -4897,6 +4912,46 @@
             "type": "git",
             "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "78939eb038908118d57b7203db13ad9b379d4bd6"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-whale-widget",
+      "title": {
+        "en": "agh-whale-widget",
+        "zh-cn": "agh-whale-widget"
+      },
+      "description": {
+        "en": "「小鲸鱼记账挂件」的知识与契约随包技能：DeepSeek 余额/今日已用/峰谷定价观测、逐轮消耗聚合、自定义泡泡模块与厂商余额/额度模板。",
+        "zh-cn": "「小鲸鱼记账挂件」的知识与契约随包技能：DeepSeek 余额/今日已用/峰谷定价观测、逐轮消耗聚合、自定义泡泡模块与厂商余额/额度模板。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.3",
+          "publishTimestamp": 1797519573,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "117d2c3caa535648d11b172ab6c3eb1a75827894"
           },
           "engines": {
             "agh": ">=0.1.0 <0.2.0"

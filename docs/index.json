@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-industry-research",
+        "icon": "file-text",
+        "zh": [
+          "用行业研究框架拆解储能市场，列出待核实的关键数据",
+          "储能行业",
+          "研究提纲"
+        ],
+        "en": [
+          "Apply the industry research framework to energy storage and list data to verify",
+          "Energy storage",
+          "Research outline"
+        ],
+        "factoryDigest": "22f7f1eb47a5d83574ae85ed5d31a09f0cf82911fd91383e137bf95f781f68dd"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4917,52 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-industry-research",
+      "title": {
+        "en": "agh-industry-research",
+        "zh-cn": "agh-industry-research"
+      },
+      "description": {
+        "en": "Industry and company research pack for Agnes Harness: zh methodology skills, industry-chain maps, bounded timeline tracking, company cards, auditable reports, and a read-only workspace artifact registry.",
+        "zh-cn": "Industry and company research pack for Agnes Harness: zh methodology skills, industry-chain maps, bounded timeline tracking, company cards, auditable reports, and a read-only workspace artifact registry."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-harness",
+          "industry-research",
+          "company-research",
+          "research",
+          "report"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.3.44",
+          "publishTimestamp": 1798116702,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "5f71bfa944acda6b7db2f5dc6b3726e974237ed3"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

@@ -11,7 +11,23 @@
   "metadata": {
     "categories": {},
     "labels": {},
-    "sortKeys": {}
+    "sortKeys": {},
+    "showcases": [
+      {
+        "id": "@leozhang325/vox-director",
+        "icon": "sparkles",
+        "zh": [
+          "把书展主题整理成一条短视频的制作方案",
+          "书展主题",
+          "短视频方案"
+        ],
+        "en": [
+          "Turn a book fair topic into a short video production plan",
+          "Book fair",
+          "Video plan"
+        ]
+      }
+    ]
   },
   "plugins": [
     {

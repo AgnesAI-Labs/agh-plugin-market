@@ -1,4 +1,5 @@
 import { isUtf8 } from 'node:buffer'
+import { createHash } from 'node:crypto'
 import { execFileSync } from 'node:child_process'
 import { readFileSync, lstatSync } from 'node:fs'
 import { resolve } from 'node:path'
@@ -50,6 +51,39 @@ function indexedDocument(ref) {
   return { index: JSON.parse(text), text }
 }
 
+const icons = new Set(['code', 'file-text', 'globe', 'message-square', 'send', 'sparkles'])
+const phrase = (value) => Array.isArray(value) && value.length === 3 &&
+  value.every((part) => typeof part === 'string' && part.trim() && [...part].length <= 256)
+
+export function validateShowcases(rows, names, read) {
+  if (rows === undefined) return
+  if (!Array.isArray(rows)) fail('metadata.showcases must be an array')
+  const seen = new Set()
+  for (const row of rows) {
+    if (!object(row) || !names.has(row.id) || seen.has(row.id)) fail('Expected a unique indexed showcase ID')
+    seen.add(row.id)
+    if (!Object.hasOwn(row, 'gallery')) {
+      if (Object.keys(row).length !== 4 || !icons.has(row.icon) || !phrase(row.zh) || !phrase(row.en)) {
+        fail(`${row.id}: expected icon and both localized example triples`)
+      }
+      continue
+    }
+    if (Object.keys(row).length !== 2 || !Array.isArray(row.gallery) || !row.gallery.length || row.gallery.length > 8) {
+      fail(`${row.id}: expected 1–8 gallery pairs`)
+    }
+    for (const pair of row.gallery) {
+      if (!object(pair) || Object.keys(pair).length !== 2) fail('Expected thumb and src')
+      for (const hash of [pair.thumb, pair.src]) {
+        if (typeof hash !== 'string' || !/^[a-f0-9]{64}$/.test(hash)) fail('Expected a WebP SHA-256')
+        const bytes = read(`docs/gallery/${hash}.webp`)
+        if (bytes.length > 512 * 1024 || bytes.toString('ascii', 0, 4) !== 'RIFF' ||
+            bytes.toString('ascii', 8, 12) !== 'WEBP' || bytes.readUInt32LE(4) !== bytes.length - 8 ||
+            createHash('sha256').update(bytes).digest('hex') !== hash) fail(`${row.id}: invalid WebP or digest`)
+      }
+    }
+  }
+}
+
 export function validateIndex(ref) {
   const { listings, pins, lines } = parseSources(readCatalogFile('plugins.txt', ref).toString('utf8'))
   const document = indexedDocument(ref)
@@ -84,6 +118,7 @@ export function validateIndex(ref) {
     }
     entries.set(key, { name: row.name, releases })
   }
+  validateShowcases(index.metadata?.showcases, names, (path) => readCatalogFile(path, ref))
   const featured = index.metadata?.featured
   if (featured !== undefined && (!Array.isArray(featured) || new Set(featured).size !== featured.length ||
       !featured.every((name) => names.has(name) || officialKey(name)))) {
@@ -212,6 +247,9 @@ export async function validateCatalog({ base, head, generatedOnly = false } = {}
     fail('Update both contribution tutorials together: docs/submit-plugin.md and docs/submit-plugin.zh-CN.md')
   }
   const previous = validateIndex(base)
+  if (generatedOnly && !equal(current.index.metadata?.showcases, previous.index.metadata?.showcases)) {
+    fail('Showcase changes require manual review')
+  }
   // A release, migration or automatic publisher must never assign editorial placement.
   const featured = current.index.metadata?.featured
   const oldFeatured = previous.index.metadata?.featured

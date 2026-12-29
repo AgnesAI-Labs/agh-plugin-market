@@ -871,6 +871,27 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "@linxin666/agh-agents-codex",
+        "icon": "code",
+        "zh": [
+          "查看 Codex 适配器的执行模式和参数选项",
+          "适配器",
+          "执行选项"
+        ],
+        "en": [
+          "Inspect the execution mode and options of the Codex adapter",
+          "Adapter",
+          "Execution options"
+        ],
+        "gallery": [
+          {
+            "thumb": "8b814ea154663a4ea88aa9734125bc6c8fcf2870afdd47aa5b894d9eb3313452",
+            "src": "241fa612650a452c813f1bfb3f86a3bcc118fb736ca2dcfbc791d2d4e1ed0195"
+          }
+        ],
+        "factoryDigest": "604200924cf0de706c3a9ed92aa90fda6a9c1d294000a67ce920ae7bac268c82"
       }
     ],
     "sortKeys": {}
@@ -4903,6 +4924,50 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@linxin666/agh-agents-codex",
+      "title": {
+        "en": "@linxin666/agh-agents-codex",
+        "zh-cn": "@linxin666/agh-agents-codex"
+      },
+      "description": {
+        "en": "Runs the OpenAI Codex CLI in exec mode from Agnes and reads its JSONL event stream.",
+        "zh-cn": "Runs the OpenAI Codex CLI in exec mode from Agnes and reads its JSONL event stream."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "codex",
+          "codex-cli",
+          "coding-agent",
+          "cli"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.41",
+          "publishTimestamp": 1798472583,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "5f36155773b74bfc8d8a8b7615053560fa02db64"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool"
           ]
         }
       ]

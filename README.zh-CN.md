@@ -171,5 +171,12 @@
 | [agh&#45;bloom&#45;theme](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-bloom-theme` | `0.35.0` |
 | [&#64;agh&#45;plugin&#45;hub&#47;schemas](https://github.com/AgnesAI-Labs/agh-plugins) | `@agh-plugin-hub/schemas` | `0.5.0` |
 | [agh&#45;liketavern](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-liketavern` | `0.7.0` |
+| [agh&#45;status&#45;rotator](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-status-rotator` | `0.39.0` |
+| [&#64;open&#45;pets&#47;claude](https://github.com/AgnesAI-Labs/agh-plugins) | `@open-pets/claude` | `5.0.0` |
+| [&#64;michengai&#47;agh&#45;agency&#45;agents](https://github.com/AgnesAI-Labs/agh-plugins) | `@michengai/agh-agency-agents` | `1.6.1` |
+| [&#64;vibeinging&#47;agh&#45;canvas&#45;tools](https://github.com/AgnesAI-Labs/agh-plugins) | `@vibeinging/agh-canvas-tools` | `0.0.1` |
+| [&#64;michengai&#47;agh&#45;archive&#45;manager](https://github.com/AgnesAI-Labs/agh-plugins) | `@michengai/agh-archive-manager` | `1.10.3` |
+| [agh&#45;craft&#45;anything](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-craft-anything` | `0.7.3` |
+| [&#64;michengai&#47;agh&#45;skills&#45;manager](https://github.com/AgnesAI-Labs/agh-plugins) | `@michengai/agh-skills-manager` | `1.5.19` |
 
 <!-- market-catalog:end -->

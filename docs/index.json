@@ -3060,6 +3060,327 @@
           ]
         }
       ]
+    },
+    {
+      "name": "agh-status-rotator",
+      "title": {
+        "en": "agh-status-rotator",
+        "zh-cn": "agh-status-rotator"
+      },
+      "description": {
+        "en": "Turn the workbench status line into a phase-aware phrase machine: 1670 meme phrases, typewriter reveal, rainbow gradient, bilibili-style danmaku and 14 theme packs, all editable from a studio page.",
+        "zh-cn": "Turn the workbench status line into a phase-aware phrase machine: 1670 meme phrases, typewriter reveal, rainbow gradient, bilibili-style danmaku and 14 theme packs, all editable from a studio page."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "plugin",
+          "ui",
+          "status",
+          "status-label",
+          "rotator",
+          "typewriter",
+          "rainbow",
+          "phrase-bank",
+          "danmaku",
+          "meme"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.39.0",
+          "publishTimestamp": 1797964090,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "6c10262bb00c837c97ab6beffc504b6990b1bedb"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@open-pets/claude",
+      "title": {
+        "en": "@open-pets/claude",
+        "zh-cn": "@open-pets/claude"
+      },
+      "description": {
+        "en": "OpenPets integration for Claude Code: lifecycle hooks, pet reactions and MCP server setup.",
+        "zh-cn": "OpenPets integration for Claude Code: lifecycle hooks, pet reactions and MCP server setup."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "5.0.0",
+          "publishTimestamp": 1797939557,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "479868babd4ceaa4f4d7cf7b04d6a02c9e4b16fa"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@michengai/agh-agency-agents",
+      "title": {
+        "en": "@michengai/agh-agency-agents",
+        "zh-cn": "@michengai/agh-agency-agents"
+      },
+      "description": {
+        "en": "Agency experts for Agnes Harness — 331 summonable domain experts (22 divisions) and 5 expert teams, with enable/disable gating, a create-with-AI authoring flow, per-team coordinator prompts and zh/en/es/pt locales, exposed as tools plus one summon workflow skill.",
+        "zh-cn": "Agency experts for Agnes Harness — 331 summonable domain experts (22 divisions) and 5 expert teams, with enable/disable gating, a create-with-AI authoring flow, per-team coordinator prompts and zh/en/es/pt locales, exposed as tools plus one summon workflow skill."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agency-agents",
+          "subagents",
+          "experts",
+          "teams",
+          "multi-agent"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.6.1",
+          "publishTimestamp": 1797864792,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "d58ddcc0fa51a81941c70d9deed6e6f038848b08"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@vibeinging/agh-canvas-tools",
+      "title": {
+        "en": "@vibeinging/agh-canvas-tools",
+        "zh-cn": "@vibeinging/agh-canvas-tools"
+      },
+      "description": {
+        "en": "Session-scoped versioned Canvas and local Site tools for AGH",
+        "zh-cn": "Session-scoped versioned Canvas and local Site tools for AGH"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "canvas",
+          "site",
+          "document",
+          "versioned"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.0.1",
+          "publishTimestamp": 1797761465,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "330df2406e81c483add14d1a5f0a0d133c3bcc6a"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@michengai/agh-archive-manager",
+      "title": {
+        "en": "@michengai/agh-archive-manager",
+        "zh-cn": "@michengai/agh-archive-manager"
+      },
+      "description": {
+        "en": "会话归档管理器：把不活跃的会话存档、恢复、收藏、检索与永久删除，并诊断损坏的会话日志（JSONL 存储根由 root 参数或 AGH_ARCHIVE_MANAGER_ROOT 指定）。",
+        "zh-cn": "会话归档管理器：把不活跃的会话存档、恢复、收藏、检索与永久删除，并诊断损坏的会话日志（JSONL 存储根由 root 参数或 AGH_ARCHIVE_MANAGER_ROOT 指定）。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agh",
+          "archive",
+          "session-management",
+          "favorites",
+          "diagnose"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.10.3",
+          "publishTimestamp": 1797736682,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "3490369a749f1f681cdbf4ace00dbb548d496c7d"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-craft-anything",
+      "title": {
+        "en": "agh-craft-anything",
+        "zh-cn": "agh-craft-anything"
+      },
+      "description": {
+        "en": "Craft Anything 的本地 CLI 接入：研究与复刻任意网站、应用或游戏，内置 stdio MCP 桥接（mcp__craft__* 工具、模式热切换、工具白名单）与状态、子命令、官方构建安装工具。",
+        "zh-cn": "Craft Anything 的本地 CLI 接入：研究与复刻任意网站、应用或游戏，内置 stdio MCP 桥接（mcp__craft__* 工具、模式热切换、工具白名单）与状态、子命令、官方构建安装工具。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "craft-anything",
+          "reverse-engineering",
+          "mcp",
+          "evidence"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.7.3",
+          "publishTimestamp": 1797694992,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "3fdacf1e9b08c5b77ed74d36c89449cf9403e3e2"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "mcp"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@michengai/agh-skills-manager",
+      "title": {
+        "en": "@michengai/agh-skills-manager",
+        "zh-cn": "@michengai/agh-skills-manager"
+      },
+      "description": {
+        "en": "Skills manager for AGH — inventory, categorise, discover, install, update, back up and safely remove local agent skills without touching third-party files",
+        "zh-cn": "Skills manager for AGH — inventory, categorise, discover, install, update, back up and safely remove local agent skills without touching third-party files"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "skills",
+          "skill-manager",
+          "agent-skills",
+          "workspace"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.5.19",
+          "publishTimestamp": 1797655165,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "6eb262e472ef9b30210b8a8113aaf0d00889ea4b"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
     }
   ]
 }

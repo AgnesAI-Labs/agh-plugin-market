@@ -3697,6 +3697,322 @@
           ]
         }
       ]
+    },
+    {
+      "name": "@mebular/agh-plugin",
+      "title": {
+        "en": "@mebular/agh-plugin",
+        "zh-cn": "@mebular/agh-plugin"
+      },
+      "description": {
+        "en": "Mebular 记忆与任务图接入：把本机 Mebular 守护进程的 MCP 端点声明为 AGH 连接，并提供运行时接入状态自检与记忆/任务协作约定说明。",
+        "zh-cn": "Mebular 记忆与任务图接入：把本机 Mebular 守护进程的 MCP 端点声明为 AGH 连接，并提供运行时接入状态自检与记忆/任务协作约定说明。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "mcp",
+          "memory",
+          "task-graph",
+          "mebular"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.3.9",
+          "publishTimestamp": 1797717561,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "7bf90d3c4476587b05326618c0af4dd4d6df93a9"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "managed-agents",
+      "title": {
+        "en": "managed-agents",
+        "zh-cn": "managed-agents"
+      },
+      "description": {
+        "en": "AGH 社区插件：把 managed-agents（SandBase Harness）自托管运行时的 MCP 桥接入 AGH，并提供只读的连通性自检工具。",
+        "zh-cn": "AGH 社区插件：把 managed-agents（SandBase Harness）自托管运行时的 MCP 桥接入 AGH，并提供只读的连通性自检工具。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "mcp",
+          "model-context-protocol",
+          "agent-runtime",
+          "self-hosted",
+          "sessions"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.3.8",
+          "publishTimestamp": 1797674194,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "a600edf785c012d43ae69465bb101082e0a4a697"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "google-trends-for-agent",
+      "title": {
+        "en": "google-trends-for-agent",
+        "zh-cn": "google-trends-for-agent"
+      },
+      "description": {
+        "en": "Google Trends 搜索热度接入：把提供四个 trends_* 工具的本地 stdio MCP 服务 gtfa-mcp 声明为 AGH 连接，并提供接入自检与取数约定技能。",
+        "zh-cn": "Google Trends 搜索热度接入：把提供四个 trends_* 工具的本地 stdio MCP 服务 gtfa-mcp 声明为 AGH 连接，并提供接入自检与取数约定技能。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "mcp",
+          "google-trends",
+          "search-interest",
+          "calibration"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.69",
+          "publishTimestamp": 1797653077,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "9e9c3b3c30b4f2bf4e4b2448a8f95eba36d38ba8"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-computer-use-win",
+      "title": {
+        "en": "agh-computer-use-win",
+        "zh-cn": "agh-computer-use-win"
+      },
+      "description": {
+        "en": "AGH 社区插件：把 Windows 桌面与浏览器 Computer Use 的本地 stdio MCP 服务（上游 npm 包 / wcu-mcp）以可直接启动的 npx 声明接入 AGH，并提供只读的桥接环境自检工具。",
+        "zh-cn": "AGH 社区插件：把 Windows 桌面与浏览器 Computer Use 的本地 stdio MCP 服务（上游 npm 包 / wcu-mcp）以可直接启动的 npx 声明接入 AGH，并提供只读的桥接环境自检工具。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "mcp",
+          "computer-use",
+          "windows",
+          "uia",
+          "desktop-automation"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.7.1",
+          "publishTimestamp": 1797593304,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "2a0eb9b924ae14da4de55aaadc23e39c82831df5"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "deeptide",
+      "title": {
+        "en": "deeptide",
+        "zh-cn": "deeptide"
+      },
+      "description": {
+        "en": "DeepTide sample-derived coding skills for AGH: pixel art, premium visual style, HTML decks, roguelike and casual game systems, responsive canvas shells, coding-agent delivery, research briefs, and Publish/Remix playbooks.",
+        "zh-cn": "DeepTide sample-derived coding skills for AGH: pixel art, premium visual style, HTML decks, roguelike and casual game systems, responsive canvas shells, coding-agent delivery, research briefs, and Publish/Remix playbooks."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agent-skills",
+          "deeptide",
+          "pixel-art",
+          "game-dev",
+          "visual-design"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.11.8",
+          "publishTimestamp": 1797607599,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "5c2703877befb01b6895726cbe06ec30605e0222"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@yunmiao/studymate",
+      "title": {
+        "en": "@yunmiao/studymate",
+        "zh-cn": "@yunmiao/studymate"
+      },
+      "description": {
+        "en": "StudyMate：学习系统的十二个技能（AGH 社区插件）",
+        "zh-cn": "StudyMate：学习系统的十二个技能（AGH 社区插件）"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "learning",
+          "skills"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "2.2.0",
+          "publishTimestamp": 1797580596,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "d5e9107a098e154328042ec76d5d0310fa589046"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "dingtalk-message",
+      "title": {
+        "en": "dingtalk-message",
+        "zh-cn": "dingtalk-message"
+      },
+      "description": {
+        "en": "钉钉消息发送技能：Webhook 自定义机器人与企业内部机器人两种接入方式，覆盖文本、Markdown、链接、ActionCard、FeedCard 消息与单聊/群聊投递，附请求样例与错误码速查。",
+        "zh-cn": "钉钉消息发送技能：Webhook 自定义机器人与企业内部机器人两种接入方式，覆盖文本、Markdown、链接、ActionCard、FeedCard 消息与单聊/群聊投递，附请求样例与错误码速查。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "dingtalk",
+          "message",
+          "webhook",
+          "robot",
+          "notification"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.3.0",
+          "publishTimestamp": 1797531580,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "78939eb038908118d57b7203db13ad9b379d4bd6"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
     }
   ]
 }

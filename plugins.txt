@@ -150,3 +150,17 @@ https://github.com/AgnesAI-Labs/agh-plugins 100x-engineer-skill
 # pin: https://github.com/AgnesAI-Labs/agh-plugins 100x-engineer-skill 0.2.0 964bfe6f2a0e3c3cf1283320dfb303031a11a0d5
 https://github.com/AgnesAI-Labs/agh-plugins helloagents
 # pin: https://github.com/AgnesAI-Labs/agh-plugins helloagents 3.1.9 c261f8f327208030c3b9c02d626646f3e0995929
+https://github.com/AgnesAI-Labs/agh-plugins @mebular/agh-plugin
+# pin: https://github.com/AgnesAI-Labs/agh-plugins @mebular/agh-plugin 0.3.9 7bf90d3c4476587b05326618c0af4dd4d6df93a9
+https://github.com/AgnesAI-Labs/agh-plugins managed-agents
+# pin: https://github.com/AgnesAI-Labs/agh-plugins managed-agents 0.3.8 a600edf785c012d43ae69465bb101082e0a4a697
+https://github.com/AgnesAI-Labs/agh-plugins google-trends-for-agent
+# pin: https://github.com/AgnesAI-Labs/agh-plugins google-trends-for-agent 0.2.69 9e9c3b3c30b4f2bf4e4b2448a8f95eba36d38ba8
+https://github.com/AgnesAI-Labs/agh-plugins agh-computer-use-win
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-computer-use-win 0.7.1 2a0eb9b924ae14da4de55aaadc23e39c82831df5
+https://github.com/AgnesAI-Labs/agh-plugins deeptide
+# pin: https://github.com/AgnesAI-Labs/agh-plugins deeptide 0.11.8 5c2703877befb01b6895726cbe06ec30605e0222
+https://github.com/AgnesAI-Labs/agh-plugins @yunmiao/studymate
+# pin: https://github.com/AgnesAI-Labs/agh-plugins @yunmiao/studymate 2.2.0 d5e9107a098e154328042ec76d5d0310fa589046
+https://github.com/AgnesAI-Labs/agh-plugins dingtalk-message
+# pin: https://github.com/AgnesAI-Labs/agh-plugins dingtalk-message 0.3.0 78939eb038908118d57b7203db13ad9b379d4bd6

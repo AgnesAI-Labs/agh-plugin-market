@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-plugin-wallpaper-engine-media-bridge",
+        "icon": "message-square",
+        "zh": [
+          "查看系统媒体桥当前能否读取播放状态",
+          "媒体桥",
+          "播放状态"
+        ],
+        "en": [
+          "Check whether the media bridge can read the current playback state",
+          "Media bridge",
+          "Playback status"
+        ],
+        "factoryDigest": "9f09eaf3c4e9ca0ce21374def982eb04caeeed84ff3e4350224e09efa537a884"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4917,47 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-plugin-wallpaper-engine-media-bridge",
+      "title": {
+        "en": "agh-plugin-wallpaper-engine-media-bridge",
+        "zh-cn": "agh-plugin-wallpaper-engine-media-bridge"
+      },
+      "description": {
+        "en": "System media bridge for the wallpaper engine: read now-playing metadata, sample the 64-band audio spectrum and send playback commands as AGH tools.",
+        "zh-cn": "System media bridge for the wallpaper engine: read now-playing metadata, sample the 64-band audio spectrum and send playback commands as AGH tools."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.5.6",
+          "publishTimestamp": 1798489666,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "081340249faff55d64286ab80fbd7e8bb8bb52fd"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

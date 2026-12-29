@@ -871,6 +871,27 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "@linxin666/agh-remote-bridge",
+        "icon": "code",
+        "zh": [
+          "核对移动端连接所需的桥接协议和消息类型",
+          "桥接协议",
+          "消息清单"
+        ],
+        "en": [
+          "Check the bridge protocol and messages for the mobile client",
+          "Bridge protocol",
+          "Message types"
+        ],
+        "gallery": [
+          {
+            "thumb": "1044ae474733cc8ac5a2f660fa223af354ebfe02c5b20a66b24d144783bb576b",
+            "src": "c7764c0868086b3e400fb735d2110488da40f1264b4291e1225fa86541a23f19"
+          }
+        ],
+        "factoryDigest": "aedb35033604bee3ef9615940cae591ae6caeec10cf75a37de3f5b73da2ccfb0"
       }
     ],
     "sortKeys": {}
@@ -4903,6 +4924,48 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@linxin666/agh-remote-bridge",
+      "title": {
+        "en": "@linxin666/agh-remote-bridge",
+        "zh-cn": "@linxin666/agh-remote-bridge"
+      },
+      "description": {
+        "en": "Remote bridge host adaptor for protocol v1: one-shot bootstrap pairing with a P-256 challenge-response, a revocable device roster, P-256 ECDH + HKDF AES-256-GCM sealed frames, and the protocol v1 frame surface published on one exact WebSocket route.",
+        "zh-cn": "Remote bridge host adaptor for protocol v1: one-shot bootstrap pairing with a P-256 challenge-response, a revocable device roster, P-256 ECDH + HKDF AES-256-GCM sealed frames, and the protocol v1 frame surface published on one exact WebSocket route."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.41",
+          "publishTimestamp": 1798512611,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "a3e45c831fe4c169d0e8b5f78cb181ebdafbc78a"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "ui"
           ]
         }
       ]

@@ -166,3 +166,5 @@ https://github.com/AgnesAI-Labs/agh-plugins @yunmiao/studymate
 # pin: https://github.com/AgnesAI-Labs/agh-plugins @yunmiao/studymate 2.2.0 d5e9107a098e154328042ec76d5d0310fa589046
 https://github.com/AgnesAI-Labs/agh-plugins dingtalk-message
 # pin: https://github.com/AgnesAI-Labs/agh-plugins dingtalk-message 0.3.0 78939eb038908118d57b7203db13ad9b379d4bd6
+https://github.com/AgnesAI-Labs/agh-plugins polaris-plugin-hello
+# pin: https://github.com/AgnesAI-Labs/agh-plugins polaris-plugin-hello 0.1.0 bd22e2ff00c515756feff3dcf91c4144c024fc5a

@@ -871,6 +871,27 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-plugin-wallpaper-engine-seasonal",
+        "icon": "sparkles",
+        "zh": [
+          "查看壁纸引擎支持哪些季节场景",
+          "季节目录",
+          "场景列表"
+        ],
+        "en": [
+          "Explore the seasonal scenes included in the wallpaper engine",
+          "Season catalog",
+          "Scene list"
+        ],
+        "gallery": [
+          {
+            "thumb": "2591cdf5cb1cb0bb9d97628150b91ecedc802b44d909849c0d310d1742f238e6",
+            "src": "a8dcf3cd8ccbe593eaed9afe8e68623122b2432a4b38cf01ebf99a6d48fad839"
+          }
+        ],
+        "factoryDigest": "12a59bc58cf054f6a2c64d6ed81c2ceb2b7ec682847dd58d0795517016fa06c9"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4923,47 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-plugin-wallpaper-engine-seasonal",
+      "title": {
+        "en": "agh-plugin-wallpaper-engine-seasonal",
+        "zh-cn": "agh-plugin-wallpaper-engine-seasonal"
+      },
+      "description": {
+        "en": "Seasonal scene system for the wallpaper engine: 24 solar terms, Chinese/Western festivals, lunar dates, persisted seasonal config, and 134 bundled WebP eaves textures, exposed as AGH tools.",
+        "zh-cn": "Seasonal scene system for the wallpaper engine: 24 solar terms, Chinese/Western festivals, lunar dates, persisted seasonal config, and 134 bundled WebP eaves textures, exposed as AGH tools."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.5.6",
+          "publishTimestamp": 1798492017,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "69b8fbb3a6ba97531c3fc78685b53c7d00cbbb99"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

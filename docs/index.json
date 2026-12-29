@@ -871,6 +871,27 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "perfect-web-clone",
+        "icon": "code",
+        "zh": [
+          "测量我方产品页的间距和字体并生成 Vite 页面",
+          "产品页地址",
+          "页面工程"
+        ],
+        "en": [
+          "Measure spacing and type on our product page and build a Vite replica",
+          "Product page",
+          "Vite project"
+        ],
+        "gallery": [
+          {
+            "thumb": "7c705ab5fce25d3e04d8f02fc15225ef5125395e2017876116ab1ccd14ea8f42",
+            "src": "9e0dbe0df951a1a2bd74dd3130e83c87aa8ad9c03a4d507d94c1661924b03911"
+          }
+        ],
+        "factoryDigest": "51e86988b333d5e07eb8807b8366611aefb93b2f903e2861a9e046b8c0305f36"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4923,52 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "perfect-web-clone",
+      "title": {
+        "en": "perfect-web-clone",
+        "zh-cn": "perfect-web-clone"
+      },
+      "description": {
+        "en": "Pixel-perfect clones of any webpage. Paste a URL, get a measured Vite + React replica.",
+        "zh-cn": "Pixel-perfect clones of any webpage. Paste a URL, get a measured Vite + React replica."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "pixel-perfect",
+          "web-clone",
+          "react",
+          "vite"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "3.0.0",
+          "publishTimestamp": 1797880363,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "7d6acb1b1b4a43c4e7ebb0542f54ce576f5d53f1"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

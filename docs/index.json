@@ -29,7 +29,13 @@
           "Delivery notes",
           "Four-column board"
         ],
-        "factoryDigest": "16340f8bda2b640dbabb5da0cb19d2f2c385a9074f349d9fba6059b677e97313"
+        "gallery": [
+          {
+            "thumb": "bfc0f055a667c3ceeb75bf09fed0afe8b7afee8f2392b978544405ecbb6fbf19",
+            "src": "1e53bbfa38723af912861d332c300038e7f025faa320830c1a09ecd1743b5b30"
+          }
+        ],
+        "factoryDigest": "9a28021e7ff806cffc2bb1bf97eda8203d88f2555a17a1afad313c5166f3bb1f"
       },
       {
         "id": "agh-engramory",
@@ -44,7 +50,13 @@
           "Startup notes",
           "Indexed memory"
         ],
-        "factoryDigest": "0c781486570e375f38faf7e90ae536337bee21751906fe1b0fe2a5bd29be4d32"
+        "gallery": [
+          {
+            "thumb": "fce78a275998d8b2ad902258e3a4971135f95c042befac900b2ddcf8659816f4",
+            "src": "ef5cc232332d33fdedbb22897a174b48961a4ccb8c25470e937d916a0c3b502e"
+          }
+        ],
+        "factoryDigest": "2c3e8d82adb64814d4316d176ac3beba5fbeba7fbad5cd849b804db5706db595"
       },
       {
         "id": "@ayanehana/agh-reasoning-effort",
@@ -59,7 +71,13 @@
           "Model family",
           "Effort levels"
         ],
-        "factoryDigest": "579005a9a584a7d6593e7bc32f64308a0ee9fc53a7275a2d34d8d64325eacecc"
+        "gallery": [
+          {
+            "thumb": "a58ab7ca357aee0162f3a79b7ad9bf2fc86b322f52d12a85c2f1c3c3d9cc0fd8",
+            "src": "d2ee80018e7291e41a8297f202c1cd91fde493ff9ff0c9f3efe92d2800cdc97c"
+          }
+        ],
+        "factoryDigest": "3e25ac13e9b90373a98db5c3e834265c6732f7dea3958e207fea762f917a1b48"
       },
       {
         "id": "agh-config-manager",
@@ -74,7 +92,13 @@
           "Current settings",
           "Backup and guide"
         ],
-        "factoryDigest": "40f5e4304a4d74ea0ac06740b4e760898cdfc2a5a36797ed1871a507898f3c57"
+        "gallery": [
+          {
+            "thumb": "85dd96750c953c00d4820a415c96dc11e5012e2f893abc3535b6e26a03c883be",
+            "src": "a1785b88e502f47a5e1c471fc6c3f3ae925454d3a59468d33c9b53421f8fd774"
+          }
+        ],
+        "factoryDigest": "696ba15b0a1228664bf91ef876d409ff686f14ac7db1bfd6c77706ef8cea546f"
       },
       {
         "id": "terrain",
@@ -89,7 +113,13 @@
           "Sign-in module",
           "Decision records"
         ],
-        "factoryDigest": "47c8a53ac2dd1da4fa46d7cfa1f3a267e867ab5b1c72741dc31ff109760d6d28"
+        "gallery": [
+          {
+            "thumb": "07faa26ba6085a88ab39d8e81e0ed7b3bb551fc98879eb91da791b4148e84842",
+            "src": "c8008101d2d10fdb80aaacdf713a7c2de101c997997b8e28d72f43cec5873e23"
+          }
+        ],
+        "factoryDigest": "5aad8c8171e2e660d423aed7bb75ab2cd74066673ce4c86cb62126940c934098"
       },
       {
         "id": "100x-engineer-skill",
@@ -119,7 +149,13 @@
           "Research notes",
           "Traceable report"
         ],
-        "factoryDigest": "96438e6e638971052fe7ccb6358322fc2f49471181418073dce62de33266d2bd"
+        "gallery": [
+          {
+            "thumb": "3b3c967d43cd0b37dd557ea90f22459998cb7af4471ecc63add055c5f44e5b43",
+            "src": "9d63458515a3e2dd23e41ebb0ea52f82557e452a2e99305bb60f281df3e5fd3e"
+          }
+        ],
+        "factoryDigest": "c29bc30fbf614b63c4568248f6fabb2c3f43b9872f3f954dc7c8f662ef182918"
       },
       {
         "id": "@mengbot/mem",
@@ -134,7 +170,13 @@
           "Deployment notes",
           "Knowledge card"
         ],
-        "factoryDigest": "bb561de3ea2e8b41ce270aa9016009346a717ae971002dcda6676fa377e44eef"
+        "gallery": [
+          {
+            "thumb": "15635f6988a94b310c79f594a54339820f37235f93c14abb2efab700b8ccff02",
+            "src": "091d74c8815e2b1624e80611a0144af7c28d930eb25fc3d0d8ab5ec8c62c2cb0"
+          }
+        ],
+        "factoryDigest": "43362be3316be9be5f3c44af5f8739c4ca9be43139394fdce68116eb755b9d92"
       },
       {
         "id": "agh-notify-me",
@@ -164,7 +206,17 @@
           "Night reading",
           "Dark palette"
         ],
-        "factoryDigest": "1582d1077e4d970955c280ac05cf86870799bbf5b966356bbc78327af31f028f"
+        "gallery": [
+          {
+            "thumb": "bac5d733c26412a35c0479e76997f6ffb01d13cc9e47ac7f2b87961b2c851839",
+            "src": "42d501a78bc4b07f63dd4446e393d69270a8667ed503cd0059324e98f096357d"
+          },
+          {
+            "thumb": "ac57cd1d91c9d248a3b1690e1865a4b587e8a470f0f36952af6b8780ca60c55d",
+            "src": "a9615f9fd8685b271c883adaa0d4da7ec88249e3e0c32f723c216a11b42d30a2"
+          }
+        ],
+        "factoryDigest": "79632849306cf9f88d1ff6f9e7532047931e01f5e8af06ecda23955b2ea07c3b"
       },
       {
         "id": "@agh-plugin-hub/schemas",
@@ -179,7 +231,13 @@
           "Sample bundle",
           "Missing fields"
         ],
-        "factoryDigest": "4db644bacab356657d087ffa87a1745305d301f9e908755a57eb49814ffd6f31"
+        "gallery": [
+          {
+            "thumb": "dbb17049fa95dab9697dcc324b59b8efb03400e082da4a37b7c85207b02678e5",
+            "src": "dfd7891fa2ceccbe9cc1ba17a8c6817be91f5f0939e1576ca0a253cf591d0c19"
+          }
+        ],
+        "factoryDigest": "968c28f4f5c81627f5625b86629768f66f8914d93db29fd5820095d77f64d7f1"
       },
       {
         "id": "agh-liketavern",
@@ -194,7 +252,13 @@
           "Card and lorebook",
           "Roleplay"
         ],
-        "factoryDigest": "3091dc1c98dba1054469dc09dd44fc357e1e17166a43a5fe8760fa6ad3e6eb2f"
+        "gallery": [
+          {
+            "thumb": "9f7baaf6fea453b71827a463be0412aa983f95dad9df6f5bc888e6d69e1431a1",
+            "src": "d80ce8cc0704373527730d2768b76bb80a31a30c37946f7f0b9d5df88130bc4d"
+          }
+        ],
+        "factoryDigest": "3cbdb3422565fa5c545191e2224e72547787ac4d6c461ce6ba457eb6a73a1222"
       },
       {
         "id": "agh-status-rotator",
@@ -209,7 +273,13 @@
           "Running phase",
           "Phrase preview"
         ],
-        "factoryDigest": "606ae80c52381bdb6c938719bf5caf708ff81e160c9e7a7bced28400e7ff92da"
+        "gallery": [
+          {
+            "thumb": "358c7a98b04c7e1d01341a2bfaddf86d7d1646244c6413d862881dbfbf1e845e",
+            "src": "ed20aa20666c3e561ae843971e0be4d762f47df2954ce3464bcecf8eb51f76d2"
+          }
+        ],
+        "factoryDigest": "1bed4024cb195880cceeecc85b0f87624d2dea72306f2354815a8d9fc391d158"
       },
       {
         "id": "@open-pets/claude",
@@ -224,7 +294,13 @@
           "Task completion",
           "Pet reaction"
         ],
-        "factoryDigest": "d045e9d24eb4d737f80c6e63f9183c25658a8d4c3411de44c7796c05354ff6f7"
+        "gallery": [
+          {
+            "thumb": "814a6f8dcba5a3c0cc12b88b9da3892fc52d953e6a6a76e1966ca7aed6e227b1",
+            "src": "a1909c2330b998a2784f3d75a1b023797a1210e2b1dbda01d396b0e1cfbc79b4"
+          }
+        ],
+        "factoryDigest": "55093172553b86c1f33dc723a96a29df8e6f57403e3130db1441a28dba083534"
       },
       {
         "id": "@michengai/agh-agency-agents",
@@ -239,7 +315,13 @@
           "Mobile UX",
           "Expert shortlist"
         ],
-        "factoryDigest": "4981695f5a9d012ad6feb4a860663f9c051fd4e33195c2913e1df6f5d535654a"
+        "gallery": [
+          {
+            "thumb": "b3bcbf9453fd6780dd2ec16b4170a346fcf2eba91fa0aafa4499af342aa93ed1",
+            "src": "d33532173fa3db2d2a711b34e72c4101d9be9d7986d6e55c768bd764b04a5c30"
+          }
+        ],
+        "factoryDigest": "9f0cab43d95d9f8c035f9eaaf12a9d803704f41a1b3b361da1e0355beafe6d2c"
       },
       {
         "id": "@vibeinging/agh-canvas-tools",
@@ -254,7 +336,13 @@
           "Plan canvas",
           "Version history"
         ],
-        "factoryDigest": "08903fb71421fefd186bab23f60d724c61ad80c410ef880b43c8ac9b312373ff"
+        "gallery": [
+          {
+            "thumb": "887de28f4a74223acdd84a57d17d5cee980a35165c19d78342c40804d7a6074d",
+            "src": "a48a4ee8b968f035fcb31d67e4d5bac5019f356423b9651d3243ca38a7389842"
+          }
+        ],
+        "factoryDigest": "d71f200c050f75c19ef2c7003e02a0a5d9a512eb35770587cc2b6ffa886505a5"
       },
       {
         "id": "@michengai/agh-archive-manager",
@@ -269,7 +357,13 @@
           "Design discussion",
           "Archived sessions"
         ],
-        "factoryDigest": "ae757243ad3fa0957b81d9249948291633d5a8f60add79a93bea799adf2f1599"
+        "gallery": [
+          {
+            "thumb": "289ec4cbfeee1e1faced7516597c0c5cf60a9a46b87e6aff3fbd8b734a921a4b",
+            "src": "932913a5eb951c3b4b98bb4012e6993b7b1343e15382763d39e2621961ad94b0"
+          }
+        ],
+        "factoryDigest": "0649f61e830def6d74f311b1c439c3b2aa0e5f748ecc1f49756955b0aa79532a"
       },
       {
         "id": "@mebular/agh-plugin",
@@ -344,7 +438,13 @@
           "Workspace skills",
           "Grouped inventory"
         ],
-        "factoryDigest": "5fe5bb82ccce42be54bbab96972177e782c549873f5dcbd186a45bf11b56a72c"
+        "gallery": [
+          {
+            "thumb": "b7b1090b0263827d311360eb6db89725908e602ad11a08280d006ae723ed4e89",
+            "src": "793fad55173cfc3b5a8d33694c55f485c8f2227eccd7d335a39089be8dd22bfa"
+          }
+        ],
+        "factoryDigest": "a23d6a2b892541d5cd969fc5fb691a28e215a6691ccc57fed510c35c65e62c95"
       },
       {
         "id": "google-trends-for-agent",
@@ -389,7 +489,13 @@
           "Night reading",
           "Palette choice"
         ],
-        "factoryDigest": "55004ac486f8e0314260b7ea19fce4f2401fc8f0181c78dd7ed173431edf655c"
+        "gallery": [
+          {
+            "thumb": "f7f6f342a48e8ce75637d461f9e43aa91388c98d70454fc495c11e36073fa48d",
+            "src": "edcce9a73180b982f4dc43822d5af0d3c56161484c5de4e793dba30a0eb9eba9"
+          }
+        ],
+        "factoryDigest": "8f991b29e3d2632c9e99f076af6367e50842ea87e7eb6f825e488c750c97145b"
       },
       {
         "id": "agh-campaign-memory",
@@ -479,7 +585,13 @@
           "Commute study",
           "Research plan"
         ],
-        "factoryDigest": "f3a2c4332cde0d89b5e7cecbb714c917d3a4e89dca033fe50d209dc576a06daf"
+        "gallery": [
+          {
+            "thumb": "1df67c09ebd1842c441bbb27a3fd83f2f3a65393e5dec4609fef4531d3ffa765",
+            "src": "5a54589a56757bd8988254566e794acfdee6da2b728b4387cb5729629c9602f4"
+          }
+        ],
+        "factoryDigest": "fa499769f469409fb3522670e83de10a645c88b4224f0300218f5110b9c154d6"
       },
       {
         "id": "dingtalk-message",
@@ -816,6 +928,12 @@
           "Find notes related to the kickoff meeting",
           "Keywords",
           "Notes"
+        ],
+        "gallery": [
+          {
+            "src": "2a13016a18ef78b3b16b0a0fd86d523617611705c82d7e947c5ace2c36382172",
+            "thumb": "e97ad1d4cdd367648de464b8470a1338274b0932f71b42cb9397643fa3d30cd6"
+          }
         ]
       },
       {
@@ -1110,6 +1228,12 @@
           "Plan an evaluation comparing two models",
           "Models",
           "Test plan"
+        ],
+        "gallery": [
+          {
+            "src": "5b727c2d0094c620f80073281f55b8b41db25a6ef64dc576353309f7cfa1508e",
+            "thumb": "19c4b72079939bfe7ae449849b803df58f88506a6fdc0807b83d187154f40c4a"
+          }
         ]
       },
       {
@@ -1124,6 +1248,12 @@
           "Outline build, test and release pipeline stages",
           "Stages",
           "Pipeline"
+        ],
+        "gallery": [
+          {
+            "src": "8c00f99b83c9aea9f738b3733767a5b182e97e329b70bf4f78437f90f78348d6",
+            "thumb": "c09ed05af3512eca0cd7ae6a4db287769f8ed3756fc775e064033e791e558eb2"
+          }
         ]
       },
       {
@@ -1138,6 +1268,12 @@
           "List last week’s meeting notes in this vault",
           "Vault",
           "Meeting notes"
+        ],
+        "gallery": [
+          {
+            "src": "6d18c88e0198422644f7fe063040118afc9998fa9da283a682568ddf734e3551",
+            "thumb": "aa23bd577a4080ca49cf636a1ab7dd5b64631739622cc38e0b1c6700fe352c6b"
+          }
         ]
       },
       {
@@ -1152,6 +1288,12 @@
           "Check available versions for this plugin set",
           "Plugins",
           "Version plan"
+        ],
+        "gallery": [
+          {
+            "src": "7e83d2f2c3ea2592fc38817a8dfa8a19eb75ec799c1bb65d54a1360fb8092893",
+            "thumb": "58272a3776bd2da1fa454dee5b9dda1f5afef75895723c7a5541a429de953c1f"
+          }
         ]
       },
       {
@@ -1180,6 +1322,12 @@
           "Check this prompt draft for unclear instructions",
           "Prompt",
           "Suggestions"
+        ],
+        "gallery": [
+          {
+            "src": "2563add61eee3c22d6456585b25661b1398bccd12706d47bf1ac74475e48cc54",
+            "thumb": "b010303f653980de26069f4c57b34b926cbf7a978abf5b0051325e30e9ff3db4"
+          }
         ]
       },
       {
@@ -1350,6 +1498,20 @@
             "thumb": "194c629da5dee8fcb131fe618f6b3b6bde1d4a1ea94bc10e4f8d7c9bd26a309f",
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
+        ]
+      },
+      {
+        "id": "agh-pentester",
+        "icon": "file-text",
+        "zh": [
+          "把已完成的授权评估记录整理成复核报告",
+          "评估记录",
+          "复核报告"
+        ],
+        "en": [
+          "Organize completed assessment records into a review report",
+          "Assessment records",
+          "Review report"
         ]
       }
     ],

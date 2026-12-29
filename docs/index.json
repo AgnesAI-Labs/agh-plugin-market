@@ -871,6 +871,27 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-plugin-wallpaper-engine-parallax",
+        "icon": "code",
+        "zh": [
+          "计算光标从左移到右时各壁纸层的偏移量",
+          "光标坐标",
+          "图层偏移"
+        ],
+        "en": [
+          "Calculate wallpaper layer offsets as the pointer moves across the screen",
+          "Pointer positions",
+          "Layer offsets"
+        ],
+        "gallery": [
+          {
+            "thumb": "fe95fcfd21587ed8710fbae428cd61689d656ce08ab92aea826abd89988ab221",
+            "src": "987d18b0981ba0534dad5615c1927794b89d61204f87688f0c3ddbf8fb9a2230"
+          }
+        ],
+        "factoryDigest": "34799907905bfd3a964d1c56deca79a8aabbd13a568f59baa42c3753f83c4642"
       }
     ],
     "sortKeys": {}
@@ -4903,6 +4924,47 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-plugin-wallpaper-engine-parallax",
+      "title": {
+        "en": "agh-plugin-wallpaper-engine-parallax",
+        "zh-cn": "agh-plugin-wallpaper-engine-parallax"
+      },
+      "description": {
+        "en": "3D parallax offsets for wallpaper layers, the mascot, native UI regions and plugin-registered element groups: cursor-driven depth in percent of the screen diagonal.",
+        "zh-cn": "3D parallax offsets for wallpaper layers, the mascot, native UI regions and plugin-registered element groups: cursor-driven depth in percent of the screen diagonal."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.5.6",
+          "publishTimestamp": 1798491201,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "eb6a423bae3128c3b8f01d16d76c6b3c9d67897e"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "ui"
           ]
         }
       ]

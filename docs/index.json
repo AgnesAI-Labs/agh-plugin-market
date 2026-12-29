@@ -871,6 +871,27 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-game-material-master",
+        "icon": "sparkles",
+        "zh": [
+          "为俯视角游戏整理一个八方向行走序列帧的素材需求",
+          "行走动作",
+          "序列帧规格"
+        ],
+        "en": [
+          "Plan an eight-direction walking sprite sheet for a top-down game",
+          "Walk cycle",
+          "Sprite sheet spec"
+        ],
+        "gallery": [
+          {
+            "thumb": "e80b0b487ee35176434fc2f2202e092be72c0debfe339e597ed69559fe1d31f9",
+            "src": "861652c7cff89ac94dafc98509044d9927c4565e1669bbc8029d3351c001301a"
+          }
+        ],
+        "factoryDigest": "ba21a8968acd51713b5b6fe2cac23376b559badf682b315a0535f8f38b6078be"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4923,58 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-game-material-master",
+      "title": {
+        "en": "agh-game-material-master",
+        "zh-cn": "agh-game-material-master"
+      },
+      "description": {
+        "en": "游戏素材大师（AGH 移植）：八方向图 / 图片 / 序列帧 / 骨骼动画 / 45° 地图 / 俯视地图 / 音乐 / 音效八个模块共用一个 game_material 工具面，含两套全本地地图编辑器与全部项目 / 任务控制面。",
+        "zh-cn": "游戏素材大师（AGH 移植）：八方向图 / 图片 / 序列帧 / 骨骼动画 / 45° 地图 / 俯视地图 / 音乐 / 音效八个模块共用一个 game_material 工具面，含两套全本地地图编辑器与全部项目 / 任务控制面。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "game-assets",
+          "sprite-sheet",
+          "chroma-key",
+          "seedream",
+          "tilemap-editor",
+          "autotile",
+          "music-generation",
+          "sound-effects",
+          "isometric",
+          "map-editor"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.13.1",
+          "publishTimestamp": 1798097886,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "9f45976e7b42f57db270ffc48df598dce4351444"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

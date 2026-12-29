@@ -871,6 +871,27 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "@linxin666/agh-i18n",
+        "icon": "message-square",
+        "zh": [
+          "查看俄语词典中各模块收录的词条数",
+          "俄语词典",
+          "模块统计"
+        ],
+        "en": [
+          "Count Russian translation keys by namespace",
+          "Russian dictionary",
+          "Key counts"
+        ],
+        "gallery": [
+          {
+            "thumb": "ecd6d52494358bf37242a7e7f11588bcfbc9126c2cd0c01e48602974c1b6eb1a",
+            "src": "ddfdc6e57fea9363538a95e2f04f08c18a01c7157b391c105ed70b6167c87032"
+          }
+        ],
+        "factoryDigest": "bc79c3ad61a2807ee22629a380d97c8df8051a71696eec69d7d9d4efe0ce3e44"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4923,51 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@linxin666/agh-i18n",
+      "title": {
+        "en": "@linxin666/agh-i18n",
+        "zh-cn": "@linxin666/agh-i18n"
+      },
+      "description": {
+        "en": "AGH family Russian dictionary pack: carries the ru dictionaries for every family plugin namespace, serves them through lookup, inventory, parity and audit tools, and falls back to English per key.",
+        "zh-cn": "AGH family Russian dictionary pack: carries the ru dictionaries for every family plugin namespace, serves them through lookup, inventory, parity and audit tools, and falls back to English per key."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "i18n",
+          "locale",
+          "russian",
+          "dictionary"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.41",
+          "publishTimestamp": 1798493203,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "5169f9803fa06c961a3b4dd4860794052073befb"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

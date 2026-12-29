@@ -122,3 +122,17 @@ https://github.com/AgnesAI-Labs/agh-plugins @agh-plugin-hub/schemas
 # pin: https://github.com/AgnesAI-Labs/agh-plugins @agh-plugin-hub/schemas 0.5.0 5103404f172b16ef3c688abd6bc6ced2e623ae39
 https://github.com/AgnesAI-Labs/agh-plugins agh-liketavern
 # pin: https://github.com/AgnesAI-Labs/agh-plugins agh-liketavern 0.7.0 63b4196fe31f3b4913f190ce5ff83eae7f3fd434
+https://github.com/AgnesAI-Labs/agh-plugins agh-status-rotator
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-status-rotator 0.39.0 6c10262bb00c837c97ab6beffc504b6990b1bedb
+https://github.com/AgnesAI-Labs/agh-plugins @open-pets/claude
+# pin: https://github.com/AgnesAI-Labs/agh-plugins @open-pets/claude 5.0.0 479868babd4ceaa4f4d7cf7b04d6a02c9e4b16fa
+https://github.com/AgnesAI-Labs/agh-plugins @michengai/agh-agency-agents
+# pin: https://github.com/AgnesAI-Labs/agh-plugins @michengai/agh-agency-agents 1.6.1 d58ddcc0fa51a81941c70d9deed6e6f038848b08
+https://github.com/AgnesAI-Labs/agh-plugins @vibeinging/agh-canvas-tools
+# pin: https://github.com/AgnesAI-Labs/agh-plugins @vibeinging/agh-canvas-tools 0.0.1 330df2406e81c483add14d1a5f0a0d133c3bcc6a
+https://github.com/AgnesAI-Labs/agh-plugins @michengai/agh-archive-manager
+# pin: https://github.com/AgnesAI-Labs/agh-plugins @michengai/agh-archive-manager 1.10.3 3490369a749f1f681cdbf4ace00dbb548d496c7d
+https://github.com/AgnesAI-Labs/agh-plugins agh-craft-anything
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-craft-anything 0.7.3 3fdacf1e9b08c5b77ed74d36c89449cf9403e3e2
+https://github.com/AgnesAI-Labs/agh-plugins @michengai/agh-skills-manager
+# pin: https://github.com/AgnesAI-Labs/agh-plugins @michengai/agh-skills-manager 1.5.19 6eb262e472ef9b30210b8a8113aaf0d00889ea4b

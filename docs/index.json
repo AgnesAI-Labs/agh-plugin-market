@@ -11,7 +11,23 @@
   "metadata": {
     "categories": {},
     "labels": {},
-    "sortKeys": {}
+    "sortKeys": {},
+    "showcases": [
+      {
+        "id": "@leozhang325/codex-conductor",
+        "icon": "code",
+        "zh": [
+          "将日期格式修复交给 Codex 并指定验收条件",
+          "修复需求",
+          "验收任务"
+        ],
+        "en": [
+          "Delegate a date format fix to Codex with acceptance criteria",
+          "Bug report",
+          "Verification task"
+        ]
+      }
+    ]
   },
   "plugins": [
     {

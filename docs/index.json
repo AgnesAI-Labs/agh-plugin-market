@@ -11,6 +11,10 @@
   "metadata": {
     "categories": {},
     "labels": {},
+    "featured": [
+      "official:@agnes/browser",
+      "official:@agnes/computer-use"
+    ],
     "sortKeys": {}
   },
   "plugins": [

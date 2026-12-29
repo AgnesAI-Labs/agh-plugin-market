@@ -18,6 +18,11 @@ import { readmeLocales, replaceReadmeTable } from './readme-tables.mjs'
 // AGH community-discovery.ts limits the uncompressed response body to 2 MiB.
 const maxBytes = 2 * 1024 * 1024
 const indexPath = 'docs/index.json'
+function officialKey(value) {
+  if (typeof value !== 'string' || !value.startsWith('official:')) return false
+  const name = value.slice('official:'.length)
+  return name.length <= 214 && packageName.test(name)
+}
 const git = (...args) => execFileSync('git', args, {
   maxBuffer: maxBytes + 1024, timeout: 60_000, env: { ...process.env, GIT_NO_REPLACE_OBJECTS: '1' },
 })
@@ -79,6 +84,11 @@ export function validateIndex(ref) {
     }
     entries.set(key, { name: row.name, releases })
   }
+  const featured = index.metadata?.featured
+  if (featured !== undefined && (!Array.isArray(featured) || new Set(featured).size !== featured.length ||
+      !featured.every((name) => names.has(name) || officialKey(name)))) {
+    fail('metadata.featured requires distinct indexed package names or official: prefixed package names')
+  }
   if (listings.size) fail(`plugins.txt: missing from the index: ${[...listings.keys()].join(', ')}`)
   for (const [key, releases] of pins) {
     for (const [release, commit] of releases) {
@@ -129,6 +139,15 @@ function changedPaths(base, head) {
 function fileMode(ref, path = indexPath) {
   if (!ref) return (lstatSync(path).mode & 0o111) ? '100755' : '100644'
   return git('ls-tree', ref, '--', path).toString().split(' ')[0]
+}
+
+// The trusted pull_request_target workflow checks out the base, not the contributor's tree.
+// Read the source repository from the runner's event, tied to the exact candidate being checked.
+function maintainerBranch(head) {
+  if (process.env.GITHUB_EVENT_NAME !== 'pull_request_target') return true
+  const event = JSON.parse(readFileSync(process.env.GITHUB_EVENT_PATH, 'utf8'))
+  const source = event.pull_request?.head
+  return !!head && source?.sha === head && !!event.repository?.id && source.repo?.id === event.repository.id
 }
 
 function metadataOnly(base, head, paths) {
@@ -193,6 +212,22 @@ export async function validateCatalog({ base, head, generatedOnly = false } = {}
     fail('Update both contribution tutorials together: docs/submit-plugin.md and docs/submit-plugin.zh-CN.md')
   }
   const previous = validateIndex(base)
+  // A release, migration or automatic publisher must never assign editorial placement.
+  const featured = current.index.metadata?.featured
+  const oldFeatured = previous.index.metadata?.featured
+  if (!equal(featured, oldFeatured)) {
+    if (generatedOnly || !maintainerBranch(head)) {
+      fail('Featured changes require a maintainer branch and manual review')
+    }
+    const expected = structuredClone(previous.index)
+    expected.metadata ??= {}
+    if (featured === undefined) delete expected.metadata.featured
+    else expected.metadata.featured = featured
+    if (!equal(current.index, expected) || !metadataOnly(base, head, paths)) {
+      fail('Change only metadata.featured in a dedicated market PR')
+    }
+    return current.entries.size
+  }
   const bootstrap = paths.includes(planPath) && paths.length > 1
   if (paths.includes(planPath)) {
     if (generatedOnly || (bootstrap && (git('ls-tree', base, '--', planPath).length ||

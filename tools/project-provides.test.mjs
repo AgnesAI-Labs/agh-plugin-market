@@ -498,9 +498,16 @@ test('the local rebuild reads provides and committer time from the exact tagged 
   installBuilder(f)
   f.put('plugins.txt', `${entry.source.url}\n`)
   ok(await f.node('tools/build-index.mjs', f.root))
-  const [plugin] = JSON.parse(f.read()).plugins
+  const rebuilt = JSON.parse(f.read())
+  assert.equal(rebuilt.metadata.featured, undefined)
+  const [plugin] = rebuilt.plugins
   assert.equal(plugin.name, name)
   assert.deepEqual(plugin.versions, [{ ...entry, engines: { agh: '>=1.2.0' } }])
+  for (const featured of [[name, 'official:@future/another-tool'], []]) {
+    f.put('docs/index.json', json({ ...rebuilt, metadata: { featured } }))
+    ok(await f.node('tools/build-index.mjs', f.root))
+    assert.deepEqual(JSON.parse(f.read()).metadata.featured, featured)
+  }
   assert.equal(existsSync(f.sentinel), false)
   assert.deepEqual(f.requests, [])
 })

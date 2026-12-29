@@ -7,6 +7,12 @@
 - `plugins.txt`：一行一个来源，总仓行同时写完整包名。
 - `docs/index.json`：对外发布的索引，经 GitHub Pages 提供，AGH 的「插件 → 市场」读取它。
 
+## 管理官方推荐
+
+市场维护者在本仓库新建分支，单独修改 [docs/index.json](docs/index.json) 顶层的 `metadata.featured`，按展示顺序填写不重复的插件 ID。市场插件填索引里的完整 `name`，内置和官方插件填 `official:` 加完整包名，例如 `official:@agnes/browser`。两种来源可以混排。客户端只展示本机目录中实际存在的匹配项，同名的其他来源不会获得推荐。省略该字段或设置为 `[]` 表示没有推荐。调序直接移动条目，取消推荐删除对应条目，清空用 `[]`。名单不设数量上限，仍遵守索引整体 2 MiB 的限制。下架前先将该插件移出名单。
+
+单独向 `main` 提 PR，人工审核合并后，Pages 发布索引。新版 AGH 刷新市场后会在默认「发现」列表前排显示「官方推荐」。搜索、筛选和个人收藏不受影响。推荐不授予插件任何安装权限。投稿、插件清单、自动发版和外部 fork 均不能配置官方推荐。
+
 ## 格式
 
 `index.json` 沿用 DeepSeek Harness 插件市场索引的 format 1（DSH 的 `packages/util/plugin-market-index`），可以用同一套读取与校验逻辑。与 DSH 有四处不同：

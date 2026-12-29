@@ -2,7 +2,7 @@
 // Build docs/index.json (plugin market index format 1, AGH flavour) from local clones of the repos in plugins.txt.
 //   node tools/build-index.mjs <dir-with-clones>
 // Use per-package pins for shared releases. Never substitute a newer tag for a migrated version.
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
+import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { git, localRelease } from './local-releases.mjs'
@@ -61,13 +61,16 @@ const plugins = [...listings].map(([key, { url, name }]) => {
   }
 })
 
+// Editorial placement belongs to the market, never to a submitted package manifest.
+const indexPath = join(root, 'docs/index.json')
+const featured = existsSync(indexPath) ? JSON.parse(readFileSync(indexPath, 'utf8')).metadata?.featured : undefined
 const index = {
   format: 1,
   title: { en: 'Agnes Harness official plugins', 'zh-cn': 'Agnes Harness 官方插件' },
   description: { en: 'Official AGH plugins.', 'zh-cn': 'AGH 官方插件。' },
-  metadata: { categories: {}, labels: {}, sortKeys: {} },
+  metadata: { categories: {}, labels: {}, featured, sortKeys: {} },
   plugins,
 }
 mkdirSync(join(root, 'docs'), { recursive: true })
-writeFileSync(join(root, 'docs/index.json'), `${JSON.stringify(index, null, 2)}\n`)
+writeFileSync(indexPath, `${JSON.stringify(index, null, 2)}\n`)
 console.log(`docs/index.json: ${plugins.map((p) => `${p.name}@${p.versions[0].version}`).join(', ')}`)

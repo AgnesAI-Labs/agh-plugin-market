@@ -85,6 +85,14 @@ function fixture(t) {
       objects[`${prefix}/blobs/${blob}`] = { sha: blob, encoding: 'base64', size: bytes.length, content: bytes.toString('base64') }
     },
     validate: (head) => withTopics(validate, base, head),
+    validateEvent(head, repo, sha = head) {
+      const event = join(cwd, '.git', 'event.json')
+      writeFileSync(event, JSON.stringify({ repository: { id: 1 }, pull_request: { head: { repo, sha } } }))
+      return spawnSync(process.execPath, [validate, base, head], {
+        cwd, encoding: 'utf8',
+        env: { ...process.env, GITHUB_EVENT_NAME: 'pull_request_target', GITHUB_EVENT_PATH: event },
+      })
+    },
     candidate(head, sameRepository = false) {
       const result = withTopics('--input-type=module', '--eval',
         `import { candidateCatalog } from ${JSON.stringify(publisher)};
@@ -212,4 +220,28 @@ test('the same gate permits generated update rows, unchanged tables, and reviewe
   const removal = repo.snapshot()
   assert.equal(repo.validate(removal).status, 0)
   assert.match(repo.candidate(removal).reason, /do not qualify/)
+})
+
+test('editorial placement is an index-only maintainer change and never publishes automatically', (t) => {
+  const repo = fixture(t)
+  const name = repo.catalog.plugins[0].name
+  const host = 'official:@future/' + 'a'.repeat(206)
+  const selected = { ...repo.catalog, metadata: { featured: ['official:@agnes/conversation-ui', name, host, 'official:sample'] } }
+  repo.setIndex(selected)
+  const head = repo.snapshot()
+  const valid = repo.validateEvent(head, { id: 1 })
+  assert.equal(valid.status, 0, valid.stderr)
+  expectFailure(repo.validateEvent(head, { id: 2 }), /maintainer branch/)
+  expectFailure(repo.validateEvent(head, null), /maintainer branch/)
+  expectFailure(repo.validateEvent(head, { id: 1 }, 'a'.repeat(40)), /maintainer branch/)
+  assert.ok(repo.candidate(head, true).reason)
+  for (const featured of [null, name, [123], [name, name], ['@example/missing'], ['official:'], ['official:@a/../x'], [host + 'x'], [host, host]]) {
+    repo.setIndex({ ...repo.catalog, metadata: { featured } })
+    expectFailure(repo.validate(repo.snapshot()), /metadata.featured/)
+  }
+  repo.setIndex({ ...selected, description: 'Unrelated' })
+  expectFailure(repo.validate(repo.snapshot()), /dedicated market PR/)
+  repo.setIndex(selected)
+  repo.put('other.txt', 'Unrelated')
+  expectFailure(repo.validate(repo.snapshot()), /dedicated market PR/)
 })

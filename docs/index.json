@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "@linxin666/agh-session-archive",
+        "icon": "file-text",
+        "zh": [
+          "归档前，先统计各工作区的会话数量",
+          "本地会话",
+          "归档统计"
+        ],
+        "en": [
+          "Count sessions in each workspace before archiving",
+          "Local sessions",
+          "Archive totals"
+        ],
+        "factoryDigest": "0e15f66b939ed708d392a8bfb9c1050651ae840f2d76ea729fff2a61861a9bb1"
       }
     ],
     "sortKeys": {}
@@ -4903,6 +4918,52 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@linxin666/agh-session-archive",
+      "title": {
+        "en": "@linxin666/agh-session-archive",
+        "zh-cn": "@linxin666/agh-session-archive"
+      },
+      "description": {
+        "en": "会话档案管理：集中清单、批量归档/取消归档、族级物理删除、归档台账与可选的自动归档/自动清理策略（默认状态目录 <AGH_HOME>/session-archive）。",
+        "zh-cn": "会话档案管理：集中清单、批量归档/取消归档、族级物理删除、归档台账与可选的自动归档/自动清理策略（默认状态目录 <AGH_HOME>/session-archive）。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "session",
+          "archive",
+          "retention",
+          "cleanup",
+          "ledger"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.41",
+          "publishTimestamp": 1798515357,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "5d19af48998524391e2bd83be3e0fa1b2d3f6293"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "ui"
           ]
         }
       ]

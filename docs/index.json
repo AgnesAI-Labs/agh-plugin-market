@@ -871,6 +871,27 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-x-context-menu",
+        "icon": "code",
+        "zh": [
+          "列出工作台右键菜单中需要宿主进程执行的动作",
+          "右键菜单",
+          "宿主动作"
+        ],
+        "en": [
+          "Identify context menu actions that need the workbench host process",
+          "Context menu",
+          "Host actions"
+        ],
+        "gallery": [
+          {
+            "thumb": "c2d065a33ab0120b8ecd4cdda593c544e8fe4073db531027ca560811cd685d23",
+            "src": "4985348530684f215ff94cc32950ad94a07a9b56429b862454f2a45f3d22d806"
+          }
+        ],
+        "factoryDigest": "c545064185a9916c9e9cfd677c05faf0e8b8ef80a09c6067a2d41d91d984c8d7"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4923,52 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-x-context-menu",
+      "title": {
+        "en": "agh-x-context-menu",
+        "zh-cn": "agh-x-context-menu"
+      },
+      "description": {
+        "en": "Context-menu actions that only the host process can perform: reveal an absolute file or directory in the system file manager, and open an http/https link in the default browser. Mirrors the host half of the upstream context-menu plugin (path/URL validation, platform opener selection, loopback-only origin) as AGH tools, plus a bundled usage skill.",
+        "zh-cn": "Context-menu actions that only the host process can perform: reveal an absolute file or directory in the system file manager, and open an http/https link in the default browser. Mirrors the host half of the upstream context-menu plugin (path/URL validation, platform opener selection, loopback-only origin) as AGH tools, plus a bundled usage skill."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "context-menu",
+          "right-click",
+          "file-manager",
+          "reveal",
+          "open-url"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.2",
+          "publishTimestamp": 1797641524,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "dea159a9ad285dd678b71109370ff1b329f83e5f"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

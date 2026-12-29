@@ -136,3 +136,17 @@ https://github.com/AgnesAI-Labs/agh-plugins agh-craft-anything
 # pin: https://github.com/AgnesAI-Labs/agh-plugins agh-craft-anything 0.7.3 3fdacf1e9b08c5b77ed74d36c89449cf9403e3e2
 https://github.com/AgnesAI-Labs/agh-plugins @michengai/agh-skills-manager
 # pin: https://github.com/AgnesAI-Labs/agh-plugins @michengai/agh-skills-manager 1.5.19 6eb262e472ef9b30210b8a8113aaf0d00889ea4b
+https://github.com/AgnesAI-Labs/agh-plugins agh-reverse-skill
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-reverse-skill 1.2.2 5f2b0f0a3307a66682267434da2c69be5de50f39
+https://github.com/AgnesAI-Labs/agh-plugins agh-claude-style
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-claude-style 0.23.4 65bf64a4161f9cdef8ae9986dc384bfa551e16ae
+https://github.com/AgnesAI-Labs/agh-plugins agh-campaign-memory
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-campaign-memory 1.2.0 79a7ad81cb499b1db1e5a5c27ae25c75c0080b3e
+https://github.com/AgnesAI-Labs/agh-plugins agh-remote-engine
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-remote-engine 0.1.0 4429f4adacc10b709d79a57697d68503bacc4fce
+https://github.com/AgnesAI-Labs/agh-plugins agh-free-search-research-deepresearch
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-free-search-research-deepresearch 0.1.0 739580fb46426f69d107894314e0aa3e20897299
+https://github.com/AgnesAI-Labs/agh-plugins 100x-engineer-skill
+# pin: https://github.com/AgnesAI-Labs/agh-plugins 100x-engineer-skill 0.2.0 964bfe6f2a0e3c3cf1283320dfb303031a11a0d5
+https://github.com/AgnesAI-Labs/agh-plugins helloagents
+# pin: https://github.com/AgnesAI-Labs/agh-plugins helloagents 3.1.9 c261f8f327208030c3b9c02d626646f3e0995929

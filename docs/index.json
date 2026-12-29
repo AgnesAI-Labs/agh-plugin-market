@@ -11,7 +11,23 @@
   "metadata": {
     "categories": {},
     "labels": {},
-    "sortKeys": {}
+    "sortKeys": {},
+    "showcases": [
+      {
+        "id": "@leozhang325/stop-that-shit",
+        "icon": "message-square",
+        "zh": [
+          "给本次文档修订划定范围，减少多余说明",
+          "修订要求",
+          "工作范围"
+        ],
+        "en": [
+          "Bound a documentation edit and reduce unnecessary explanations",
+          "Edit request",
+          "Task scope"
+        ]
+      }
+    ]
   },
   "plugins": [
     {

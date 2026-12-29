@@ -871,6 +871,27 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-plugin-wallpaper-engine-fx",
+        "icon": "sparkles",
+        "zh": [
+          "查看点击和拖尾特效的当前参数",
+          "特效设置",
+          "参数清单"
+        ],
+        "en": [
+          "Check current click and trail effect settings",
+          "Effect settings",
+          "Parameters"
+        ],
+        "gallery": [
+          {
+            "thumb": "28c98278212f289d0b9582269b4d7265eda36c565a881838c305f5f6d8113655",
+            "src": "aa13595df0a0affcb6dc57ec0653ac03219cb52c3205164ca1d807e7b23bb9d8"
+          }
+        ],
+        "factoryDigest": "7f8e1b9d333b5c5b19dea042d87813ed2ac26a98bab0536775ba53dcba20e8da"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4923,51 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-plugin-wallpaper-engine-fx",
+      "title": {
+        "en": "agh-plugin-wallpaper-engine-fx",
+        "zh-cn": "agh-plugin-wallpaper-engine-fx"
+      },
+      "description": {
+        "en": "Click & trail effects for a wallpaper layer: a DOM-free canvas effect engine that plans ripple rings, spark bursts and fading pointer trails above the wallpaper, plus the persisted settings behind its settings island.",
+        "zh-cn": "Click & trail effects for a wallpaper layer: a DOM-free canvas effect engine that plans ripple rings, spark bursts and fading pointer trails above the wallpaper, plus the persisted settings behind its settings island."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "wallpaper",
+          "canvas",
+          "effects",
+          "pointer"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.5.6",
+          "publishTimestamp": 1798481604,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "1ad7d4c5b445b646ecb41f1fff0bfb6af4abf513"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

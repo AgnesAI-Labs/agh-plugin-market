@@ -192,5 +192,6 @@
 | [deeptide](https://github.com/AgnesAI-Labs/agh-plugins) | `deeptide` | `0.11.8` |
 | [&#64;yunmiao&#47;studymate](https://github.com/AgnesAI-Labs/agh-plugins) | `@yunmiao/studymate` | `2.2.0` |
 | [dingtalk&#45;message](https://github.com/AgnesAI-Labs/agh-plugins) | `dingtalk-message` | `0.3.0` |
+| [agh&#45;plugin&#45;wallpaper&#45;engine&#45;fx](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-plugin-wallpaper-engine-fx` | `1.5.6` |
 
 <!-- market-catalog:end -->

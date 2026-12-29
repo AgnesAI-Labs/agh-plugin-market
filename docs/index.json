@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "@momasiku/agh-pilot",
+        "icon": "code",
+        "zh": [
+          "截取 Windows 测试桌面，找出窗口中保存按钮的位置",
+          "测试窗口",
+          "按钮坐标"
+        ],
+        "en": [
+          "Capture the Windows test desktop and locate the Save button in the window",
+          "Test window",
+          "Button position"
+        ],
+        "factoryDigest": "e50a0728907aee26fed11ef31fbbb10d279bfe903fac4469be920ac9365b2507"
       }
     ],
     "sortKeys": {}
@@ -4903,6 +4918,50 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@momasiku/agh-pilot",
+      "title": {
+        "en": "@momasiku/agh-pilot",
+        "zh-cn": "@momasiku/agh-pilot"
+      },
+      "description": {
+        "en": "Windows 桌面自动化：把真实屏幕抓成 PNG 供模型查看，并用真实鼠标与键盘操作它。",
+        "zh-cn": "Windows 桌面自动化：把真实屏幕抓成 PNG 供模型查看，并用真实鼠标与键盘操作它。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "desktop-automation",
+          "computer-use",
+          "screenshot",
+          "windows"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.7.9",
+          "publishTimestamp": 1798364707,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "2b7f919345b131766d8db132673bef9670be6d38"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool"
           ]
         }
       ]

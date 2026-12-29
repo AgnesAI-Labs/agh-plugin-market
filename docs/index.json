@@ -11,7 +11,23 @@
   "metadata": {
     "categories": {},
     "labels": {},
-    "sortKeys": {}
+    "sortKeys": {},
+    "showcases": [
+      {
+        "id": "@leozhang325/voicestudio-connect",
+        "icon": "message-square",
+        "zh": [
+          "核对 VoiceStudio 桌面应用的连接要求",
+          "桌面应用",
+          "连接要求"
+        ],
+        "en": [
+          "Check what is needed to connect the VoiceStudio desktop app",
+          "Desktop app",
+          "Connection requirements"
+        ]
+      }
+    ]
   },
   "plugins": [
     {

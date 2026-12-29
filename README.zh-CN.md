@@ -164,5 +164,6 @@
 | [agh&#45;engramory](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-engramory` | `2.2.2` |
 | [terrain](https://github.com/AgnesAI-Labs/agh-plugins) | `terrain` | `0.9.7` |
 | [agh&#45;research&#45;report](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-research-report` | `0.5.8` |
+| [&#64;linxin666&#47;agh&#45;session&#45;archive](https://github.com/AgnesAI-Labs/agh-plugins) | `@linxin666/agh-session-archive` | `0.4.41` |
 
 <!-- market-catalog:end -->

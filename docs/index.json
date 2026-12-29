@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-plugin-wallpaper-engine-about-notice",
+        "icon": "globe",
+        "zh": [
+          "查询公告页仓库的星标数，说明何时会读取缓存",
+          "公告页仓库",
+          "星标与缓存"
+        ],
+        "en": [
+          "Check the announcement repository star count and explain when it is cached",
+          "Notice repository",
+          "Stars and cache"
+        ],
+        "factoryDigest": "1448f398a0a478b4bc6d0cc1bee740d6d3d27e07dc1a4c984dceda920505a870"
       }
     ],
     "sortKeys": {}
@@ -4897,6 +4912,46 @@
             "type": "git",
             "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "78939eb038908118d57b7203db13ad9b379d4bd6"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-plugin-wallpaper-engine-about-notice",
+      "title": {
+        "en": "agh-plugin-wallpaper-engine-about-notice",
+        "zh-cn": "agh-plugin-wallpaper-engine-about-notice"
+      },
+      "description": {
+        "en": "「关于与更新公告」宿主侧：仓库 star 数（只读、10 分钟缓存兜底）与联系方式/公告配图白名单。",
+        "zh-cn": "「关于与更新公告」宿主侧：仓库 star 数（只读、10 分钟缓存兜底）与联系方式/公告配图白名单。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.5.4",
+          "publishTimestamp": 1797519194,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "62bb82bace08eebe6547c1a0f087d1cf87826f1c"
           },
           "engines": {
             "agh": ">=0.1.0 <0.2.0"

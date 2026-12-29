@@ -11,7 +11,23 @@
   "metadata": {
     "categories": {},
     "labels": {},
-    "sortKeys": {}
+    "sortKeys": {},
+    "showcases": [
+      {
+        "id": "@yuhe520521/fish",
+        "icon": "message-square",
+        "zh": [
+          "从事件记录回顾小鱼最近的成长",
+          "成长事件",
+          "成长回顾"
+        ],
+        "en": [
+          "Review the fish's recent growth from its event history",
+          "Events",
+          "Growth review"
+        ]
+      }
+    ]
   },
   "plugins": [
     {

@@ -2485,6 +2485,22 @@
             "ui",
             "service"
           ]
+        },
+        {
+          "version": "0.27.1",
+          "publishTimestamp": 1798523467,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-paa-plugin",
+            "commit": "369f2f43722002b9402aaf866c70cb2ab6e0038e"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "ui",
+            "service"
+          ]
         }
       ]
     },

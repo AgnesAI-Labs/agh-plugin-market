@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-better-sidebar",
+        "icon": "file-text",
+        "zh": [
+          "解释选中的这段代码，标出会修改输入的地方",
+          "选中代码",
+          "逐段解释"
+        ],
+        "en": [
+          "Explain the selected code and identify where it mutates the input",
+          "Selection",
+          "Code notes"
+        ],
+        "factoryDigest": "d4305a75b89e874a1d7cac16db3f1c968709fe4843e60158eddd4c292aae8038"
       }
     ],
     "sortKeys": {}
@@ -4897,6 +4912,46 @@
             "type": "git",
             "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "78939eb038908118d57b7203db13ad9b379d4bd6"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-better-sidebar",
+      "title": {
+        "en": "agh-better-sidebar",
+        "zh-cn": "agh-better-sidebar"
+      },
+      "description": {
+        "en": "Selection-action skills from the better sidebar workbench: explain a quoted passage, or apply an explicitly requested edit to it in place or through a prepared draft.",
+        "zh-cn": "Selection-action skills from the better sidebar workbench: explain a quoted passage, or apply an explicitly requested edit to it in place or through a prepared draft."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.35.1",
+          "publishTimestamp": 1797521448,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "75a4153f8146f3b8239f7c79bf3a5eaf362185b5"
           },
           "engines": {
             "agh": ">=0.1.0 <0.2.0"

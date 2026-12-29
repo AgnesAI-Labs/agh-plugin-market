@@ -63,12 +63,12 @@ const plugins = [...listings].map(([key, { url, name }]) => {
 
 // Editorial placement belongs to the market, never to a submitted package manifest.
 const indexPath = join(root, 'docs/index.json')
-const featured = existsSync(indexPath) ? JSON.parse(readFileSync(indexPath, 'utf8')).metadata?.featured : undefined
+const { featured, showcases } = existsSync(indexPath) ? JSON.parse(readFileSync(indexPath, 'utf8')).metadata ?? {} : {}
 const index = {
   format: 1,
   title: { en: 'Agnes Harness official plugins', 'zh-cn': 'Agnes Harness 官方插件' },
   description: { en: 'Official AGH plugins.', 'zh-cn': 'AGH 官方插件。' },
-  metadata: { categories: {}, labels: {}, featured, sortKeys: {} },
+  metadata: { categories: {}, labels: {}, featured, showcases, sortKeys: {} },
   plugins,
 }
 mkdirSync(join(root, 'docs'), { recursive: true })

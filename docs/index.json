@@ -11,7 +11,23 @@
   "metadata": {
     "categories": {},
     "labels": {},
-    "sortKeys": {}
+    "sortKeys": {},
+    "showcases": [
+      {
+        "id": "@yuhe520521/blackhole",
+        "icon": "file-text",
+        "zh": [
+          "压缩会议记录后，通过索引卡找回原文",
+          "会议记录",
+          "归档索引"
+        ],
+        "en": [
+          "Compress meeting notes and retrieve the original via index cards",
+          "Meeting notes",
+          "Archive index"
+        ]
+      }
+    ]
   },
   "plugins": [
     {

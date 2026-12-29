@@ -11,7 +11,23 @@
   "metadata": {
     "categories": {},
     "labels": {},
-    "sortKeys": {}
+    "sortKeys": {},
+    "showcases": [
+      {
+        "id": "@yuhe520521/providers-hub",
+        "icon": "globe",
+        "zh": [
+          "查看本地模型网关提供的模型",
+          "本地网关",
+          "模型列表"
+        ],
+        "en": [
+          "List models available from the local provider gateway",
+          "Local gateway",
+          "Model list"
+        ]
+      }
+    ]
   },
   "plugins": [
     {

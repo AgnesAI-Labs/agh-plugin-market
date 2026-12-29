@@ -871,6 +871,27 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-plugin-wallpaper-engine-composer-mascots",
+        "icon": "sparkles",
+        "zh": [
+          "查看输入框上方的像素桌宠启用了哪些角色",
+          "桌宠配置",
+          "角色状态"
+        ],
+        "en": [
+          "Check which pixel mascots are enabled above the composer",
+          "Mascot settings",
+          "Character status"
+        ],
+        "gallery": [
+          {
+            "thumb": "7aa05b2b4a2eef1d523f1be4ff74e9bca37dd5d6b747b7ea504ad6688ac0d067",
+            "src": "4cf07a88b45c9b2a349d61abacdbc97f62ffdc1198857881e5f96db540ab2944"
+          }
+        ],
+        "factoryDigest": "91f49d236f9c5f0d93867956a51ad2d6f52ab02ef5645423cca7294c1b376d43"
       }
     ],
     "sortKeys": {}
@@ -4903,6 +4924,54 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-plugin-wallpaper-engine-composer-mascots",
+      "title": {
+        "en": "agh-plugin-wallpaper-engine-composer-mascots",
+        "zh-cn": "agh-plugin-wallpaper-engine-composer-mascots"
+      },
+      "description": {
+        "en": "Composer roof pixel mascots for the Wallpaper Engine composer: a 12-persona animated stage (6x9 / 6x17 HiDPI atlases, 10-state FSM, patrol, head-pat, five-tap Star easter egg, seasonal rows) on the composer bar, a settings card in the settings section, and host tools that persist the very settings the renderer draws with.",
+        "zh-cn": "Composer roof pixel mascots for the Wallpaper Engine composer: a 12-persona animated stage (6x9 / 6x17 HiDPI atlases, 10-state FSM, patrol, head-pat, five-tap Star easter egg, seasonal rows) on the composer bar, a settings card in the settings section, and host tools that persist the very settings the renderer draws with."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "wallpaper-engine",
+          "composer",
+          "mascot",
+          "pixel-art",
+          "atlas",
+          "client-slot"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.5.6",
+          "publishTimestamp": 1798479932,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "de278b2372aa339eb1de361c7450d2ecb4bfb65e"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "ui"
           ]
         }
       ]

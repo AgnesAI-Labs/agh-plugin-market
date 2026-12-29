@@ -871,6 +871,21 @@
             "src": "c6d182e2b5977480d694b194d9adfb7355f1e95e10b1eb2a4597d9b57ee19177"
           }
         ]
+      },
+      {
+        "id": "agh-plugin-wallpaper-engine-fonts",
+        "icon": "file-text",
+        "zh": [
+          "列出保存的字体集，核对标题字体",
+          "字体集",
+          "字体清单"
+        ],
+        "en": [
+          "List saved font sets to check the heading font",
+          "Font sets",
+          "Font list"
+        ],
+        "factoryDigest": "2dbe5dd4d107c1e46393dce2ec34073ee31b880ee6ec0da4fa77353e23a37197"
       }
     ],
     "sortKeys": {}
@@ -4902,6 +4917,47 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-plugin-wallpaper-engine-fonts",
+      "title": {
+        "en": "agh-plugin-wallpaper-engine-fonts",
+        "zh-cn": "agh-plugin-wallpaper-engine-fonts"
+      },
+      "description": {
+        "en": "Font-set store and local font inventory for the wallpaper engine font system, exposed as AGH tools: list, read, save, delete, activate, import and export font sets, plus a cached system font scan.",
+        "zh-cn": "Font-set store and local font inventory for the wallpaper engine font system, exposed as AGH tools: list, read, save, delete, activate, import and export font sets, plus a cached system font scan."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.5.6",
+          "publishTimestamp": 1798480905,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "21a6b4427257301652df2720f51326b7af37c25b"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

@@ -1513,6 +1513,21 @@
           "Assessment records",
           "Review report"
         ]
+      },
+      {
+        "id": "@linxin666/agh-agents-codex",
+        "icon": "code",
+        "zh": [
+          "用 codex_exec 让 Codex 修复失败的测试",
+          "修复 add 函数在负数用例上失败的测试",
+          "返回 Codex 最后一条 agent_message 文本与 thread_id 会话标识"
+        ],
+        "en": [
+          "Ask Codex to fix a failing test with codex_exec",
+          "Fix the add test that fails on negative numbers",
+          "Returns Codex final agent_message text with the thread_id session id"
+        ],
+        "factoryDigest": "06e045138af3704e79153c8bae7a7fa594ed25149fb40f928fc81bf5e6b09a8c"
       }
     ],
     "sortKeys": {}
@@ -5564,6 +5579,50 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@linxin666/agh-agents-codex",
+      "title": {
+        "en": "@linxin666/agh-agents-codex",
+        "zh-cn": "@linxin666/agh-agents-codex"
+      },
+      "description": {
+        "en": "Runs the OpenAI Codex CLI in exec mode from Agnes and reads its JSONL event stream.",
+        "zh-cn": "Runs the OpenAI Codex CLI in exec mode from Agnes and reads its JSONL event stream."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "codex",
+          "codex-cli",
+          "coding-agent",
+          "cli"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.43",
+          "publishTimestamp": 1798617555,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "a4376c39a127abd99b911449efccbfe6d6eee59c"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool"
           ]
         }
       ]

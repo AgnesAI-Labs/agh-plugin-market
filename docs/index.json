@@ -1513,6 +1513,21 @@
           "Assessment records",
           "Review report"
         ]
+      },
+      {
+        "id": "@linxin666/agh-agents-antigravity",
+        "icon": "code",
+        "zh": [
+          "用 antigravity_interpret 解析一次 Antigravity 无头运行的结果信封",
+          "标准输出为 status SUCCESS、response 为已整理三个文档、conversation_id 为 conv-7f3a2b",
+          "返回 ok 为 true、正文为整理结果、sessionId 为 conv-7f3a2b，退出码只回报不参与判断"
+        ],
+        "en": [
+          "Interpret one Antigravity headless run with antigravity_interpret",
+          "Standard output has status SUCCESS, response listing three indexed documents, conversation_id conv-7f3a2b",
+          "The tool returns ok true, the response text and sessionId conv-7f3a2b, reporting the exit code without consulting it"
+        ],
+        "factoryDigest": "d360f9c955052b1467c0dbbdc46948d7ffc866c702c01fd92e77a7216f4a94ae"
       }
     ],
     "sortKeys": {}
@@ -5563,6 +5578,51 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@linxin666/agh-agents-antigravity",
+      "title": {
+        "en": "@linxin666/agh-agents-antigravity",
+        "zh-cn": "@linxin666/agh-agents-antigravity"
+      },
+      "description": {
+        "en": "Antigravity CLI harness adapter for AGH: deterministic one-shot and ACP argv planning, one-shot execution, and JSON result-envelope interpretation for the agy headless CLI.",
+        "zh-cn": "Antigravity CLI harness adapter for AGH: deterministic one-shot and ACP argv planning, one-shot execution, and JSON result-envelope interpretation for the agy headless CLI."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "antigravity",
+          "agy",
+          "harness",
+          "cli-adapter"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.43",
+          "publishTimestamp": 1798615995,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "33923d9282af438c516129cc28458a8cb95760e5"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

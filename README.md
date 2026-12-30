@@ -192,5 +192,6 @@ Do not add or change `engines.agh` in a type-maintenance PR. Missing or invalid 
 | [deeptide](https://github.com/AgnesAI-Labs/agh-plugins) | `deeptide` | `0.11.8` |
 | [&#64;yunmiao&#47;studymate](https://github.com/AgnesAI-Labs/agh-plugins) | `@yunmiao/studymate` | `2.2.0` |
 | [dingtalk&#45;message](https://github.com/AgnesAI-Labs/agh-plugins) | `dingtalk-message` | `0.3.0` |
+| [&#64;linxin666&#47;agh&#45;client&#45;ui&#45;market](https://github.com/AgnesAI-Labs/agh-plugins) | `@linxin666/agh-client-ui-market` | `0.4.43` |
 
 <!-- market-catalog:end -->

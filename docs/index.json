@@ -1513,6 +1513,21 @@
           "Assessment records",
           "Review report"
         ]
+      },
+      {
+        "id": "@linxin666/agh-client-ui-task-board-ssh",
+        "icon": "code",
+        "zh": [
+          "用 task_board_ssh_runs 列出本机记录下来的远端运行账本，确认每次运行的主机、阶段与退出码",
+          "task_board_ssh_runs 空参数",
+          "返回一张运行账本表，逐行给出运行标识、主机、代理、阶段、退出码与更新时间"
+        ],
+        "en": [
+          "Use task_board_ssh_runs to list the local ledger of remote runs and check each host, phase and exit code",
+          "task_board_ssh_runs with no arguments",
+          "Returns a run ledger table with run id, host, agent, phase, exit code and update time per row"
+        ],
+        "factoryDigest": "55d77a0448cd04b11c1831c566f1db452bfd5a9c4d21699b935b192dad1bab3a"
       }
     ],
     "sortKeys": {}
@@ -5564,6 +5579,47 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@linxin666/agh-client-ui-task-board-ssh",
+      "title": {
+        "en": "@linxin666/agh-client-ui-task-board-ssh",
+        "zh-cn": "@linxin666/agh-client-ui-task-board-ssh"
+      },
+      "description": {
+        "en": "Task board provider that runs a pinned card as a headless agent session on a remote host reached over SSH, with a POSIX launcher that survives the local host going away.",
+        "zh-cn": "Task board provider that runs a pinned card as a headless agent session on a remote host reached over SSH, with a POSIX launcher that survives the local host going away."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.45",
+          "publishTimestamp": 1798656981,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "ad3f1f8e0836c78c968dd70c89694c9b6713c51b"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "ui"
           ]
         }
       ]

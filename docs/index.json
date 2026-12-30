@@ -1513,6 +1513,21 @@
           "Assessment records",
           "Review report"
         ]
+      },
+      {
+        "id": "@linxin666/agh-agents-claude-code",
+        "icon": "code",
+        "zh": [
+          "预览一次 Claude Code 无头委派会执行的完整命令行",
+          "命令 claude、模型 claude-sonnet-4-5、思考强度 high、子智能体 reviewer、权限 auto",
+          "返回一次性打印模式与常驻 stream-json 两套命令行参数，并附 manual 权限下的拒绝说明与启动行"
+        ],
+        "en": [
+          "Preview the exact command line a headless Claude Code delegation would run",
+          "Command claude, model claude-sonnet-4-5, effort high, agent reviewer, permissions auto",
+          "Returns both argv sets plus the manual-mode refusal text and manual launch line"
+        ],
+        "factoryDigest": "b6b4e95c92be46006acf994dba716d7303ea53dada961ed5045e65b37b14208a"
       }
     ],
     "sortKeys": {}
@@ -5544,6 +5559,47 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@linxin666/agh-agents-claude-code",
+      "title": {
+        "en": "@linxin666/agh-agents-claude-code",
+        "zh-cn": "@linxin666/agh-agents-claude-code"
+      },
+      "description": {
+        "en": "Claude Code CLI adapter: previews the exact headless launch command and runs prompts through the CLI, reporting result text, session id and errors.",
+        "zh-cn": "Claude Code CLI adapter: previews the exact headless launch command and runs prompts through the CLI, reporting result text, session id and errors."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.43",
+          "publishTimestamp": 1798616684,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "32aac32f8cf2eeec6875df9516041536868e5698"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

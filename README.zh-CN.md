@@ -183,7 +183,7 @@
 | [agh&#45;campaign&#45;memory](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-campaign-memory` | `1.2.0` |
 | [agh&#45;remote&#45;engine](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-remote-engine` | `0.1.0` |
 | [agh&#45;free&#45;search&#45;research&#45;deepresearch](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-free-search-research-deepresearch` | `0.1.0` |
-| [100x&#45;engineer&#45;skill](https://github.com/AgnesAI-Labs/agh-plugins) | `100x-engineer-skill` | `0.2.0` |
+| [100x&#45;engineer&#45;skill](https://github.com/AgnesAI-Labs/agh-plugins) | `100x-engineer-skill` | `0.2.1` |
 | [helloagents](https://github.com/AgnesAI-Labs/agh-plugins) | `helloagents` | `3.1.9` |
 | [&#64;mebular&#47;agh&#45;plugin](https://github.com/AgnesAI-Labs/agh-plugins) | `@mebular/agh-plugin` | `0.3.9` |
 | [managed&#45;agents](https://github.com/AgnesAI-Labs/agh-plugins) | `managed-agents` | `0.3.8` |

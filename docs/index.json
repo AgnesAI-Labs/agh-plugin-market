@@ -1513,6 +1513,21 @@
           "Assessment records",
           "Review report"
         ]
+      },
+      {
+        "id": "@agh-harness-remote/protocol",
+        "icon": "globe",
+        "zh": [
+          "核对远程 Harness 控制帧是否合规并列出 §24 默认限额。",
+          "{\"tool\":\"protocol_limits\",\"input\":{\"query\":\"heartbeat\"}}",
+          "返回 hello 超时、心跳间隔与心跳断连阈值三个限额行；帧检查会同时给出 UTF-8 字节数与超限提示。"
+        ],
+        "en": [
+          "Check whether a Remote Harness control frame conforms and list the §24 default limits.",
+          "{\"tool\":\"protocol_limits\",\"input\":{\"query\":\"heartbeat\"}}",
+          "Returns the hello timeout, heartbeat interval and heartbeat disconnect limit rows; frame inspection also reports the UTF-8 byte count and any ceiling violation."
+        ],
+        "factoryDigest": "69d196470245178a575bc5c18b6e6bb5704f29e34c9b4195822c5bb70e2d2981"
       }
     ],
     "sortKeys": {}
@@ -5563,6 +5578,52 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@agh-harness-remote/protocol",
+      "title": {
+        "en": "@agh-harness-remote/protocol",
+        "zh-cn": "@agh-harness-remote/protocol"
+      },
+      "description": {
+        "en": "Remote Harness wire protocol reference: frame envelopes, byte limits, duplicate-key-safe JSON, base64url codecs, close semantics and capability negotiation as offline AGH tools",
+        "zh-cn": "Remote Harness wire protocol reference: frame envelopes, byte limits, duplicate-key-safe JSON, base64url codecs, close semantics and capability negotiation as offline AGH tools"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "wire-protocol",
+          "conformance",
+          "webrtc-control-channel",
+          "base64url"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.5.21",
+          "publishTimestamp": 1798667986,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "14dff3aebae5b1823d706c07733d4fbb2f88886e"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

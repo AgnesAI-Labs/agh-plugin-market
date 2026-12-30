@@ -1513,6 +1513,21 @@
           "Assessment records",
           "Review report"
         ]
+      },
+      {
+        "id": "@linxin666/agh-client-ui-task-board",
+        "icon": "file-text",
+        "zh": [
+          "用任务看板把这周的三个交付拆成父卡和子任务，逐个执行并记下结论。",
+          "输入：task_board_create title=发布 0.4.45，再建两个 parentId 指向它的子卡",
+          "结果：todo 列出现一张父卡与两张子卡，run 后各自留下执行记录"
+        ],
+        "en": [
+          "Break this week's three deliverables into a parent card and subtasks on the task board, then execute them one by one and record each outcome.",
+          "Input: task_board_create title=Release 0.4.45, then two child cards with that parentId",
+          "Outcome: the todo column holds one parent card and two subtasks, each with its own execution record after run"
+        ],
+        "factoryDigest": "5e71d90556e30159bcd0502752be7ec063d43010e80ea2c253a784d59788c9a9"
       }
     ],
     "sortKeys": {}
@@ -5563,6 +5578,53 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@linxin666/agh-client-ui-task-board",
+      "title": {
+        "en": "@linxin666/agh-client-ui-task-board",
+        "zh-cn": "@linxin666/agh-client-ui-task-board"
+      },
+      "description": {
+        "en": "Host-authoritative task board ledger for AGH: eight task_board_* agent tools over one atomic JSON store, with columns, subtask trees, permission gating, real execution records and timezone-aware cron scheduling.",
+        "zh-cn": "Host-authoritative task board ledger for AGH: eight task_board_* agent tools over one atomic JSON store, with columns, subtask trees, permission gating, real execution records and timezone-aware cron scheduling."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "task-board",
+          "kanban",
+          "task-management",
+          "cron",
+          "subtask"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.45",
+          "publishTimestamp": 1798653010,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "dcd7cdf72d31533cfa595a1e876ef0b927e2d66f"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

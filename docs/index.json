@@ -1513,6 +1513,21 @@
           "Assessment records",
           "Review report"
         ]
+      },
+      {
+        "id": "agh-better-sidebar",
+        "icon": "file-text",
+        "zh": [
+          "列出当前工作区的目录树，看看项目里有哪些文件",
+          "sidebar_files({ path: \".\", depth: 2, maxEntries: 20 })",
+          "返回工作区路径与两层缩进目录树，目录带斜杠、文件带大小，并自动隐藏 node_modules、.git 等目录"
+        ],
+        "en": [
+          "List the workspace tree to see what files the project contains",
+          "sidebar_files({ path: \".\", depth: 2, maxEntries: 20 })",
+          "Returns the workspace path and a two-level indented tree with directory slashes, file sizes, and node_modules/.git hidden"
+        ],
+        "factoryDigest": "babd599ff57095cc9bb34125b5e8d7554e758c4d49579dc898d69b78b1b7097e"
       }
     ],
     "sortKeys": {}
@@ -5564,6 +5579,52 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-better-sidebar",
+      "title": {
+        "en": "agh-better-sidebar",
+        "zh-cn": "agh-better-sidebar"
+      },
+      "description": {
+        "en": "Workbench tools from the better-sidebar plugin: file tree, file preview, text search, git status and commit rows, and raster image dimensions for the AGH session workspace.",
+        "zh-cn": "Workbench tools from the better-sidebar plugin: file tree, file preview, text search, git status and commit rows, and raster image dimensions for the AGH session workspace."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "sidebar",
+          "workbench",
+          "files",
+          "git",
+          "image"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.37.0",
+          "publishTimestamp": 1798666553,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "511a04d1695106e99aa871e5990e30a606295417"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool"
           ]
         }
       ]

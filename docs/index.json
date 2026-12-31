@@ -1513,6 +1513,21 @@
           "Assessment records",
           "Review report"
         ]
+      },
+      {
+        "id": "@linxin666/agh-ssh",
+        "icon": "globe",
+        "zh": [
+          "列出手头可用的 SSH 主机，并说明每台主机的认证方式",
+          "运行 ssh_list，查询留空",
+          "返回主机别名、地址、端口、用户和认证方式的表格"
+        ],
+        "en": [
+          "List the SSH hosts that are available and show how each one authenticates",
+          "Run ssh_list with an empty query",
+          "Returns a table of alias, address, port, user and authentication kind"
+        ],
+        "factoryDigest": "0fc428a1c8a2d06fbeb8b78a8071ca65799db4acd3f6c85125e87a11b92a48ad"
       }
     ],
     "sortKeys": {}
@@ -5582,6 +5597,53 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@linxin666/agh-ssh",
+      "title": {
+        "en": "@linxin666/agh-ssh",
+        "zh-cn": "@linxin666/agh-ssh"
+      },
+      "description": {
+        "en": "Remote SSH operations for AGH: a host inventory imported from the OpenSSH client config, a persistent connection pool, remote command execution, SFTP transfers, local port-forward tunnels and cluster execution, exposed as six agent tools plus an operations skill.",
+        "zh-cn": "Remote SSH operations for AGH: a host inventory imported from the OpenSSH client config, a persistent connection pool, remote command execution, SFTP transfers, local port-forward tunnels and cluster execution, exposed as six agent tools plus an operations skill."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "ssh",
+          "remote-operations",
+          "sftp",
+          "tunnel",
+          "cluster"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.45",
+          "publishTimestamp": 1798651938,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "3d701266850f47ad4163119493f49a88aac7ac8d"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

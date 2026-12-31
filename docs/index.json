@@ -2113,6 +2113,21 @@
           "Tool list"
         ],
         "factoryDigest": "4746a525e9eea35cc3c9ff6fcda89fcb424e3ad9c3d8d13d16136eedf4f2450e"
+      },
+      {
+        "id": "@linxin666/agh-i18n",
+        "icon": "file-text",
+        "zh": [
+          "列出俄语字典包覆盖的命名空间和词条总数",
+          "i18n_ru_namespaces（无参数）",
+          "返回 19 个命名空间和 2694 条俄语词条，例如 agents: 482 keys"
+        ],
+        "en": [
+          "List the namespaces and key totals carried by the Russian dictionary pack",
+          "i18n_ru_namespaces (no arguments)",
+          "Returns 19 namespaces and 2694 Russian entries, for example agents: 482 keys"
+        ],
+        "factoryDigest": "cc0249e4aa70c450f105e30c5670ba2fee9960bb3c83b4bca3a6fe8b56ebfcc3"
       }
     ],
     "sortKeys": {}
@@ -7672,6 +7687,51 @@
           },
           "provides": [
             "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@linxin666/agh-i18n",
+      "title": {
+        "en": "@linxin666/agh-i18n",
+        "zh-cn": "@linxin666/agh-i18n"
+      },
+      "description": {
+        "en": "AGH family Russian dictionary pack: carries the ru dictionaries for every family plugin namespace, serves them through lookup, inventory, parity and audit tools, and returns the key itself when no Russian copy exists.",
+        "zh-cn": "AGH family Russian dictionary pack: carries the ru dictionaries for every family plugin namespace, serves them through lookup, inventory, parity and audit tools, and returns the key itself when no Russian copy exists."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "i18n",
+          "locale",
+          "russian",
+          "dictionary"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.43",
+          "publishTimestamp": 1798621441,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "9e972f72b03ca5deac0c09ed8b552b22bade79f8"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
           ]
         }
       ]

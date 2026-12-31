@@ -32,7 +32,7 @@ https://github.com/yuhe520521/agh-plugin-reactive-resume
 https://github.com/Bencibr/agh-plugin-bugx
 https://github.com/gulimaoxkxin/clipnote-browser-extension
 https://github.com/AgnesAI-Labs/agh-app-posttrain
-# pin: https://github.com/AgnesAI-Labs/agh-app-posttrain 0.24.4 8c3c4db6bac1d3d164f6abf6e5e19b295522ba1c
+# pin: https://github.com/AgnesAI-Labs/agh-app-posttrain 0.24.4 adbf160d1226e756858a18b8649c3e83163127b2
 # pin: https://github.com/AgnesAI-Labs/agh-app-posttrain 0.24.3 7ca88c6717538a1f3262ba7ce96f7dab0a2c4aeb
 # pin: https://github.com/AgnesAI-Labs/agh-app-posttrain 0.24.2 37c0f190e8f46df2ebf6045a30117b388bb35f93
 # pin: https://github.com/AgnesAI-Labs/agh-app-posttrain 0.24.1 1326e1e35c46ff75ffd449d6f0b96101ac7bd05e

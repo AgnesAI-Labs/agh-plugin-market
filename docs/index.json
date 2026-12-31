@@ -2113,6 +2113,21 @@
           "Tool list"
         ],
         "factoryDigest": "4746a525e9eea35cc3c9ff6fcda89fcb424e3ad9c3d8d13d16136eedf4f2450e"
+      },
+      {
+        "id": "agh-bili-scroll",
+        "icon": "sparkles",
+        "zh": [
+          "帮我刷一轮 B站：找几条讲「手冲咖啡」的视频，读字幕挑出值得看的，写成今天的日报。",
+          "输入：关键词「手冲咖啡」，挑 3 条",
+          "输出：bili_search_videos 返回候选列表 → bili_video_subtitles 读到字幕 → bili_report_write 写成带「为什么值得」的 Markdown 日报，并在台账里记下已看过的 BV 号。"
+        ],
+        "en": [
+          "Give me today's Bilibili sweep: find videos about pour-over coffee, read the subtitles, and keep the three worth watching in a report.",
+          "Input: keyword \"pour-over coffee\", keep 3",
+          "Output: bili_search_videos lists candidates, bili_video_subtitles returns subtitle text, and bili_report_write saves a Markdown digest with a one-line reason per pick, while the seen ledger records each BV id."
+        ],
+        "factoryDigest": "e087678232c3651aab4aadfe97768414dfb495a11c2bd1faac89e5d0384727ea"
       }
     ],
     "sortKeys": {}
@@ -7672,6 +7687,52 @@
           },
           "provides": [
             "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-bili-scroll",
+      "title": {
+        "en": "agh-bili-scroll",
+        "zh-cn": "agh-bili-scroll"
+      },
+      "description": {
+        "en": "刷B站：替你把 B站 上值得看的视频挑出来——读标题/简介/字幕/评论，写一份 Markdown 日报，并记住每条看过没有。",
+        "zh-cn": "刷B站：替你把 B站 上值得看的视频挑出来——读标题/简介/字幕/评论，写一份 Markdown 日报，并记住每条看过没有。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agh",
+          "bilibili",
+          "daily-digest",
+          "subtitle",
+          "comments"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "2.5.5",
+          "publishTimestamp": 1798759613,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "f94440af598e24db7b6d5d5a4ed9eb46da84aa27"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
           ]
         }
       ]

@@ -224,5 +224,6 @@ Do not add or change `engines.agh` in a type-maintenance PR. Missing or invalid 
 | [&#64;agentrq&#47;agh&#45;plugin&#45;agentrq](https://github.com/AgnesAI-Labs/agh-plugins) | `@agentrq/agh-plugin-agentrq` | `0.2.8` |
 | [&#64;agh&#45;android&#47;agh&#45;android&#45;bridge](https://github.com/AgnesAI-Labs/agh-plugins) | `@agh-android/agh-android-bridge` | `0.3.0` |
 | [agh&#45;coding&#45;tools&#45;mcp](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-coding-tools-mcp` | `0.1.0` |
+| [agh&#45;bili&#45;scroll](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-bili-scroll` | `2.5.5` |
 
 <!-- market-catalog:end -->

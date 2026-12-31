@@ -2113,6 +2113,21 @@
           "Tool list"
         ],
         "factoryDigest": "4746a525e9eea35cc3c9ff6fcda89fcb424e3ad9c3d8d13d16136eedf4f2450e"
+      },
+      {
+        "id": "aghmarket",
+        "icon": "globe",
+        "zh": [
+          "把插件目录里的条目换算成 AGH 安装命令",
+          "输入 npm:example-plugin@1.2.0",
+          "返回 agh package add npm:example-plugin@1.2.0，并标注来源、固定版本与复核提示"
+        ],
+        "en": [
+          "Turn a catalog entry into the exact AGH install command",
+          "Input npm:example-plugin@1.2.0",
+          "Returns agh package add npm:example-plugin@1.2.0 with the source kind, the pinned version and a review note"
+        ],
+        "factoryDigest": "2b648dd6c1e0693b94c83a1a706310c270b4fb1a360535c4b04c59c5f131f210"
       }
     ],
     "sortKeys": {}
@@ -7672,6 +7687,54 @@
           },
           "provides": [
             "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "aghmarket",
+      "title": {
+        "en": "aghmarket",
+        "zh-cn": "aghmarket"
+      },
+      "description": {
+        "en": "Browse, search and vet community plugins of the public catalog from chat, then turn any catalog entry into the exact AGH install command. · 在对话里逛插件市场：搜索、比较权限、把条目换算成精确的 AGH 安装命令。",
+        "zh-cn": "Browse, search and vet community plugins of the public catalog from chat, then turn any catalog entry into the exact AGH install command. · 在对话里逛插件市场：搜索、比较权限、把条目换算成精确的 AGH 安装命令。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "marketplace",
+          "plugin-market",
+          "catalog",
+          "discovery",
+          "search",
+          "install",
+          "plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.89.4",
+          "publishTimestamp": 1798746946,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "277e47aa0a0de0fde06c81db94d087a73f3fb329"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
           ]
         }
       ]

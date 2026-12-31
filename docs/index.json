@@ -1513,6 +1513,21 @@
           "Assessment records",
           "Review report"
         ]
+      },
+      {
+        "id": "@linxin666/agh-client-ui-plugin-manager",
+        "icon": "file-text",
+        "zh": [
+          "检查三个已安装插件里哪些有新版本，并说明运行时门槛拦截了哪一条",
+          "样例：alpha-notes 1.2.0、beta-clock 0.9.1、gamma-export 2.1.0，运行时 0.1.0",
+          "输出：逐行给出 update、blocked-runtime 或 ignored 判定及所需运行时版本"
+        ],
+        "en": [
+          "Check which of three installed plugins has a newer release and which one the runtime gate blocks",
+          "Sample: alpha-notes 1.2.0, beta-clock 0.9.1, gamma-export 2.1.0 against runtime 0.1.0",
+          "Output: one row per plugin with an update, blocked-runtime or ignored decision and the required runtime"
+        ],
+        "factoryDigest": "dcd4c30f1b79aaf2d8690735825437d904f32856c383197ab5bbc77a32ee4469"
       }
     ],
     "sortKeys": {}
@@ -5583,6 +5598,53 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@linxin666/agh-client-ui-plugin-manager",
+      "title": {
+        "en": "@linxin666/agh-client-ui-plugin-manager",
+        "zh-cn": "@linxin666/agh-client-ui-plugin-manager"
+      },
+      "description": {
+        "en": "Plugin lifecycle management for an installed plugin list: reads the installed snapshot, resolves the version each registry source serves, gates each update on the runtime range the release declares, installs or updates through the host CLI with per-row outcomes, and dispatches the restart that applies them.",
+        "zh-cn": "Plugin lifecycle management for an installed plugin list: reads the installed snapshot, resolves the version each registry source serves, gates each update on the runtime range the release declares, installs or updates through the host CLI with per-row outcomes, and dispatches the restart that applies them."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "plugin-manager",
+          "update-check",
+          "semver-gate",
+          "plugin-layer",
+          "release-audit"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.45",
+          "publishTimestamp": 1798648070,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "20ac2ca7ee3f850747f33998a9ccf4f20aee1590"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "ui"
           ]
         }
       ]

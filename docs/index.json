@@ -561,16 +561,16 @@
         "id": "@yunmiao/studymate",
         "icon": "file-text",
         "zh": [
-          "用课程设计技能编排一周的线性代数入门练习",
-          "线性代数",
-          "七天学习计划"
+          "我想系统学一门课，从定方向到出题练习都走一遍：先帮我恢复学习状态",
+          "学习系统总控：先读工作区的共享记忆与科目，再决定这次从哪一步继续",
+          "得到一份按科目整理的学习状态摘要，以及下一步该走的角色技能"
         ],
         "en": [
-          "Design a week of introductory linear algebra exercises",
-          "Linear algebra",
-          "Study plan"
+          "I want to study a topic from scratch, from choosing a direction to practising with questions",
+          "Run the learning-system control skill: read shared memory and subjects from the workspace first",
+          "A per-subject learning status summary plus the next role skill to follow"
         ],
-        "factoryDigest": "9d19ba4db6b820ecde610889860e6071ad65df2eb44320cbef74be71ea8e728b"
+        "factoryDigest": "b23b1b1dc554129bd5c3095aafdd0d0378cedc0643cc416d24169e1d870926cc"
       },
       {
         "id": "agh-free-search-research-deepresearch",
@@ -6155,6 +6155,21 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "2.2.1",
+          "publishTimestamp": 1798755390,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "2ed654ba0c6475b0542341db196ed05a3519d538"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        },
         {
           "version": "2.2.0",
           "publishTimestamp": 1797580596,

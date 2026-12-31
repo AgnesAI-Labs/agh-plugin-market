@@ -190,7 +190,7 @@
 | [google&#45;trends&#45;for&#45;agent](https://github.com/AgnesAI-Labs/agh-plugins) | `google-trends-for-agent` | `0.2.69` |
 | [agh&#45;computer&#45;use&#45;win](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-computer-use-win` | `0.7.1` |
 | [deeptide](https://github.com/AgnesAI-Labs/agh-plugins) | `deeptide` | `0.11.8` |
-| [&#64;yunmiao&#47;studymate](https://github.com/AgnesAI-Labs/agh-plugins) | `@yunmiao/studymate` | `2.2.0` |
+| [&#64;yunmiao&#47;studymate](https://github.com/AgnesAI-Labs/agh-plugins) | `@yunmiao/studymate` | `2.2.1` |
 | [dingtalk&#45;message](https://github.com/AgnesAI-Labs/agh-plugins) | `dingtalk-message` | `0.3.0` |
 | [&#64;xmanrui&#47;agh&#45;im](https://github.com/AgnesAI-Labs/agh-plugins) | `@xmanrui/agh-im` | `5.16.1` |
 | [agh&#45;better&#45;sidebar](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-better-sidebar` | `0.37.0` |

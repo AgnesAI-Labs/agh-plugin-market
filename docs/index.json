@@ -2113,6 +2113,21 @@
           "Tool list"
         ],
         "factoryDigest": "4746a525e9eea35cc3c9ff6fcda89fcb424e3ad9c3d8d13d16136eedf4f2450e"
+      },
+      {
+        "id": "agh-connect-workbuddy",
+        "icon": "sparkles",
+        "zh": [
+          "看看本机 WorkBuddy 的登录状态",
+          "输入：无参数，读取本机数据目录。",
+          "输出：国内版与国际版各自的凭据文件、大小与可用状态表。"
+        ],
+        "en": [
+          "Show the local WorkBuddy login state",
+          "Input: no arguments, reads the local data directory.",
+          "Output: a table of each region credential file, size and availability."
+        ],
+        "factoryDigest": "491f4a57edf81daf23e8b9db656fd07403306d626ae77ea5c391e5ec3927d0f0"
       }
     ],
     "sortKeys": {}
@@ -7672,6 +7687,50 @@
           },
           "provides": [
             "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-connect-workbuddy",
+      "title": {
+        "en": "agh-connect-workbuddy",
+        "zh-cn": "agh-connect-workbuddy"
+      },
+      "description": {
+        "en": "WorkBuddy tools, model routes and a tool-result panel for AGH: measured credits, catalogue, ledger, pool, check-in, growth, travel, benefits, media, search and the local CodeBuddy CLI bridge.",
+        "zh-cn": "WorkBuddy tools, model routes and a tool-result panel for AGH: measured credits, catalogue, ledger, pool, check-in, growth, travel, benefits, media, search and the local CodeBuddy CLI bridge."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "workbuddy",
+          "codebuddy",
+          "credits",
+          "model-catalog"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "5.43.12",
+          "publishTimestamp": 1798746043,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "8a6cd03185cca0a9ae9a5b32d82d1aa7b47ea11a"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "model-adapter"
           ]
         }
       ]

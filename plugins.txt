@@ -194,3 +194,17 @@ https://github.com/AgnesAI-Labs/agh-plugins agh-oil-creator
 # pin: https://github.com/AgnesAI-Labs/agh-plugins agh-oil-creator 0.2.1 8fb7f0b3aa213b984908da75a045a5b475e74059
 https://github.com/AgnesAI-Labs/agh-plugins @runzhliu/agh-alertmanager
 # pin: https://github.com/AgnesAI-Labs/agh-plugins @runzhliu/agh-alertmanager 0.1.0 568ff27095acfc80b569ac035e908f062444b055
+https://github.com/AgnesAI-Labs/agh-plugins agh-token-monitor
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-token-monitor 0.1.0 6ba0d535f7b15b98147b40b10dd3b1667774e326
+https://github.com/AgnesAI-Labs/agh-plugins perfect-web-clone
+# pin: https://github.com/AgnesAI-Labs/agh-plugins perfect-web-clone 3.0.0 7d6acb1b1b4a43c4e7ebb0542f54ce576f5d53f1
+https://github.com/AgnesAI-Labs/agh-plugins agh-agent-compare
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-agent-compare 4.1.0 6df9891d1e0a34ea34f6bdeed647ad36a7d75b53
+https://github.com/AgnesAI-Labs/agh-plugins agh-live-compact
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-live-compact 1.1.22 a43933d7602b2404466c368661e70e37d5aa0bc9
+https://github.com/AgnesAI-Labs/agh-plugins agh-at-file
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-at-file 0.7.0 9f6a1067bf0b6c12929ba4adea4a57d9bff9d72d
+https://github.com/AgnesAI-Labs/agh-plugins pi-working-activity
+# pin: https://github.com/AgnesAI-Labs/agh-plugins pi-working-activity 1.10.0 74f77ccb628ec9bc3e443c595df365d67660d1a0
+https://github.com/AgnesAI-Labs/agh-plugins agh-world-core
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-world-core 0.9.1 b171d5e7c7772935a81bb75e69f7738d77b37f59

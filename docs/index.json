@@ -2023,6 +2023,96 @@
           "Evidence note"
         ],
         "factoryDigest": "e340d46b5e0a53f0ec494224d2137a34caa3294bf9494b5079c84fa0d1ce7225"
+      },
+      {
+        "id": "agh-uumit-remote",
+        "icon": "globe",
+        "zh": [
+          "手机无法打开本机预览页，检查 UUMit 通道和配对步骤",
+          "预览页端口",
+          "排查步骤"
+        ],
+        "en": [
+          "Check the UUMit tunnel and pairing steps for a local preview that won't open on my phone",
+          "Preview port",
+          "Diagnostics"
+        ],
+        "factoryDigest": "30efcdc86776e517fc1d7c50afeb89850a2c682af23863dfe1b091b8151bca8a"
+      },
+      {
+        "id": "agh-dl-server",
+        "icon": "file-text",
+        "zh": [
+          "查看跨会话下载队列，列出尚未完成的文件",
+          "下载队列",
+          "未完成列表"
+        ],
+        "en": [
+          "Inspect the persistent download queue for unfinished files across sessions",
+          "Download queue",
+          "Pending files"
+        ],
+        "factoryDigest": "7d7fd9b311b073ae0e4ebddb0cb913064e01bd3f4c707514be9170b0ae896be4"
+      },
+      {
+        "id": "@model-go/agh-modelgo-provider",
+        "icon": "code",
+        "zh": [
+          "列出 ModelGo 接入后模型选择器里可用的模型",
+          "服务配置",
+          "模型列表"
+        ],
+        "en": [
+          "List the models available in the picker through ModelGo",
+          "Provider settings",
+          "Model list"
+        ],
+        "factoryDigest": "7bac669c57a760a04aca0fed38f2bb2b36fe88f09f0c9c6f4bd50e4330eab765"
+      },
+      {
+        "id": "@agentrq/agh-plugin-agentrq",
+        "icon": "message-square",
+        "zh": [
+          "在 AgentRQ 工作区查找与发布准备有关的任务",
+          "发布准备",
+          "任务列表"
+        ],
+        "en": [
+          "Find release preparation tasks in the AgentRQ workspace",
+          "Release prep",
+          "Matching tasks"
+        ],
+        "factoryDigest": "c71d3eadabeff0bbebbd9c4d4c7735ac92a8b69b1bd0d2c82bb3c8d4aa642d99"
+      },
+      {
+        "id": "@agh-android/agh-android-bridge",
+        "icon": "code",
+        "zh": [
+          "说明安卓浏览器桥如何把网页请求转交给原生客户端",
+          "网页请求",
+          "桥接流程"
+        ],
+        "en": [
+          "Trace how the Android browser bridge hands a page request to the native client",
+          "Page request",
+          "Bridge flow"
+        ],
+        "factoryDigest": "0ca29a630e5fa6b8cb3753870d7c4f14663fcd95b7b73220eeab64465eee849e"
+      },
+      {
+        "id": "agh-coding-tools-mcp",
+        "icon": "code",
+        "zh": [
+          "列出编码运行时可用的 MCP 工具，指出哪些适合查看项目文件",
+          "编码工具服务",
+          "工具清单"
+        ],
+        "en": [
+          "List the coding runtime MCP tools and identify those for inspecting project files",
+          "Coding runtime",
+          "Tool list"
+        ],
+        "factoryDigest": "4746a525e9eea35cc3c9ff6fcda89fcb424e3ad9c3d8d13d16136eedf4f2450e"
       }
     ],
     "sortKeys": {}
@@ -7309,6 +7399,273 @@
             "type": "git",
             "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "69f406354c8805b1a3b9a8a7a4833e4d2d1fa6e9"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-uumit-remote",
+      "title": {
+        "en": "agh-uumit-remote",
+        "zh-cn": "agh-uumit-remote"
+      },
+      "description": {
+        "en": "把本机网页经 UUMit 通道开放给手机或另一台电脑：扫码配对、授权访问与邀请分享，中英文提示，通道不可达时返回可读的排错步骤。",
+        "zh-cn": "把本机网页经 UUMit 通道开放给手机或另一台电脑：扫码配对、授权访问与邀请分享，中英文提示，通道不可达时返回可读的排错步骤。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "remote-access",
+          "uumit",
+          "tunnel",
+          "frp"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.2",
+          "publishTimestamp": 1798080192,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "ba2e7b42d3513e82f41926a7bd73245ce55e20c5"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-dl-server",
+      "title": {
+        "en": "agh-dl-server",
+        "zh-cn": "agh-dl-server"
+      },
+      "description": {
+        "en": "DLS — a global, session-aware, persistent download queue for Agnes Harness.",
+        "zh-cn": "DLS — a global, session-aware, persistent download queue for Agnes Harness."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "download",
+          "downloader",
+          "queue",
+          "segmented",
+          "resume",
+          "torrent",
+          "dls"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.10.9",
+          "publishTimestamp": 1798034205,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "e3db2c96d3e0cc755110fd7b402e2629ad8835fa"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@model-go/agh-modelgo-provider",
+      "title": {
+        "en": "@model-go/agh-modelgo-provider",
+        "zh-cn": "@model-go/agh-modelgo-provider"
+      },
+      "description": {
+        "en": "ModelGo model provider for AGH: the ModelGo model list in the picker, an OpenAI-compatible streaming adapter, image generation, and site diagnostics.",
+        "zh-cn": "ModelGo model provider for AGH: the ModelGo model list in the picker, an OpenAI-compatible streaming adapter, image generation, and site diagnostics."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.10.0",
+          "publishTimestamp": 1798023771,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "3fbc06f4d1a48699ae0a5482a34f6c7fba7d51aa"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "model-adapter",
+            "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@agentrq/agh-plugin-agentrq",
+      "title": {
+        "en": "@agentrq/agh-plugin-agentrq",
+        "zh-cn": "@agentrq/agh-plugin-agentrq"
+      },
+      "description": {
+        "en": "AgentRQ 任务管理器接入：把 AgentRQ 工作区的 MCP 服务（任务、记忆、技能、站点工具、帮助）声明为 AGH 连接，并提供工作区接入状态与协作约定说明。",
+        "zh-cn": "AgentRQ 任务管理器接入：把 AgentRQ 工作区的 MCP 服务（任务、记忆、技能、站点工具、帮助）声明为 AGH 连接，并提供工作区接入状态与协作约定说明。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "mcp",
+          "agentrq",
+          "task-manager",
+          "workspace"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.8",
+          "publishTimestamp": 1797596946,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "6718eb75c9b245cd58aae5d9783fedeac43f6273"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@agh-android/agh-android-bridge",
+      "title": {
+        "en": "@agh-android/agh-android-bridge",
+        "zh-cn": "@agh-android/agh-android-bridge"
+      },
+      "description": {
+        "en": "Shared native browser transport for the AGH Android mobile host: framed IPC to the application-private native socket plus native capability reporting.",
+        "zh-cn": "Shared native browser transport for the AGH Android mobile host: framed IPC to the application-private native socket plus native capability reporting."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.3.0",
+          "publishTimestamp": 1797594134,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "440253e7ed34709677350fa1976d3f346b0554fd"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-coding-tools-mcp",
+      "title": {
+        "en": "agh-coding-tools-mcp",
+        "zh-cn": "agh-coding-tools-mcp"
+      },
+      "description": {
+        "en": "AGH 社区插件：把 coding-tools-mcp 这个 model-neutral 编码代理运行时 MCP 服务接入 AGH，并提供启动器运行环境自检。",
+        "zh-cn": "AGH 社区插件：把 coding-tools-mcp 这个 model-neutral 编码代理运行时 MCP 服务接入 AGH，并提供启动器运行环境自检。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "mcp",
+          "model-context-protocol",
+          "coding-agent",
+          "launcher"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797588726,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "4360b57a54566a6d3de754202e617df3a7f79021"
           },
           "engines": {
             "agh": ">=0.1.0 <0.2.0"

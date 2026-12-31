@@ -180,3 +180,17 @@ https://github.com/AgnesAI-Labs/agh-plugins agh-vision-router
 # pin: https://github.com/AgnesAI-Labs/agh-plugins agh-vision-router 3.8.0 0f9dc83b50d81c8f387fd1e60a2800e2df822b02
 https://github.com/AgnesAI-Labs/agh-plugins agh-industry-research
 # pin: https://github.com/AgnesAI-Labs/agh-plugins agh-industry-research 0.3.44 5f71bfa944acda6b7db2f5dc6b3726e974237ed3
+https://github.com/AgnesAI-Labs/agh-plugins @michengai/agh-codex-suite-installer
+# pin: https://github.com/AgnesAI-Labs/agh-plugins @michengai/agh-codex-suite-installer 1.0.140 35f2cd94b542442ead99c9235013df4cb6fbbf38
+https://github.com/AgnesAI-Labs/agh-plugins agh-game-material-master
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-game-material-master 0.13.1 9f45976e7b42f57db270ffc48df598dce4351444
+https://github.com/AgnesAI-Labs/agh-plugins agh-prompt
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-prompt 0.4.41 c486d56ccd07f309f1a661941334533089b04e9e
+https://github.com/AgnesAI-Labs/agh-plugins agh-mcp-apps-host
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-mcp-apps-host 0.2.0 bcbaa7ea041283179988305dfd56567a88b7364d
+https://github.com/AgnesAI-Labs/agh-plugins agh-claude-preset
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-claude-preset 1.0.4 1c3da190b958e38bfb75b2049258af37df640518
+https://github.com/AgnesAI-Labs/agh-plugins agh-oil-creator
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-oil-creator 0.2.1 8fb7f0b3aa213b984908da75a045a5b475e74059
+https://github.com/AgnesAI-Labs/agh-plugins @runzhliu/agh-alertmanager
+# pin: https://github.com/AgnesAI-Labs/agh-plugins @runzhliu/agh-alertmanager 0.1.0 568ff27095acfc80b569ac035e908f062444b055

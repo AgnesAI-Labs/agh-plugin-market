@@ -1606,6 +1606,153 @@
           }
         ],
         "factoryDigest": "0948112512065519a83702dbcfab4cfcb754114f3338c2a9e9c72a4ff7982d74"
+      },
+      {
+        "id": "@michengai/agh-codex-suite-installer",
+        "icon": "code",
+        "zh": [
+          "按 agnes-lock.json 核对 Codex Suite 成员版本，列出缺项",
+          "锁文件",
+          "版本差异"
+        ],
+        "en": [
+          "Check Codex Suite components against agnes-lock.json for missing or mismatched versions",
+          "Lock file",
+          "Version differences"
+        ],
+        "gallery": [
+          {
+            "thumb": "6429ff70589e3d7dc8131f44c885a581b0e05784bc4e6cd2fc965dfcd3bb1882",
+            "src": "ddd6c9a1fa386e83f6bac221e060365b43f0e3a34eb1970fa9b731e3e43898af"
+          }
+        ],
+        "factoryDigest": "0a0cc34e79432b1740823ff0edc7c5c2e770bda408e0ce880735fcab54b8cc15"
+      },
+      {
+        "id": "agh-game-material-master",
+        "icon": "sparkles",
+        "zh": [
+          "为俯视角游戏整理一个八方向行走序列帧的素材需求",
+          "行走动作",
+          "序列帧规格"
+        ],
+        "en": [
+          "Plan an eight-direction walking sprite sheet for a top-down game",
+          "Walk cycle",
+          "Sprite sheet spec"
+        ],
+        "gallery": [
+          {
+            "thumb": "e80b0b487ee35176434fc2f2202e092be72c0debfe339e597ed69559fe1d31f9",
+            "src": "861652c7cff89ac94dafc98509044d9927c4565e1669bbc8029d3351c001301a"
+          }
+        ],
+        "factoryDigest": "ba21a8968acd51713b5b6fe2cac23376b559badf682b315a0535f8f38b6078be"
+      },
+      {
+        "id": "agh-prompt",
+        "icon": "file-text",
+        "zh": [
+          "搜索周报相关的提示词模板并预览可填内容",
+          "周报关键词",
+          "模板预览"
+        ],
+        "en": [
+          "Find prompt templates for weekly reports and preview their fields",
+          "Weekly report",
+          "Template preview"
+        ],
+        "gallery": [
+          {
+            "thumb": "a28cd32b226c0870148eb6dbf9ee357b2c7c62fbc203d87ebd797fe9cc4463f7",
+            "src": "ba1e59bb9cc3c16e8e8236e22e1d22b5166e6c632736830d5128b749717f2a13"
+          }
+        ],
+        "factoryDigest": "ee2045910dc84da88daf68a72e276e75173f010ca32164b3ad430adae0007bd0"
+      },
+      {
+        "id": "agh-mcp-apps-host",
+        "icon": "globe",
+        "zh": [
+          "检查已连接的 MCP 服务能否提供可交互的应用视图",
+          "服务声明",
+          "视图支持情况"
+        ],
+        "en": [
+          "Check whether the connected MCP server exposes an interactive app view",
+          "Server declaration",
+          "View support"
+        ],
+        "gallery": [
+          {
+            "thumb": "5344ace38aa821e8425dece494c089c3c549efcd1111dbb54dd564722578c354",
+            "src": "12583d9539492fe9aa10430cd3fda582204e0aa936927f49f23694402094c247"
+          }
+        ],
+        "factoryDigest": "99f783a3381087d63b087ff3fa992d086e503047ae2753bb563da02e0e0e7f84"
+      },
+      {
+        "id": "agh-claude-preset",
+        "icon": "code",
+        "zh": [
+          "查看 Claude Code 行为预设对代码搜索工具的选择建议",
+          "搜索任务",
+          "工具选择建议"
+        ],
+        "en": [
+          "Review the Claude Code preset's guidance on choosing code search tools",
+          "Search task",
+          "Tool guidance"
+        ],
+        "gallery": [
+          {
+            "thumb": "683bf3936ba84701ea1548c471cd07fc1d839aa67d7bce680637326a95e92b90",
+            "src": "a4ab835d326020665c6d24589abedef999ba0a83161e090bf6898e06058947aa"
+          }
+        ],
+        "factoryDigest": "fcb89462518c60fb0cda43262eb60a7b2f329c0c7bd946a2bc53c8a62ce39e6d"
+      },
+      {
+        "id": "agh-oil-creator",
+        "icon": "file-text",
+        "zh": [
+          "为今天的产品更新创建创作目录，列出已有内容",
+          "更新主题",
+          "当日创作目录"
+        ],
+        "en": [
+          "Create a dated workspace for today's product update and list its contents",
+          "Update topic",
+          "Daily workspace"
+        ],
+        "gallery": [
+          {
+            "thumb": "13661eb49716323be757de0d7a57d53c52d71b6e73d12e5175e8db6f2800cf83",
+            "src": "4c81cdff1e99861faf0b8969d8da87ece701f619da21f6e893d6206047015517"
+          }
+        ],
+        "factoryDigest": "d5ea73c1a47c73f251c35ae2addd409b5b850fc13fdc0919e9e6f0bbcdca8d6f"
+      },
+      {
+        "id": "@runzhliu/agh-alertmanager",
+        "icon": "send",
+        "zh": [
+          "根据磁盘空间告警拟定处理计划，先不发送群消息",
+          "磁盘告警",
+          "待确认计划"
+        ],
+        "en": [
+          "Draft a response plan for a disk space alert without notifying the group",
+          "Disk alert",
+          "Draft plan"
+        ],
+        "gallery": [
+          {
+            "thumb": "cee8712ad06e18363e6813228b7e305aaa0dce94ccc7f4fdec54bd93a6eb9cd4",
+            "src": "fe0cd30d37022fbebbd8d8fd01073bdacdc8c726a6f0742b78e7fb5abb2c3121"
+          }
+        ],
+        "factoryDigest": "745947732e82d94ef86cebe7d15a1f9083e9da2766aff9c2a1e1e49c4e8f939c"
       }
     ],
     "sortKeys": {}
@@ -5941,6 +6088,330 @@
             "type": "git",
             "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "5f71bfa944acda6b7db2f5dc6b3726e974237ed3"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@michengai/agh-codex-suite-installer",
+      "title": {
+        "en": "@michengai/agh-codex-suite-installer",
+        "zh-cn": "@michengai/agh-codex-suite-installer"
+      },
+      "description": {
+        "en": "轻量 Codex Suite 迁移助手：读取 AGH profile 的 agnes-lock.json，核对十一个成员是否按锁定版本安装并启用，并生成需由操作者执行的 agh 命令清单",
+        "zh-cn": "轻量 Codex Suite 迁移助手：读取 AGH profile 的 agnes-lock.json，核对十一个成员是否按锁定版本安装并启用，并生成需由操作者执行的 agh 命令清单"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "codex-suite",
+          "profile",
+          "migration"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.140",
+          "publishTimestamp": 1798111722,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "35f2cd94b542442ead99c9235013df4cb6fbbf38"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-game-material-master",
+      "title": {
+        "en": "agh-game-material-master",
+        "zh-cn": "agh-game-material-master"
+      },
+      "description": {
+        "en": "游戏素材大师（AGH 移植）：八方向图 / 图片 / 序列帧 / 骨骼动画 / 45° 地图 / 俯视地图 / 音乐 / 音效八个模块共用一个 game_material 工具面，含两套全本地地图编辑器与全部项目 / 任务控制面。",
+        "zh-cn": "游戏素材大师（AGH 移植）：八方向图 / 图片 / 序列帧 / 骨骼动画 / 45° 地图 / 俯视地图 / 音乐 / 音效八个模块共用一个 game_material 工具面，含两套全本地地图编辑器与全部项目 / 任务控制面。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "game-assets",
+          "sprite-sheet",
+          "chroma-key",
+          "seedream",
+          "tilemap-editor",
+          "autotile",
+          "music-generation",
+          "sound-effects",
+          "isometric",
+          "map-editor"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.13.1",
+          "publishTimestamp": 1798097886,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "9f45976e7b42f57db270ffc48df598dce4351444"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-prompt",
+      "title": {
+        "en": "agh-prompt",
+        "zh-cn": "agh-prompt"
+      },
+      "description": {
+        "en": "Prompt toolbox: 24 preset prompt templates with labels, search, smart draft matching, insertion payloads with a caret offset, and a revision-guarded personal template library.",
+        "zh-cn": "Prompt toolbox: 24 preset prompt templates with labels, search, smart draft matching, insertion payloads with a caret offset, and a revision-guarded personal template library."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "prompt",
+          "prompts",
+          "templates",
+          "prompt-templates",
+          "preset-prompts",
+          "toolbox"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.41",
+          "publishTimestamp": 1798052107,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "c486d56ccd07f309f1a661941334533089b04e9e"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-mcp-apps-host",
+      "title": {
+        "en": "agh-mcp-apps-host",
+        "zh-cn": "agh-mcp-apps-host"
+      },
+      "description": {
+        "en": "MCP Apps host for AGH: connects to an MCP server that declares the io.modelcontextprotocol/ui extension, preserves _meta.ui in tool results, produces the sandboxed HTML card document, and serves the card postMessage bridge (ui/initialize, tools/call, resources/read, ui/update-model-context, ui/message).",
+        "zh-cn": "MCP Apps host for AGH: connects to an MCP server that declares the io.modelcontextprotocol/ui extension, preserves _meta.ui in tool results, produces the sandboxed HTML card document, and serves the card postMessage bridge (ui/initialize, tools/call, resources/read, ui/update-model-context, ui/message)."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "mcp",
+          "mcp-apps",
+          "ui",
+          "cards",
+          "tools"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1798027524,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "bcbaa7ea041283179988305dfd56567a88b7364d"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-claude-preset",
+      "title": {
+        "en": "agh-claude-preset",
+        "zh-cn": "agh-claude-preset"
+      },
+      "description": {
+        "en": "Claude Code behavioral preset for AGH: persona system prompt, search-tool discipline, plan structure and 9-section context compaction, toggled per profile.",
+        "zh-cn": "Claude Code behavioral preset for AGH: persona system prompt, search-tool discipline, plan structure and 9-section context compaction, toggled per profile."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agh",
+          "claude-code",
+          "preset",
+          "system-prompt",
+          "compaction"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.4",
+          "publishTimestamp": 1798022041,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "1c3da190b958e38bfb75b2049258af37df640518"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-oil-creator",
+      "title": {
+        "en": "agh-oil-creator",
+        "zh-cn": "agh-oil-creator"
+      },
+      "description": {
+        "en": "AI-assisted local creator workbench for AGH: list and create dated content episodes, keep script rules, wait for exports, run subtitle and cover workflows, review covers visually, organize the library and track publish marks — all on local files.",
+        "zh-cn": "AI-assisted local creator workbench for AGH: list and create dated content episodes, keep script rules, wait for exports, run subtitle and cover workflows, review covers visually, organize the library and track publish marks — all on local files."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agh",
+          "creator",
+          "content-workflow",
+          "video",
+          "subtitles",
+          "covers"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.2.1",
+          "publishTimestamp": 1798010709,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "8fb7f0b3aa213b984908da75a045a5b475e74059"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@runzhliu/agh-alertmanager",
+      "title": {
+        "en": "@runzhliu/agh-alertmanager",
+        "zh-cn": "@runzhliu/agh-alertmanager"
+      },
+      "description": {
+        "en": "Alertmanager incident intake, durable plans and controlled group dispatch for Agnes Harness.",
+        "zh-cn": "Alertmanager incident intake, durable plans and controlled group dispatch for Agnes Harness."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798004635,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "568ff27095acfc80b569ac035e908f062444b055"
           },
           "engines": {
             "agh": ">=0.1.0 <0.2.0"

@@ -1513,6 +1513,21 @@
           "Assessment records",
           "Review report"
         ]
+      },
+      {
+        "id": "agh-tauri-ui",
+        "icon": "sparkles",
+        "zh": [
+          "检查 /data 是否为桌面端可打开的绝对目录路径",
+          "path=/data",
+          "返回 ok，并说明当前主机没有桌面壳的文件夹打开通道"
+        ],
+        "en": [
+          "Check that /data is an absolute directory path the desktop shell could open",
+          "path=/data",
+          "Returns ok and states that this host has no desktop shell folder-open channel"
+        ],
+        "factoryDigest": "e5a902b0214bfe07630226460cd5b248147576b00c34d635ee285ca4574391f9"
       }
     ],
     "sortKeys": {}
@@ -5583,6 +5598,48 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-tauri-ui",
+      "title": {
+        "en": "agh-tauri-ui",
+        "zh-cn": "agh-tauri-ui"
+      },
+      "description": {
+        "en": "AGH web client settings sidebar shell: a searchable settings rail over the host dialog, plus read-only tools that validate desktop paths and resolve the settings navigation state.",
+        "zh-cn": "AGH web client settings sidebar shell: a searchable settings rail over the host dialog, plus read-only tools that validate desktop paths and resolve the settings navigation state."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798681757,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "561b2413b15ebe8f87c2d004f04c26c68dd5b13e"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "ui"
           ]
         }
       ]

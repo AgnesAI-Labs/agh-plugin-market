@@ -220,7 +220,7 @@
 | [agh&#45;bili&#45;humanism](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-bili-humanism` | `1.11.6` |
 | [agh&#45;uumit&#45;remote](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-uumit-remote` | `0.2.2` |
 | [agh&#45;dl&#45;server](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-dl-server` | `0.10.9` |
-| [&#64;model&#45;go&#47;agh&#45;modelgo&#45;provider](https://github.com/AgnesAI-Labs/agh-plugins) | `@model-go/agh-modelgo-provider` | `0.10.0` |
+| [&#64;model&#45;go&#47;agh&#45;modelgo&#45;provider](https://github.com/AgnesAI-Labs/agh-plugins) | `@model-go/agh-modelgo-provider` | `0.16.0` |
 | [&#64;agentrq&#47;agh&#45;plugin&#45;agentrq](https://github.com/AgnesAI-Labs/agh-plugins) | `@agentrq/agh-plugin-agentrq` | `0.2.8` |
 | [&#64;agh&#45;android&#47;agh&#45;android&#45;bridge](https://github.com/AgnesAI-Labs/agh-plugins) | `@agh-android/agh-android-bridge` | `0.3.0` |
 | [agh&#45;coding&#45;tools&#45;mcp](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-coding-tools-mcp` | `0.1.0` |

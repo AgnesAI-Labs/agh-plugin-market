@@ -1513,6 +1513,21 @@
           "Assessment records",
           "Review report"
         ]
+      },
+      {
+        "id": "agh-tauri",
+        "icon": "code",
+        "zh": [
+          "用「agh-tauri」演示desktop_link_check，说明输入和结果",
+          "desktop_link_check",
+          "Desktop shell bridge helper: link safety, native open, atomic file handoff and OpenCode se"
+        ],
+        "en": [
+          "Show how to use agh-tauri for desktop_link_check with sample input and output",
+          "desktop_link_check",
+          "Desktop shell bridge helper: link safety, native open, atomic file handoff and OpenCode se"
+        ],
+        "factoryDigest": "cf6c13623216993501026bae1ee4dfbdc9985fbed8adb917d63bbb2ea7de30af"
       }
     ],
     "sortKeys": {}
@@ -5582,6 +5597,51 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-tauri",
+      "title": {
+        "en": "agh-tauri",
+        "zh-cn": "agh-tauri"
+      },
+      "description": {
+        "en": "Desktop shell bridge helper: link safety, native open, atomic file handoff and OpenCode session header routing.",
+        "zh-cn": "Desktop shell bridge helper: link safety, native open, atomic file handoff and OpenCode session header routing."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "plugin",
+          "tauri",
+          "desktop",
+          "bridge"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798680876,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "e6770578d6961f94481fd463f1b1118d3d098aa6"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

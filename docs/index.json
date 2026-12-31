@@ -1513,6 +1513,21 @@
           "Assessment records",
           "Review report"
         ]
+      },
+      {
+        "id": "@linxin666/agh-agents",
+        "icon": "sparkles",
+        "zh": [
+          "为一次代码审计建立小队：一名 Lead、两名不同模型的工程师和一名异构评审，然后规划 relay 编队",
+          "squads_create name=audit-squad members=[reviewer read-only brief=评审改动并给出结论, engineer-a model=fast brief=实现修复, engineer-b model=deep brief=补充测试]",
+          "返回小队 id 与队员 id，squads_list 显示每名队员的委派 target 与固定参数，squads_formation_plan 返回带评审的编号步骤"
+        ],
+        "en": [
+          "Stand up a squad for one code audit — a Lead, two engineers on different models and a heterogeneous reviewer — then plan a relay formation",
+          "squads_create name=audit-squad members=[reviewer read-only brief=review the change and give a verdict, engineer-a model=fast brief=implement the fix, engineer-b model=deep brief=add the tests]",
+          "Returns the squad id and member ids; squads_list shows each member's delegation target and pins, and squads_formation_plan returns numbered steps with a reviewer"
+        ],
+        "factoryDigest": "d56ede5f7bbf2110a7dd8d5f09b3358d866f9ef5edb8ef3bc058fe8268693878"
       }
     ],
     "sortKeys": {}
@@ -5583,6 +5598,52 @@
           },
           "provides": [
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@linxin666/agh-agents",
+      "title": {
+        "en": "@linxin666/agh-agents",
+        "zh-cn": "@linxin666/agh-agents"
+      },
+      "description": {
+        "en": "Agent squads for Agnes Harness: durable squad and member definitions with briefs, permission and model pins, validated CLI harness profiles, roster composition, run records, team delegation and four formation presets with a gated state machine and a real objective debrief.",
+        "zh-cn": "Agent squads for Agnes Harness: durable squad and member definitions with briefs, permission and model pins, validated CLI harness profiles, roster composition, run records, team delegation and four formation presets with a gated state machine and a real objective debrief."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agent-squads",
+          "teams",
+          "delegation",
+          "subagents",
+          "formation",
+          "briefs"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.44",
+          "publishTimestamp": 1798632090,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "2bf0ca1eef817b2133ce32351385cadf31b91e1e"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "ui"
           ]
         }
       ]

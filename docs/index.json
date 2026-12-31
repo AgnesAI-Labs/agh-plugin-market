@@ -1753,6 +1753,21 @@
           }
         ],
         "factoryDigest": "745947732e82d94ef86cebe7d15a1f9083e9da2766aff9c2a1e1e49c4e8f939c"
+      },
+      {
+        "id": "@linxin666/agh-agents",
+        "icon": "sparkles",
+        "zh": [
+          "看看有哪些编队方案可以组织一次小队协作",
+          "输入：{}",
+          "返回四行编队预设（relay、pincer、race、cover），每行给出节奏和门禁规则"
+        ],
+        "en": [
+          "Show me the formation presets for coordinating a squad",
+          "Input: {}",
+          "Returns four preset rows (relay, pincer, race, cover) with cadence and gate rule"
+        ],
+        "factoryDigest": "e3b6674e769fdc972340d1abd9229224cff927e62eac7a408936bb77d0e1cfa6"
       }
     ],
     "sortKeys": {}
@@ -6412,6 +6427,47 @@
             "type": "git",
             "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "568ff27095acfc80b569ac035e908f062444b055"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@linxin666/agh-agents",
+      "title": {
+        "en": "@linxin666/agh-agents",
+        "zh-cn": "@linxin666/agh-agents"
+      },
+      "description": {
+        "en": "Squad definitions and formation planning for agent teams: reusable members with a brief, a per-squad lead, and four coordination presets, all editable from tools.",
+        "zh-cn": "Squad definitions and formation planning for agent teams: reusable members with a brief, a per-squad lead, and four coordination presets, all editable from tools."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.45",
+          "publishTimestamp": 1798636602,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "c9b596db048883dd3568bb532bd15da50f5a227f"
           },
           "engines": {
             "agh": ">=0.1.0 <0.2.0"

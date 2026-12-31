@@ -204,5 +204,6 @@ Do not add or change `engines.agh` in a type-maintenance PR. Missing or invalid 
 | [agh&#45;claude&#45;preset](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-claude-preset` | `1.0.4` |
 | [agh&#45;oil&#45;creator](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-oil-creator` | `0.2.1` |
 | [&#64;runzhliu&#47;agh&#45;alertmanager](https://github.com/AgnesAI-Labs/agh-plugins) | `@runzhliu/agh-alertmanager` | `0.1.0` |
+| [ds&#45;harness&#45;remote&#45;p2p](https://github.com/AgnesAI-Labs/agh-plugins) | `ds-harness-remote-p2p` | `0.6.13` |
 
 <!-- market-catalog:end -->

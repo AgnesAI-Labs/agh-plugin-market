@@ -194,3 +194,5 @@ https://github.com/AgnesAI-Labs/agh-plugins agh-oil-creator
 # pin: https://github.com/AgnesAI-Labs/agh-plugins agh-oil-creator 0.2.1 8fb7f0b3aa213b984908da75a045a5b475e74059
 https://github.com/AgnesAI-Labs/agh-plugins @runzhliu/agh-alertmanager
 # pin: https://github.com/AgnesAI-Labs/agh-plugins @runzhliu/agh-alertmanager 0.1.0 568ff27095acfc80b569ac035e908f062444b055
+https://github.com/AgnesAI-Labs/agh-plugins ds-harness-remote-p2p
+# pin: https://github.com/AgnesAI-Labs/agh-plugins ds-harness-remote-p2p 0.6.13 142af67131d34b3ed035123c740f9c727fa53299

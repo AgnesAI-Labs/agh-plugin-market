@@ -1513,6 +1513,21 @@
           "Assessment records",
           "Review report"
         ]
+      },
+      {
+        "id": "@linxin666/agh-agents-antigravity",
+        "icon": "code",
+        "zh": [
+          "用 Antigravity 跑一次一次性任务，先看清启动参数再执行",
+          "antigravity_plan prompt=Summarise the repository README in five bullet points.",
+          "返回按顺序排列的参数表：agy、--prompt=<prompt>、--output-format json、--dangerously-skip-permissions，可交给 antigravity_run 执行"
+        ],
+        "en": [
+          "Run one Antigravity task in the one-shot form, checking the launch before paying for a process",
+          "antigravity_plan prompt=Summarise the repository README in five bullet points.",
+          "Returns the ordered argv table — agy, --prompt=<prompt>, --output-format json, --dangerously-skip-permissions — which antigravity_run then executes"
+        ],
+        "factoryDigest": "634ff67f354875408b42702de7863a6b4811463771c01f30e98dd49495486608"
       }
     ],
     "sortKeys": {}
@@ -5582,6 +5597,52 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@linxin666/agh-agents-antigravity",
+      "title": {
+        "en": "@linxin666/agh-agents-antigravity",
+        "zh-cn": "@linxin666/agh-agents-antigravity"
+      },
+      "description": {
+        "en": "Antigravity CLI adapter for Agnes Harness: renders the exact agy launch for one-shot and acp profiles, runs the one-shot form without a shell, and reads the JSON result envelope.",
+        "zh-cn": "Antigravity CLI adapter for Agnes Harness: renders the exact agy launch for one-shot and acp profiles, runs the one-shot form without a shell, and reads the JSON result envelope."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "antigravity",
+          "agy",
+          "acp",
+          "harness-adapter",
+          "headless-cli"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.45",
+          "publishTimestamp": 1798637985,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "dc9c06f5c7438203e89adfd95b69e8e3bfc08148"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

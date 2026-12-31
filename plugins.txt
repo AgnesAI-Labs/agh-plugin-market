@@ -65,6 +65,7 @@ https://github.com/AgnesAI-Labs/agh-plugins @aerovato/operator-claude-code
 https://github.com/AgnesAI-Labs/agh-plugins @lencx/minke-harness-overlay
 # pin: https://github.com/AgnesAI-Labs/agh-plugins @lencx/minke-harness-overlay 0.11.0 8127033025baa115ddd990e6541b176316de0f27
 https://github.com/AgnesAI-Labs/agh-plugins aegis
+# pin: https://github.com/AgnesAI-Labs/agh-plugins aegis 2.18.0 0c1996a243c9de70fd66ab7f99fd732016ebda81
 # pin: https://github.com/AgnesAI-Labs/agh-plugins aegis 2.17.0 6999027d659cdc62697fe82bcc851184b698654c
 https://github.com/Onetaway/agh-weknora
 # pin: https://github.com/Onetaway/agh-weknora 0.1.1 2c25d0a783f8ddb32b28abe2edd0bc571ec56990
@@ -151,6 +152,7 @@ https://github.com/AgnesAI-Labs/agh-plugins agh-remote-engine
 https://github.com/AgnesAI-Labs/agh-plugins agh-free-search-research-deepresearch
 # pin: https://github.com/AgnesAI-Labs/agh-plugins agh-free-search-research-deepresearch 0.1.0 739580fb46426f69d107894314e0aa3e20897299
 https://github.com/AgnesAI-Labs/agh-plugins 100x-engineer-skill
+# pin: https://github.com/AgnesAI-Labs/agh-plugins 100x-engineer-skill 0.2.1 a00c2c2bb924b8623ddfa2dace0fee9295d03d8f
 # pin: https://github.com/AgnesAI-Labs/agh-plugins 100x-engineer-skill 0.2.0 964bfe6f2a0e3c3cf1283320dfb303031a11a0d5
 https://github.com/AgnesAI-Labs/agh-plugins helloagents
 # pin: https://github.com/AgnesAI-Labs/agh-plugins helloagents 3.1.9 c261f8f327208030c3b9c02d626646f3e0995929
@@ -168,3 +170,13 @@ https://github.com/AgnesAI-Labs/agh-plugins @yunmiao/studymate
 # pin: https://github.com/AgnesAI-Labs/agh-plugins @yunmiao/studymate 2.2.0 d5e9107a098e154328042ec76d5d0310fa589046
 https://github.com/AgnesAI-Labs/agh-plugins dingtalk-message
 # pin: https://github.com/AgnesAI-Labs/agh-plugins dingtalk-message 0.3.0 78939eb038908118d57b7203db13ad9b379d4bd6
+https://github.com/AgnesAI-Labs/agh-plugins @xmanrui/agh-im
+# pin: https://github.com/AgnesAI-Labs/agh-plugins @xmanrui/agh-im 5.16.1 365a09034b892a8630ca950a81621f1ddd9d49b2
+https://github.com/AgnesAI-Labs/agh-plugins agh-better-sidebar
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-better-sidebar 0.37.0 511a04d1695106e99aa871e5990e30a606295417
+https://github.com/AgnesAI-Labs/agh-plugins @xiaoso/agh-workflow-lite
+# pin: https://github.com/AgnesAI-Labs/agh-plugins @xiaoso/agh-workflow-lite 0.16.2 9372b7040594a2fdfc4ead38c102acfbc1ec6bbe
+https://github.com/AgnesAI-Labs/agh-plugins agh-vision-router
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-vision-router 3.8.0 0f9dc83b50d81c8f387fd1e60a2800e2df822b02
+https://github.com/AgnesAI-Labs/agh-plugins agh-industry-research
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-industry-research 0.3.44 5f71bfa944acda6b7db2f5dc6b3726e974237ed3

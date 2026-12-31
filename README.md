@@ -142,7 +142,7 @@ Do not add or change `engines.agh` in a type-maintenance PR. Missing or invalid 
 | [&#64;wxg&#45;prc&#45;cpg&#47;browser&#45;skill&#45;agh&#45;plugin](https://github.com/AgnesAI-Labs/agh-plugins) | `@wxg-prc-cpg/browser-skill-agh-plugin` | `0.7.0` |
 | [&#64;aerovato&#47;operator&#45;claude&#45;code](https://github.com/AgnesAI-Labs/agh-plugins) | `@aerovato/operator-claude-code` | `0.4.0` |
 | [&#64;lencx&#47;minke&#45;harness&#45;overlay](https://github.com/AgnesAI-Labs/agh-plugins) | `@lencx/minke-harness-overlay` | `0.11.0` |
-| [aegis](https://github.com/AgnesAI-Labs/agh-plugins) | `aegis` | `2.17.0` |
+| [aegis](https://github.com/AgnesAI-Labs/agh-plugins) | `aegis` | `2.18.0` |
 | [WeKnora Knowledge Base](https://github.com/Onetaway/agh-weknora) | `@wxg-prc-cpg/agh-weknora` | `0.1.1` |
 | [Next AI Draw&#46;io](https://github.com/Onetaway/agh-mcp-server) | `@next-ai-drawio/agh-mcp-server` | `0.4.16` |
 | [AgentMemory](https://github.com/Onetaway/agh) | `@agentmemory/agh` | `0.9.38` |
@@ -183,7 +183,7 @@ Do not add or change `engines.agh` in a type-maintenance PR. Missing or invalid 
 | [agh&#45;campaign&#45;memory](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-campaign-memory` | `1.2.0` |
 | [agh&#45;remote&#45;engine](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-remote-engine` | `0.1.0` |
 | [agh&#45;free&#45;search&#45;research&#45;deepresearch](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-free-search-research-deepresearch` | `0.1.0` |
-| [100x&#45;engineer&#45;skill](https://github.com/AgnesAI-Labs/agh-plugins) | `100x-engineer-skill` | `0.2.0` |
+| [100x&#45;engineer&#45;skill](https://github.com/AgnesAI-Labs/agh-plugins) | `100x-engineer-skill` | `0.2.1` |
 | [helloagents](https://github.com/AgnesAI-Labs/agh-plugins) | `helloagents` | `3.1.9` |
 | [&#64;mebular&#47;agh&#45;plugin](https://github.com/AgnesAI-Labs/agh-plugins) | `@mebular/agh-plugin` | `0.3.9` |
 | [managed&#45;agents](https://github.com/AgnesAI-Labs/agh-plugins) | `managed-agents` | `0.3.8` |
@@ -192,5 +192,10 @@ Do not add or change `engines.agh` in a type-maintenance PR. Missing or invalid 
 | [deeptide](https://github.com/AgnesAI-Labs/agh-plugins) | `deeptide` | `0.11.8` |
 | [&#64;yunmiao&#47;studymate](https://github.com/AgnesAI-Labs/agh-plugins) | `@yunmiao/studymate` | `2.2.0` |
 | [dingtalk&#45;message](https://github.com/AgnesAI-Labs/agh-plugins) | `dingtalk-message` | `0.3.0` |
+| [&#64;xmanrui&#47;agh&#45;im](https://github.com/AgnesAI-Labs/agh-plugins) | `@xmanrui/agh-im` | `5.16.1` |
+| [agh&#45;better&#45;sidebar](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-better-sidebar` | `0.37.0` |
+| [&#64;xiaoso&#47;agh&#45;workflow&#45;lite](https://github.com/AgnesAI-Labs/agh-plugins) | `@xiaoso/agh-workflow-lite` | `0.16.2` |
+| [agh&#45;vision&#45;router](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-vision-router` | `3.8.0` |
+| [agh&#45;industry&#45;research](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-industry-research` | `0.3.44` |
 
 <!-- market-catalog:end -->

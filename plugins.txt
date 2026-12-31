@@ -208,3 +208,17 @@ https://github.com/AgnesAI-Labs/agh-plugins pi-working-activity
 # pin: https://github.com/AgnesAI-Labs/agh-plugins pi-working-activity 1.10.0 74f77ccb628ec9bc3e443c595df365d67660d1a0
 https://github.com/AgnesAI-Labs/agh-plugins agh-world-core
 # pin: https://github.com/AgnesAI-Labs/agh-plugins agh-world-core 0.9.1 b171d5e7c7772935a81bb75e69f7738d77b37f59
+https://github.com/AgnesAI-Labs/agh-plugins agh-x-context-menu
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-x-context-menu 0.1.2 dea159a9ad285dd678b71109370ff1b329f83e5f
+https://github.com/AgnesAI-Labs/agh-plugins agh-see-now
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-see-now 0.4.2 a1a3540f5aa03fe2c0d1860ae70a6fbadebd8349
+https://github.com/AgnesAI-Labs/agh-plugins @ljwei-stak/agh-model-router
+# pin: https://github.com/AgnesAI-Labs/agh-plugins @ljwei-stak/agh-model-router 0.87.2 40b7c46328937ef7d41f3855d135d82c3cd0e6dc
+https://github.com/AgnesAI-Labs/agh-plugins @mars-sea/agh-commandcode-provider
+# pin: https://github.com/AgnesAI-Labs/agh-plugins @mars-sea/agh-commandcode-provider 0.21.7 d90e6bfe0e9cdb0c1486b292265518be4854c15a
+https://github.com/AgnesAI-Labs/agh-plugins @momasiku/agh-pilot
+# pin: https://github.com/AgnesAI-Labs/agh-plugins @momasiku/agh-pilot 0.7.9 2b7f919345b131766d8db132673bef9670be6d38
+https://github.com/AgnesAI-Labs/agh-plugins @liustack/modsearch
+# pin: https://github.com/AgnesAI-Labs/agh-plugins @liustack/modsearch 5.10.18 2db1ec243ebe952b17b84173a25a3048765c2dd7
+https://github.com/AgnesAI-Labs/agh-plugins agh-bili-humanism
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-bili-humanism 1.11.6 69f406354c8805b1a3b9a8a7a4833e4d2d1fa6e9

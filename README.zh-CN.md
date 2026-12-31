@@ -211,5 +211,12 @@
 | [agh&#45;at&#45;file](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-at-file` | `0.7.0` |
 | [pi&#45;working&#45;activity](https://github.com/AgnesAI-Labs/agh-plugins) | `pi-working-activity` | `1.10.0` |
 | [agh&#45;world&#45;core](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-world-core` | `0.9.1` |
+| [agh&#45;x&#45;context&#45;menu](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-x-context-menu` | `0.1.2` |
+| [agh&#45;see&#45;now](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-see-now` | `0.4.2` |
+| [&#64;ljwei&#45;stak&#47;agh&#45;model&#45;router](https://github.com/AgnesAI-Labs/agh-plugins) | `@ljwei-stak/agh-model-router` | `0.87.2` |
+| [&#64;mars&#45;sea&#47;agh&#45;commandcode&#45;provider](https://github.com/AgnesAI-Labs/agh-plugins) | `@mars-sea/agh-commandcode-provider` | `0.21.7` |
+| [&#64;momasiku&#47;agh&#45;pilot](https://github.com/AgnesAI-Labs/agh-plugins) | `@momasiku/agh-pilot` | `0.7.9` |
+| [&#64;liustack&#47;modsearch](https://github.com/AgnesAI-Labs/agh-plugins) | `@liustack/modsearch` | `5.10.18` |
+| [agh&#45;bili&#45;humanism](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-bili-humanism` | `1.11.6` |
 
 <!-- market-catalog:end -->

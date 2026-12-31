@@ -125,16 +125,16 @@
         "id": "100x-engineer-skill",
         "icon": "code",
         "zh": [
-          "为缓存改造先写实施计划，再列出上线前需要的验证证据",
-          "缓存改造",
-          "计划与验收项"
+          "用 100x 修掉购物车优惠券加钱的问题",
+          "示例输入：SAVE10 让 49.00 的购物车变成 53.90",
+          "预期结果：先复现失败，再修好原因，同一组检查通过后给出回执，同一购物车变成 44.10"
         ],
         "en": [
-          "Plan a cache change before coding and specify the evidence needed before release",
-          "Cache change",
-          "Plan and checks"
+          "Use 100x to fix the coupon that adds money on the cart page",
+          "Sample input: SAVE10 turns a 49.00 cart into 53.90",
+          "Expected: reproduce the failure, fix the cause, rerun the same check and show a receipt where the cart costs 44.10"
         ],
-        "factoryDigest": "83e667e70334e2489071b9f28916c189c8e037a7dba0dbfacbc0614f8003e7a5"
+        "factoryDigest": "949f2b51ad023a1d15812ef36daea5fdc49c6c3d72a187003a47ace6b1534627"
       },
       {
         "id": "agh-research-report",
@@ -5214,6 +5214,21 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.2.1",
+          "publishTimestamp": 1798622670,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "a00c2c2bb924b8623ddfa2dace0fee9295d03d8f"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        },
         {
           "version": "0.2.0",
           "publishTimestamp": 1798204594,

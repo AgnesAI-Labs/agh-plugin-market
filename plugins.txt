@@ -234,3 +234,5 @@ https://github.com/AgnesAI-Labs/agh-plugins @agh-android/agh-android-bridge
 # pin: https://github.com/AgnesAI-Labs/agh-plugins @agh-android/agh-android-bridge 0.3.0 440253e7ed34709677350fa1976d3f346b0554fd
 https://github.com/AgnesAI-Labs/agh-plugins agh-coding-tools-mcp
 # pin: https://github.com/AgnesAI-Labs/agh-plugins agh-coding-tools-mcp 0.1.0 4360b57a54566a6d3de754202e617df3a7f79021
+https://github.com/AgnesAI-Labs/agh-plugins agh-connect-workbuddy
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-connect-workbuddy 5.43.13 f4b0f4f0ff9223a7906424ad2e06fd1e4eb405fd

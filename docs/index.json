@@ -2113,6 +2113,21 @@
           "Tool list"
         ],
         "factoryDigest": "4746a525e9eea35cc3c9ff6fcda89fcb424e3ad9c3d8d13d16136eedf4f2450e"
+      },
+      {
+        "id": "agh-connect-workbuddy",
+        "icon": "sparkles",
+        "zh": [
+          "用「agh-connect-workbuddy」演示workbuddy_status，说明输入和结果",
+          "workbuddy_status",
+          "读取本机 WorkBuddy 桌面端登录态，注册 workbuddy / workbuddy-global 两条模型供应商路由，并提供七个工具：本机体检、模型目录与积分倍率、只读积"
+        ],
+        "en": [
+          "Show how to use agh-connect-workbuddy for workbuddy_status with sample input and output",
+          "workbuddy_status",
+          "读取本机 WorkBuddy 桌面端登录态，注册 workbuddy / workbuddy-global 两条模型供应商路由，并提供七个工具：本机体检、模型目录与积分倍率、只读积"
+        ],
+        "factoryDigest": "4f5191df94c1ec29e359b4748eadb08c66a1130f4e9029930b97012de00f1000"
       }
     ],
     "sortKeys": {}
@@ -7672,6 +7687,53 @@
           },
           "provides": [
             "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-connect-workbuddy",
+      "title": {
+        "en": "agh-connect-workbuddy",
+        "zh-cn": "agh-connect-workbuddy"
+      },
+      "description": {
+        "en": "读取本机 WorkBuddy 桌面端登录态，注册 workbuddy / workbuddy-global 两条模型供应商路由，并提供七个工具：本机体检、模型目录与积分倍率、只读积分余额、国内版每日签到状态（claim=true 才签到）、生图/改图、生视频、本机 CodeBuddy CLI 桥接（默认关闭）。凭据只在本机读取、不写入文件；上游 401/403/429/6004、凭据缺失、字段加密、网络不可达都以可读文本报告。设置面板、输入框积分胶囊、web_search 接管、多账号自动换号未移植。",
+        "zh-cn": "读取本机 WorkBuddy 桌面端登录态，注册 workbuddy / workbuddy-global 两条模型供应商路由，并提供七个工具：本机体检、模型目录与积分倍率、只读积分余额、国内版每日签到状态（claim=true 才签到）、生图/改图、生视频、本机 CodeBuddy CLI 桥接（默认关闭）。凭据只在本机读取、不写入文件；上游 401/403/429/6004、凭据缺失、字段加密、网络不可达都以可读文本报告。设置面板、输入框积分胶囊、web_search 接管、多账号自动换号未移植。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "workbuddy",
+          "codebuddy",
+          "credits",
+          "model-catalog"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "5.43.13",
+          "publishTimestamp": 1798754485,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "f4b0f4f0ff9223a7906424ad2e06fd1e4eb405fd"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "model-adapter",
+            "tool",
+            "skills"
           ]
         }
       ]

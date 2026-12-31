@@ -1900,6 +1900,129 @@
           }
         ],
         "factoryDigest": "63936056e252ccc98ce36d147cb87992a6edb169caf6c7259420a9a81ef778ed"
+      },
+      {
+        "id": "agh-x-context-menu",
+        "icon": "code",
+        "zh": [
+          "列出工作台右键菜单中需要宿主进程执行的动作",
+          "右键菜单",
+          "宿主动作"
+        ],
+        "en": [
+          "Identify context menu actions that need the workbench host process",
+          "Context menu",
+          "Host actions"
+        ],
+        "gallery": [
+          {
+            "thumb": "c2d065a33ab0120b8ecd4cdda593c544e8fe4073db531027ca560811cd685d23",
+            "src": "4985348530684f215ff94cc32950ad94a07a9b56429b862454f2a45f3d22d806"
+          }
+        ],
+        "factoryDigest": "c545064185a9916c9e9cfd677c05faf0e8b8ef80a09c6067a2d41d91d984c8d7"
+      },
+      {
+        "id": "agh-see-now",
+        "icon": "sparkles",
+        "zh": [
+          "把演示屏幕里发生变化的画面拼成一张过程图",
+          "测试屏幕",
+          "关键帧拼图"
+        ],
+        "en": [
+          "Combine changed frames from a demo screen into a single contact sheet",
+          "Demo screen",
+          "Key frames"
+        ],
+        "gallery": [
+          {
+            "thumb": "80fd194fd48fa50c3128c3714312d1c402602177a00497d8fb5965f320be2c5d",
+            "src": "6045bb8021dce5473966234d42a7a2cb4d23d3d2048f43b5bc998ce5cd7ac5f9"
+          }
+        ],
+        "factoryDigest": "4507ec8c38d4a0a87d783ae8c59f29552e37911a7f8016c521310cc004c70140"
+      },
+      {
+        "id": "@ljwei-stak/agh-model-router",
+        "icon": "code",
+        "zh": [
+          "为有先后依赖的三个任务从候选模型中分配执行路线",
+          "任务依赖图",
+          "路由分配"
+        ],
+        "en": [
+          "Assign candidate model routes to three dependent tasks in this graph",
+          "Task graph",
+          "Route assignments"
+        ],
+        "gallery": [
+          {
+            "thumb": "fc68448fca7723b0c1ff5a32645192fc0e65c1d4e88743fdd322edaf0dd56f54",
+            "src": "ec0cc6197c3ad64c18f5c8cb8628ef17de53d1ac39c09cc663a4b53628436fc7"
+          }
+        ],
+        "factoryDigest": "51f233613b7823ff68c5b402ecfce9d3ad1c0c34d4cc59dcabbdefe88f1841f7"
+      },
+      {
+        "id": "@mars-sea/agh-commandcode-provider",
+        "icon": "code",
+        "zh": [
+          "查看 Command Code 的模型接入要求",
+          "模型提供商",
+          "接入说明"
+        ],
+        "en": [
+          "Check what is required to connect the Command Code model provider",
+          "Model provider",
+          "Setup details"
+        ],
+        "factoryDigest": "8eadfb48e04d07e9248d11c0e6a1f42be2635ffaab0704922995151ca30aa332"
+      },
+      {
+        "id": "@momasiku/agh-pilot",
+        "icon": "code",
+        "zh": [
+          "截取 Windows 测试桌面，找出窗口中保存按钮的位置",
+          "测试窗口",
+          "按钮坐标"
+        ],
+        "en": [
+          "Capture the Windows test desktop and locate the Save button in the window",
+          "Test window",
+          "Button position"
+        ],
+        "factoryDigest": "e50a0728907aee26fed11ef31fbbb10d279bfe903fac4469be920ac9365b2507"
+      },
+      {
+        "id": "@liustack/modsearch",
+        "icon": "globe",
+        "zh": [
+          "搜索新版本发布公告，打开原文核对兼容性变化",
+          "版本号",
+          "公告与变化"
+        ],
+        "en": [
+          "Search for the release announcement and read the original for compatibility changes",
+          "Release version",
+          "Source and changes"
+        ],
+        "factoryDigest": "8d3b069d0f398b64bcfd4a30b1ed0c11e6cf61e160c4709461ae4dd1500df6a2"
+      },
+      {
+        "id": "agh-bili-humanism",
+        "icon": "file-text",
+        "zh": [
+          "把这段观察整理成证据信笺，区分原话和个人理解",
+          "观察摘录",
+          "证据信笺"
+        ],
+        "en": [
+          "Turn these observations into an evidence note separating quotes from interpretation",
+          "Observations",
+          "Evidence note"
+        ],
+        "factoryDigest": "e340d46b5e0a53f0ec494224d2137a34caa3294bf9494b5079c84fa0d1ce7225"
       }
     ],
     "sortKeys": {}
@@ -6880,6 +7003,318 @@
           "provides": [
             "tool",
             "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-x-context-menu",
+      "title": {
+        "en": "agh-x-context-menu",
+        "zh-cn": "agh-x-context-menu"
+      },
+      "description": {
+        "en": "Context-menu actions that only the host process can perform: reveal an absolute file or directory in the system file manager, and open an http/https link in the default browser. Mirrors the host half of the upstream context-menu plugin (path/URL validation, platform opener selection, loopback-only origin) as AGH tools, plus a bundled usage skill.",
+        "zh-cn": "Context-menu actions that only the host process can perform: reveal an absolute file or directory in the system file manager, and open an http/https link in the default browser. Mirrors the host half of the upstream context-menu plugin (path/URL validation, platform opener selection, loopback-only origin) as AGH tools, plus a bundled usage skill."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "context-menu",
+          "right-click",
+          "file-manager",
+          "reveal",
+          "open-url"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.2",
+          "publishTimestamp": 1797641524,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "dea159a9ad285dd678b71109370ff1b329f83e5f"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-see-now",
+      "title": {
+        "en": "agh-see-now",
+        "zh-cn": "agh-see-now"
+      },
+      "description": {
+        "en": "让 AI 实时看见屏幕或摄像头：按画面变化挑帧，只把变了的那些帧拼成一张图。",
+        "zh-cn": "让 AI 实时看见屏幕或摄像头：按画面变化挑帧，只把变了的那些帧拼成一张图。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "screen-capture",
+          "vision",
+          "ffmpeg",
+          "realtime",
+          "token-efficient",
+          "multimodal"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.2",
+          "publishTimestamp": 1797634235,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "a1a3540f5aa03fe2c0d1860ae70a6fbadebd8349"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@ljwei-stak/agh-model-router",
+      "title": {
+        "en": "@ljwei-stak/agh-model-router",
+        "zh-cn": "@ljwei-stak/agh-model-router"
+      },
+      "description": {
+        "en": "模型路由工作台的确定性规划内核：任务 DAG 上的候选路由指派求解与版本号排序，以纯本地工具面提供。",
+        "zh-cn": "模型路由工作台的确定性规划内核：任务 DAG 上的候选路由指派求解与版本号排序，以纯本地工具面提供。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.87.2",
+          "publishTimestamp": 1797608383,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "40b7c46328937ef7d41f3855d135d82c3cd0e6dc"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@mars-sea/agh-commandcode-provider",
+      "title": {
+        "en": "@mars-sea/agh-commandcode-provider",
+        "zh-cn": "@mars-sea/agh-commandcode-provider"
+      },
+      "description": {
+        "en": "Command Code LLM provider for Agnes: registers the 'commandcode' model provider route (OpenAI-compatible Provider API), a model catalog, an account-probe tool and a setup skill. Ported from the unofficial pi-commandcode-provider lineage (MIT).",
+        "zh-cn": "Command Code LLM provider for Agnes: registers the 'commandcode' model provider route (OpenAI-compatible Provider API), a model catalog, an account-probe tool and a setup skill. Ported from the unofficial pi-commandcode-provider lineage (MIT)."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "commandcode",
+          "command-code",
+          "llm",
+          "provider",
+          "model-adapter"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.21.7",
+          "publishTimestamp": 1798452340,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "d90e6bfe0e9cdb0c1486b292265518be4854c15a"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "model-adapter",
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@momasiku/agh-pilot",
+      "title": {
+        "en": "@momasiku/agh-pilot",
+        "zh-cn": "@momasiku/agh-pilot"
+      },
+      "description": {
+        "en": "Windows 桌面自动化：把真实屏幕抓成 PNG 供模型查看，并用真实鼠标与键盘操作它。",
+        "zh-cn": "Windows 桌面自动化：把真实屏幕抓成 PNG 供模型查看，并用真实鼠标与键盘操作它。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "desktop-automation",
+          "computer-use",
+          "screenshot",
+          "windows"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.7.9",
+          "publishTimestamp": 1798364707,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "2b7f919345b131766d8db132673bef9670be6d38"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@liustack/modsearch",
+      "title": {
+        "en": "@liustack/modsearch",
+        "zh-cn": "@liustack/modsearch"
+      },
+      "description": {
+        "en": "Web search, X (Twitter) search and page reading for models without native web access, exposed as AGH read-only tools backed by the bundled modsearch CLI.",
+        "zh-cn": "Web search, X (Twitter) search and page reading for models without native web access, exposed as AGH read-only tools backed by the bundled modsearch CLI."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "search",
+          "web-fetch",
+          "web-search",
+          "x-search",
+          "modsearch"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "5.10.18",
+          "publishTimestamp": 1798142432,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "2db1ec243ebe952b17b84173a25a3048765c2dd7"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-bili-humanism",
+      "title": {
+        "en": "agh-bili-humanism",
+        "zh-cn": "agh-bili-humanism"
+      },
+      "description": {
+        "en": "用多彩的人类世界训练 AGH 人格：证据信笺、专用人格札记与人类授权的账号写入",
+        "zh-cn": "用多彩的人类世界训练 AGH 人格：证据信笺、专用人格札记与人类授权的账号写入"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.11.6",
+          "publishTimestamp": 1798114069,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "69f406354c8805b1a3b9a8a7a4833e4d2d1fa6e9"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool"
           ]
         }
       ]

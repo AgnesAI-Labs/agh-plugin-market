@@ -2113,6 +2113,21 @@
           "Tool list"
         ],
         "factoryDigest": "4746a525e9eea35cc3c9ff6fcda89fcb424e3ad9c3d8d13d16136eedf4f2450e"
+      },
+      {
+        "id": "@linxin666/agh-agents-claude-code",
+        "icon": "code",
+        "zh": [
+          "用「@linxin666/agh-agents-claude-code」演示claude_code_launch_plan，说明输入和结果",
+          "claude_code_launch_plan",
+          "Claude Code CLI delegation for AGH: build headless argv for one-shot or stream-json runs, "
+        ],
+        "en": [
+          "Show how to use @linxin666/agh-agents-claude-code for claude_code_launch_plan with sample input and output",
+          "claude_code_launch_plan",
+          "Claude Code CLI delegation for AGH: build headless argv for one-shot or stream-json runs, "
+        ],
+        "factoryDigest": "5dc52082daf9f27b8ae4b9da68a5316b88c3ed30a7452a955bca9c6f1ac67b52"
       }
     ],
     "sortKeys": {}
@@ -7666,6 +7681,49 @@
             "type": "git",
             "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "4360b57a54566a6d3de754202e617df3a7f79021"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@linxin666/agh-agents-claude-code",
+      "title": {
+        "en": "@linxin666/agh-agents-claude-code",
+        "zh-cn": "@linxin666/agh-agents-claude-code"
+      },
+      "description": {
+        "en": "Claude Code CLI delegation for AGH: build headless argv for one-shot or stream-json runs, run print-mode tasks, and read JSON result envelopes.",
+        "zh-cn": "Claude Code CLI delegation for AGH: build headless argv for one-shot or stream-json runs, run print-mode tasks, and read JSON result envelopes."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "claude-code",
+          "agent-cli",
+          "delegation"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.44",
+          "publishTimestamp": 1798635013,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "a6c3daf97e3a1c39aa17ed8836207b9aa6e0fa12"
           },
           "engines": {
             "agh": ">=0.1.0 <0.2.0"

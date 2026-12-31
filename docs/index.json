@@ -2113,6 +2113,21 @@
           "Tool list"
         ],
         "factoryDigest": "4746a525e9eea35cc3c9ff6fcda89fcb424e3ad9c3d8d13d16136eedf4f2450e"
+      },
+      {
+        "id": "@linxin666/agh-liangshen",
+        "icon": "sparkles",
+        "zh": [
+          "开一个长任务前，把不能丢的硬约束钉进工作上下文",
+          "调用 liangshen_fact_register，参数 { \"fact\": \"只改 src/，不动 dist/ 与生成物\", \"tag\": \"constraints\" }",
+          "返回已钉住的确认与当前登记列表，这条约束从下一步起随最新消息一起出现"
+        ],
+        "en": [
+          "Pin the hard constraints a long task must not lose before starting it",
+          "Call liangshen_fact_register with { \"fact\": \"Edit only src/; never touch dist/ or generated files\", \"tag\": \"constraints\" }",
+          "The tool confirms the pin and returns the current register; the constraint rides beside the newest message from the next step on"
+        ],
+        "factoryDigest": "d30621a75b4a8d9a08bc3d123f994f87c4a94f58fc5c4c9282f12cf1c79d0fbb"
       }
     ],
     "sortKeys": {}
@@ -7672,6 +7687,51 @@
           },
           "provides": [
             "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@linxin666/agh-liangshen",
+      "title": {
+        "en": "@linxin666/agh-liangshen",
+        "zh-cn": "@linxin666/agh-liangshen"
+      },
+      "description": {
+        "en": "LiangShen (梁神) working discipline for AGH: a compact long-task skill plus a session key-fact register whose entries ride the working-context line next to the newest message.",
+        "zh-cn": "LiangShen (梁神) working discipline for AGH: a compact long-task skill plus a session key-fact register whose entries ride the working-context line next to the newest message."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "working-context",
+          "fact-register",
+          "long-task"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.43",
+          "publishTimestamp": 1798622015,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "a46276b6ec5acf48c0eac50c675daccd9ce9f7cd"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
           ]
         }
       ]

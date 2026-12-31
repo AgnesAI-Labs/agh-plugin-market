@@ -1513,6 +1513,99 @@
           "Assessment records",
           "Review report"
         ]
+      },
+      {
+        "id": "@xmanrui/agh-im",
+        "icon": "code",
+        "zh": [
+          "用「@xmanrui/agh-im」演示im_channel_status，说明输入和结果",
+          "im_channel_status",
+          "把即时通讯渠道的对外投递接到 AGH：按渠道拆分长消息，发送文本或 Markdown 到 Telegram、Slack、Discord、Matrix、飞书/企微自建应用、QQ 官方"
+        ],
+        "en": [
+          "Show how to use @xmanrui/agh-im for im_channel_status with sample input and output",
+          "im_channel_status",
+          "把即时通讯渠道的对外投递接到 AGH：按渠道拆分长消息，发送文本或 Markdown 到 Telegram、Slack、Discord、Matrix、飞书/企微自建应用、QQ 官方"
+        ],
+        "factoryDigest": "b87ba4d337c75e4bb19d7fab3ab6e6ac07aa85a9d9b022fe935d0693c2a4ab95"
+      },
+      {
+        "id": "agh-better-sidebar",
+        "icon": "file-text",
+        "zh": [
+          "列出当前工作区的目录树，看看项目里有哪些文件",
+          "sidebar_files({ path: \".\", depth: 2, maxEntries: 20 })",
+          "返回工作区路径与两层缩进目录树，目录带斜杠、文件带大小，并自动隐藏 node_modules、.git 等目录"
+        ],
+        "en": [
+          "List the workspace tree to see what files the project contains",
+          "sidebar_files({ path: \".\", depth: 2, maxEntries: 20 })",
+          "Returns the workspace path and a two-level indented tree with directory slashes, file sizes, and node_modules/.git hidden"
+        ],
+        "factoryDigest": "babd599ff57095cc9bb34125b5e8d7554e758c4d49579dc898d69b78b1b7097e"
+      },
+      {
+        "id": "@xiaoso/agh-workflow-lite",
+        "icon": "code",
+        "zh": [
+          "把收集资料和撰写总结串成两步工作流，输出节点和连线",
+          "两步任务",
+          "工作流 JSON"
+        ],
+        "en": [
+          "Connect research and summarization in a two-step workflow with nodes and edges",
+          "Two tasks",
+          "Workflow JSON"
+        ],
+        "gallery": [
+          {
+            "thumb": "c86d86fdf6faa2a0ca8b2ec2755b6aa8bbb84713ecd80daf5b0222c70ceafb9f",
+            "src": "a48af8b774e9dcc59ad7b30d3e391ca8b1a9668de072e8e4feea7e9a9f122556"
+          }
+        ],
+        "factoryDigest": "bdc93d09e4dfa3923a18c500447d59b2514ed9e9ed5a84a64158ed121e27b5b8"
+      },
+      {
+        "id": "agh-vision-router",
+        "icon": "sparkles",
+        "zh": [
+          "让纯文本助手读取测试截图，指出界面里的主要按钮",
+          "界面截图",
+          "按钮说明"
+        ],
+        "en": [
+          "Use the vision route to identify the main buttons in a screenshot for a text-only assistant",
+          "UI screenshot",
+          "Button descriptions"
+        ],
+        "gallery": [
+          {
+            "thumb": "76c435a7660d78b10a3a34516d6de240e3b78ed7b7545c1251ffd3f790eb624b",
+            "src": "5bedc6453bb8588049e62c018079c059763ec4b281f23f472a2143a6223f60f1"
+          }
+        ],
+        "factoryDigest": "7c8997cef3c7e5c4e1dbbb1fe95a5a54f6253cb488dcf27cdc4be19ea27d5c13"
+      },
+      {
+        "id": "agh-industry-research",
+        "icon": "file-text",
+        "zh": [
+          "用行业研究框架拆解储能市场，列出待核实的关键数据",
+          "储能行业",
+          "研究提纲"
+        ],
+        "en": [
+          "Apply the industry research framework to energy storage and list data to verify",
+          "Energy storage",
+          "Research outline"
+        ],
+        "gallery": [
+          {
+            "thumb": "32b83956a8afb3eda8188ac1d7e8fd875bc275586c196248e31e6af2898f5d8f",
+            "src": "a47101a575221e9c2efdaf9312b5a55f5eeebcb20d7e1a86c228a156666c7054"
+          }
+        ],
+        "factoryDigest": "0948112512065519a83702dbcfab4cfcb754114f3338c2a9e9c72a4ff7982d74"
       }
     ],
     "sortKeys": {}
@@ -3237,6 +3330,21 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "2.18.0",
+          "publishTimestamp": 1798168548,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "0c1996a243c9de70fd66ab7f99fd732016ebda81"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        },
         {
           "version": "2.17.0",
           "publishTimestamp": 1797585175,
@@ -5215,6 +5323,21 @@
       },
       "versions": [
         {
+          "version": "0.2.1",
+          "publishTimestamp": 1798622670,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "a00c2c2bb924b8623ddfa2dace0fee9295d03d8f"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "skills"
+          ]
+        },
+        {
           "version": "0.2.0",
           "publishTimestamp": 1798204594,
           "source": {
@@ -5582,6 +5705,248 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@xmanrui/agh-im",
+      "title": {
+        "en": "@xmanrui/agh-im",
+        "zh-cn": "@xmanrui/agh-im"
+      },
+      "description": {
+        "en": "把即时通讯渠道的对外投递接到 AGH：按渠道拆分长消息，发送文本或 Markdown 到 Telegram、Slack、Discord、Matrix、飞书/企微自建应用、QQ 官方机器人、邮箱 SMTP 与自定义机器人 Webhook，并提供群历史读取、附件转交、文件回传与渠道配置自检。",
+        "zh-cn": "把即时通讯渠道的对外投递接到 AGH：按渠道拆分长消息，发送文本或 Markdown 到 Telegram、Slack、Discord、Matrix、飞书/企微自建应用、QQ 官方机器人、邮箱 SMTP 与自定义机器人 Webhook，并提供群历史读取、附件转交、文件回传与渠道配置自检。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "im",
+          "instant-messaging",
+          "telegram",
+          "slack",
+          "discord",
+          "matrix",
+          "feishu",
+          "wecom",
+          "qq",
+          "email",
+          "webhook",
+          "chatbot"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "5.16.1",
+          "publishTimestamp": 1798672265,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "365a09034b892a8630ca950a81621f1ddd9d49b2"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-better-sidebar",
+      "title": {
+        "en": "agh-better-sidebar",
+        "zh-cn": "agh-better-sidebar"
+      },
+      "description": {
+        "en": "Workbench tools from the better-sidebar plugin: file tree, file preview, text search, git status and commit rows, and raster image dimensions for the AGH session workspace.",
+        "zh-cn": "Workbench tools from the better-sidebar plugin: file tree, file preview, text search, git status and commit rows, and raster image dimensions for the AGH session workspace."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "sidebar",
+          "workbench",
+          "files",
+          "git",
+          "image"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.37.0",
+          "publishTimestamp": 1798666553,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "511a04d1695106e99aa871e5990e30a606295417"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@xiaoso/agh-workflow-lite",
+      "title": {
+        "en": "@xiaoso/agh-workflow-lite",
+        "zh-cn": "@xiaoso/agh-workflow-lite"
+      },
+      "description": {
+        "en": "轻量 agent 工作流：一张图 = 一个 JSON（React Flow 原生 nodes/edges/viewport），节点提示词内联；图被编译成一份派发计划交给模型自己执行，插件不做调度。本包实现文件仓储、图编辑与计划编译，并附带 workflow-authoring 与 workflow-run-state 两个技能。",
+        "zh-cn": "轻量 agent 工作流：一张图 = 一个 JSON（React Flow 原生 nodes/edges/viewport），节点提示词内联；图被编译成一份派发计划交给模型自己执行，插件不做调度。本包实现文件仓储、图编辑与计划编译，并附带 workflow-authoring 与 workflow-run-state 两个技能。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "workflow",
+          "react-flow",
+          "soft-orchestration",
+          "dispatch-plan"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.16.2",
+          "publishTimestamp": 1798310077,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "9372b7040594a2fdfc4ead38c102acfbc1ec6bbe"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-vision-router",
+      "title": {
+        "en": "agh-vision-router",
+        "zh-cn": "agh-vision-router"
+      },
+      "description": {
+        "en": "Eyes for text-only agents: a provider-routed vision chain plus local pixel tools for describe, detect, ground, crop, diff, colours, OCR, tracing, long-screenshot transcription and exact pixel sampling.",
+        "zh-cn": "Eyes for text-only agents: a provider-routed vision chain plus local pixel tools for describe, detect, ground, crop, diff, colours, OCR, tracing, long-screenshot transcription and exact pixel sampling."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "vision",
+          "vision-tools",
+          "multimodal",
+          "ocr",
+          "grounding",
+          "pixel-diff",
+          "pixel-sampling",
+          "screenshot",
+          "plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "3.8.0",
+          "publishTimestamp": 1798185249,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "0f9dc83b50d81c8f387fd1e60a2800e2df822b02"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-industry-research",
+      "title": {
+        "en": "agh-industry-research",
+        "zh-cn": "agh-industry-research"
+      },
+      "description": {
+        "en": "Industry and company research pack for Agnes Harness: zh methodology skills, industry-chain maps, bounded timeline tracking, company cards, auditable reports, and a read-only workspace artifact registry.",
+        "zh-cn": "Industry and company research pack for Agnes Harness: zh methodology skills, industry-chain maps, bounded timeline tracking, company cards, auditable reports, and a read-only workspace artifact registry."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-harness",
+          "industry-research",
+          "company-research",
+          "research",
+          "report"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.3.44",
+          "publishTimestamp": 1798116702,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "5f71bfa944acda6b7db2f5dc6b3726e974237ed3"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

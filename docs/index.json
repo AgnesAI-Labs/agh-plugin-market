@@ -2113,6 +2113,21 @@
           "Tool list"
         ],
         "factoryDigest": "4746a525e9eea35cc3c9ff6fcda89fcb424e3ad9c3d8d13d16136eedf4f2450e"
+      },
+      {
+        "id": "@linxin666/agh-agents-antigravity",
+        "icon": "file-text",
+        "zh": [
+          "查看子智能体调用 Antigravity 时到底执行什么命令",
+          "antigravity_launch_plan：transport=acp、task=修复构建报错",
+          "返回 transport、可执行文件与完整 argv，不启动任何进程"
+        ],
+        "en": [
+          "See exactly which command a delegated Antigravity run would execute",
+          "antigravity_launch_plan with transport=acp and task fix the build error",
+          "returns the transport, executable and full argv without starting anything"
+        ],
+        "factoryDigest": "aa7d13fae2a4b748c929ce68e6c860122bab00f1934ac6d6e96d9378d76b1cc1"
       }
     ],
     "sortKeys": {}
@@ -7672,6 +7687,48 @@
           },
           "provides": [
             "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@linxin666/agh-agents-antigravity",
+      "title": {
+        "en": "@linxin666/agh-agents-antigravity",
+        "zh-cn": "@linxin666/agh-agents-antigravity"
+      },
+      "description": {
+        "en": "Registers the Antigravity CLI as a child-agent provider so sessions can delegate work to the agy headless CLI.",
+        "zh-cn": "Registers the Antigravity CLI as a child-agent provider so sessions can delegate work to the agy headless CLI."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.44",
+          "publishTimestamp": 1798634324,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "263265e3c031035c1e5da73d282bc1dbdeca5378"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "bundle"
           ]
         }
       ]

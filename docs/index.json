@@ -2113,6 +2113,21 @@
           "Tool list"
         ],
         "factoryDigest": "4746a525e9eea35cc3c9ff6fcda89fcb424e3ad9c3d8d13d16136eedf4f2450e"
+      },
+      {
+        "id": "agh-whale-widget",
+        "icon": "sparkles",
+        "zh": [
+          "看一下小鲸鱼挂件现在的账本与配置是否就位。",
+          "{ \"tool\": \"whale_setup_check\", \"input\": {} }",
+          "返回数据目录、可用余额模型（含内置模板）、账本来源与素材就位情况，并说明桌面模式与 MOD 只在挂件本体里。"
+        ],
+        "en": [
+          "Check whether the whale widget ledger and configuration are in place.",
+          "{ \"tool\": \"whale_setup_check\", \"input\": {} }",
+          "Returns the data directory, available balance models including the built-in template, ledger sources and asset readiness, and notes that desktop mode and mods stay inside the widget itself."
+        ],
+        "factoryDigest": "70cb299fd4e48a1c947f19cccbcc941bfb17de1f81cd606bdb0a68f6e74aa1e2"
       }
     ],
     "sortKeys": {}
@@ -7672,6 +7687,54 @@
           },
           "provides": [
             "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-whale-widget",
+      "title": {
+        "en": "agh-whale-widget",
+        "zh-cn": "agh-whale-widget"
+      },
+      "description": {
+        "en": "小鲸鱼余额挂件：余额/额度查询、按币种与观测窗口记账的用量汇总、提醒语义与配置自检，外加右下角挂件客户端组件。",
+        "zh-cn": "小鲸鱼余额挂件：余额/额度查询、按币种与观测窗口记账的用量汇总、提醒语义与配置自检，外加右下角挂件客户端组件。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "balance",
+          "usage",
+          "widget",
+          "deepseek",
+          "quota"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.5.1",
+          "publishTimestamp": 1798750292,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "869f70e5b366a9a37d50195b26c4523d23673c4f"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "ui"
           ]
         }
       ]

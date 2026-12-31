@@ -2113,6 +2113,21 @@
           "Tool list"
         ],
         "factoryDigest": "4746a525e9eea35cc3c9ff6fcda89fcb424e3ad9c3d8d13d16136eedf4f2450e"
+      },
+      {
+        "id": "@linxin666/agh-client-ui-diagrams",
+        "icon": "code",
+        "zh": [
+          "用「@linxin666/agh-client-ui-diagrams」演示diagram_runtime_inventory，说明输入和结果",
+          "diagram_runtime_inventory",
+          "Mermaid diagram rendering for the web client: fenced mermaid blocks in the transcript are "
+        ],
+        "en": [
+          "Show how to use @linxin666/agh-client-ui-diagrams for diagram_runtime_inventory with sample input and output",
+          "diagram_runtime_inventory",
+          "Mermaid diagram rendering for the web client: fenced mermaid blocks in the transcript are "
+        ],
+        "factoryDigest": "530cbeeaa0d2191a52a72099e664bd7d23883a406d58382035160fdd23f13859"
       }
     ],
     "sortKeys": {}
@@ -7672,6 +7687,52 @@
           },
           "provides": [
             "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@linxin666/agh-client-ui-diagrams",
+      "title": {
+        "en": "@linxin666/agh-client-ui-diagrams",
+        "zh-cn": "@linxin666/agh-client-ui-diagrams"
+      },
+      "description": {
+        "en": "Mermaid diagram rendering for the web client: fenced mermaid blocks in the transcript are rendered in place as SVG from a runtime bundled with this package.",
+        "zh-cn": "Mermaid diagram rendering for the web client: fenced mermaid blocks in the transcript are rendered in place as SVG from a runtime bundled with this package."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "mermaid",
+          "diagrams",
+          "client-ui"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.43",
+          "publishTimestamp": 1798620701,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "c81f100c77669e139ae4a8b53412ec04d8179894"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "ui"
           ]
         }
       ]

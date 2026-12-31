@@ -2113,6 +2113,21 @@
           "Tool list"
         ],
         "factoryDigest": "4746a525e9eea35cc3c9ff6fcda89fcb424e3ad9c3d8d13d16136eedf4f2450e"
+      },
+      {
+        "id": "@linxin666/agh-client-ui-browser-view",
+        "icon": "code",
+        "zh": [
+          "用「@linxin666/agh-client-ui-browser-view」演示browser_navigate，说明输入和结果",
+          "browser_navigate",
+          "Live browser view for AGH: agent-driven CDP browser with page snapshot, ref-targeted actio"
+        ],
+        "en": [
+          "Show how to use @linxin666/agh-client-ui-browser-view for browser_navigate with sample input and output",
+          "browser_navigate",
+          "Live browser view for AGH: agent-driven CDP browser with page snapshot, ref-targeted actio"
+        ],
+        "factoryDigest": "73007b76e045eae115554dfb38118b2a182c61492938f064c7be173e19772491"
       }
     ],
     "sortKeys": {}
@@ -7672,6 +7687,52 @@
           },
           "provides": [
             "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@linxin666/agh-client-ui-browser-view",
+      "title": {
+        "en": "@linxin666/agh-client-ui-browser-view",
+        "zh-cn": "@linxin666/agh-client-ui-browser-view"
+      },
+      "description": {
+        "en": "Live browser view for AGH: agent-driven CDP browser with page snapshot, ref-targeted actions, console/network readback and screenshots returned as image blocks.",
+        "zh-cn": "Live browser view for AGH: agent-driven CDP browser with page snapshot, ref-targeted actions, console/network readback and screenshots returned as image blocks."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "browser",
+          "cdp",
+          "chromium",
+          "screenshot",
+          "automation"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.45",
+          "publishTimestamp": 1798640119,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "2e82f590800cf24fac8a3a05e45ec2bfbc43a7e6"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
           ]
         }
       ]

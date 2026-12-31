@@ -2056,18 +2056,18 @@
       },
       {
         "id": "@model-go/agh-modelgo-provider",
-        "icon": "code",
+        "icon": "sparkles",
         "zh": [
-          "列出 ModelGo 接入后模型选择器里可用的模型",
-          "服务配置",
-          "模型列表"
+          "用「@model-go/agh-modelgo-provider」演示modelgo_site_info，说明输入和结果",
+          "modelgo_site_info",
+          "ModelGo model provider for AGH: the ModelGo model catalog in the picker, a streaming OpenA"
         ],
         "en": [
-          "List the models available in the picker through ModelGo",
-          "Provider settings",
-          "Model list"
+          "Show how to use @model-go/agh-modelgo-provider for modelgo_site_info with sample input and output",
+          "modelgo_site_info",
+          "ModelGo model provider for AGH: the ModelGo model catalog in the picker, a streaming OpenA"
         ],
-        "factoryDigest": "7bac669c57a760a04aca0fed38f2bb2b36fe88f09f0c9c6f4bd50e4330eab765"
+        "factoryDigest": "417dca13b2d104d2ed5deb038c02f60440305eeef6b3ef2f20b11d5614388c86"
       },
       {
         "id": "@agentrq/agh-plugin-agentrq",
@@ -7526,6 +7526,22 @@
         "sortKeys": {}
       },
       "versions": [
+        {
+          "version": "0.16.0",
+          "publishTimestamp": 1798757334,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "6486354baf4499795d293f770e03e0bb5c427550"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "model-adapter",
+            "tool"
+          ]
+        },
         {
           "version": "0.10.0",
           "publishTimestamp": 1798023771,

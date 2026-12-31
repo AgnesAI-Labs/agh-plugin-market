@@ -2113,6 +2113,21 @@
           "Tool list"
         ],
         "factoryDigest": "4746a525e9eea35cc3c9ff6fcda89fcb424e3ad9c3d8d13d16136eedf4f2450e"
+      },
+      {
+        "id": "@open-pets/cli",
+        "icon": "code",
+        "zh": [
+          "用「@open-pets/cli」演示openpets_plugin_scaffold，说明输入和结果",
+          "openpets_plugin_scaffold",
+          "OpenPets plugin authoring CLI for Agnes Harness: validate an OpenPets v5 SDK4 plugin manif"
+        ],
+        "en": [
+          "Show how to use @open-pets/cli for openpets_plugin_scaffold with sample input and output",
+          "openpets_plugin_scaffold",
+          "OpenPets plugin authoring CLI for Agnes Harness: validate an OpenPets v5 SDK4 plugin manif"
+        ],
+        "factoryDigest": "34959c5a3673f646261471ab989ff51b37e5f801a305e0c9ff7e53204301c655"
       }
     ],
     "sortKeys": {}
@@ -7672,6 +7687,53 @@
           },
           "provides": [
             "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@open-pets/cli",
+      "title": {
+        "en": "@open-pets/cli",
+        "zh-cn": "@open-pets/cli"
+      },
+      "description": {
+        "en": "OpenPets plugin authoring CLI for Agnes Harness: validate an OpenPets v5 SDK4 plugin manifest and scaffold plugin folders from the upstream starter templates.",
+        "zh-cn": "OpenPets plugin authoring CLI for Agnes Harness: validate an OpenPets v5 SDK4 plugin manifest and scaffold plugin folders from the upstream starter templates."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "openpets",
+          "plugin-authoring",
+          "manifest-validation",
+          "scaffold",
+          "sdk4"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "5.0.0",
+          "publishTimestamp": 1798760649,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "997a9b909700c3bb4ce2766aacca6a7aca25d1e9"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
           ]
         }
       ]

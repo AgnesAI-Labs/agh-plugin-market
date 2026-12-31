@@ -1513,6 +1513,21 @@
           "Assessment records",
           "Review report"
         ]
+      },
+      {
+        "id": "@xmanrui/agh-im",
+        "icon": "code",
+        "zh": [
+          "用「@xmanrui/agh-im」演示im_channel_status，说明输入和结果",
+          "im_channel_status",
+          "把即时通讯渠道的对外投递接到 AGH：按渠道拆分长消息，发送文本或 Markdown 到 Telegram、Slack、Discord、Matrix、飞书/企微自建应用、QQ 官方"
+        ],
+        "en": [
+          "Show how to use @xmanrui/agh-im for im_channel_status with sample input and output",
+          "im_channel_status",
+          "把即时通讯渠道的对外投递接到 AGH：按渠道拆分长消息，发送文本或 Markdown 到 Telegram、Slack、Discord、Matrix、飞书/企微自建应用、QQ 官方"
+        ],
+        "factoryDigest": "b87ba4d337c75e4bb19d7fab3ab6e6ac07aa85a9d9b022fe935d0693c2a4ab95"
       }
     ],
     "sortKeys": {}
@@ -5582,6 +5597,60 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@xmanrui/agh-im",
+      "title": {
+        "en": "@xmanrui/agh-im",
+        "zh-cn": "@xmanrui/agh-im"
+      },
+      "description": {
+        "en": "把即时通讯渠道的对外投递接到 AGH：按渠道拆分长消息，发送文本或 Markdown 到 Telegram、Slack、Discord、Matrix、飞书/企微自建应用、QQ 官方机器人、邮箱 SMTP 与自定义机器人 Webhook，并提供群历史读取、附件转交、文件回传与渠道配置自检。",
+        "zh-cn": "把即时通讯渠道的对外投递接到 AGH：按渠道拆分长消息，发送文本或 Markdown 到 Telegram、Slack、Discord、Matrix、飞书/企微自建应用、QQ 官方机器人、邮箱 SMTP 与自定义机器人 Webhook，并提供群历史读取、附件转交、文件回传与渠道配置自检。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "im",
+          "instant-messaging",
+          "telegram",
+          "slack",
+          "discord",
+          "matrix",
+          "feishu",
+          "wecom",
+          "qq",
+          "email",
+          "webhook",
+          "chatbot"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "5.16.1",
+          "publishTimestamp": 1798672265,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "365a09034b892a8630ca950a81621f1ddd9d49b2"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

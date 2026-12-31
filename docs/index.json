@@ -1753,6 +1753,21 @@
           }
         ],
         "factoryDigest": "745947732e82d94ef86cebe7d15a1f9083e9da2766aff9c2a1e1e49c4e8f939c"
+      },
+      {
+        "id": "@linxin666/agh-client-ui-task-board-github",
+        "icon": "globe",
+        "zh": [
+          "列出 owner/repository 里带 inclusion 标签的 issue 并读取其中一个",
+          "repository: owner/repository，issue_number: 42",
+          "返回该 issue 的标题、正文、标签、指派人与远端状态标签，并说明它属于哪条入选通道"
+        ],
+        "en": [
+          "List the issues of owner/repository that carry the inclusion label, then read one of them",
+          "repository: owner/repository, issue_number: 42",
+          "Returns that issue's title, body, labels, assignees and remote state label, and names the inclusion channel it matched"
+        ],
+        "factoryDigest": "098b87f2b8e90d7c1203862bd11ef375148cde9dd6d312f70a4c3200d6c6bffd"
       }
     ],
     "sortKeys": {}
@@ -6412,6 +6427,52 @@
             "type": "git",
             "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "568ff27095acfc80b569ac035e908f062444b055"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@linxin666/agh-client-ui-task-board-github",
+      "title": {
+        "en": "@linxin666/agh-client-ui-task-board-github",
+        "zh-cn": "@linxin666/agh-client-ui-task-board-github"
+      },
+      "description": {
+        "en": "GitHub issue workflow for Agnes Harness: read issues with the inclusion label, assignee and unassigned channels, render the issue execution prompt, comment, open the pull request and close the issue only after that pull request merged.",
+        "zh-cn": "GitHub issue workflow for Agnes Harness: read issues with the inclusion label, assignee and unassigned channels, render the issue execution prompt, comment, open the pull request and close the issue only after that pull request merged."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "github",
+          "issues",
+          "pull-request",
+          "agent-workflow"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.45",
+          "publishTimestamp": 1798653575,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "460c38c567291e7e2fafd3fe4d39d6138d7761a7"
           },
           "engines": {
             "agh": ">=0.1.0 <0.2.0"

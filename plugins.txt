@@ -222,3 +222,15 @@ https://github.com/AgnesAI-Labs/agh-plugins @liustack/modsearch
 # pin: https://github.com/AgnesAI-Labs/agh-plugins @liustack/modsearch 5.10.18 2db1ec243ebe952b17b84173a25a3048765c2dd7
 https://github.com/AgnesAI-Labs/agh-plugins agh-bili-humanism
 # pin: https://github.com/AgnesAI-Labs/agh-plugins agh-bili-humanism 1.11.6 69f406354c8805b1a3b9a8a7a4833e4d2d1fa6e9
+https://github.com/AgnesAI-Labs/agh-plugins agh-uumit-remote
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-uumit-remote 0.2.2 ba2e7b42d3513e82f41926a7bd73245ce55e20c5
+https://github.com/AgnesAI-Labs/agh-plugins agh-dl-server
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-dl-server 0.10.9 e3db2c96d3e0cc755110fd7b402e2629ad8835fa
+https://github.com/AgnesAI-Labs/agh-plugins @model-go/agh-modelgo-provider
+# pin: https://github.com/AgnesAI-Labs/agh-plugins @model-go/agh-modelgo-provider 0.10.0 3fbc06f4d1a48699ae0a5482a34f6c7fba7d51aa
+https://github.com/AgnesAI-Labs/agh-plugins @agentrq/agh-plugin-agentrq
+# pin: https://github.com/AgnesAI-Labs/agh-plugins @agentrq/agh-plugin-agentrq 0.2.8 6718eb75c9b245cd58aae5d9783fedeac43f6273
+https://github.com/AgnesAI-Labs/agh-plugins @agh-android/agh-android-bridge
+# pin: https://github.com/AgnesAI-Labs/agh-plugins @agh-android/agh-android-bridge 0.3.0 440253e7ed34709677350fa1976d3f346b0554fd
+https://github.com/AgnesAI-Labs/agh-plugins agh-coding-tools-mcp
+# pin: https://github.com/AgnesAI-Labs/agh-plugins agh-coding-tools-mcp 0.1.0 4360b57a54566a6d3de754202e617df3a7f79021

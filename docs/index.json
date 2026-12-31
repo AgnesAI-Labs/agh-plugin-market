@@ -2113,6 +2113,21 @@
           "Tool list"
         ],
         "factoryDigest": "4746a525e9eea35cc3c9ff6fcda89fcb424e3ad9c3d8d13d16136eedf4f2450e"
+      },
+      {
+        "id": "@agh-remote/webrtc",
+        "icon": "code",
+        "zh": [
+          "用「@agh-remote/webrtc」演示webrtc_relay_send_plan，说明输入和结果",
+          "webrtc_relay_send_plan",
+          "Offline planners for a remote device transport: relay token-bucket pacing, serialized encr"
+        ],
+        "en": [
+          "Show how to use @agh-remote/webrtc for webrtc_relay_send_plan with sample input and output",
+          "webrtc_relay_send_plan",
+          "Offline planners for a remote device transport: relay token-bucket pacing, serialized encr"
+        ],
+        "factoryDigest": "3221703362fe480d3518ac3fb8ac947ae7bfd15583eedd8ceb19d06582d5d308"
       }
     ],
     "sortKeys": {}
@@ -7666,6 +7681,46 @@
             "type": "git",
             "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "4360b57a54566a6d3de754202e617df3a7f79021"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@agh-remote/webrtc",
+      "title": {
+        "en": "@agh-remote/webrtc",
+        "zh-cn": "@agh-remote/webrtc"
+      },
+      "description": {
+        "en": "Offline planners for a remote device transport: relay token-bucket pacing, serialized encrypted sends and control lease audits.",
+        "zh-cn": "Offline planners for a remote device transport: relay token-bucket pacing, serialized encrypted sends and control lease audits."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.5.21",
+          "publishTimestamp": 1798670705,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "e2f3c2c575ce592f969bbe9c81272ea8f0e1f512"
           },
           "engines": {
             "agh": ">=0.1.0 <0.2.0"

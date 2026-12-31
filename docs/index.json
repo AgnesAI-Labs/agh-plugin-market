@@ -2113,6 +2113,21 @@
           "Tool list"
         ],
         "factoryDigest": "4746a525e9eea35cc3c9ff6fcda89fcb424e3ad9c3d8d13d16136eedf4f2450e"
+      },
+      {
+        "id": "agh-tauri-remote",
+        "icon": "globe",
+        "zh": [
+          "列出我配置的远程机器，并把 ~/.ssh/config 里能发现的 Host 一起显示出来。",
+          "输入：includeDiscovered=true（未配置任何机器时列出 ssh 配置发现的主机）",
+          "返回一张机器清单表：已配置机器的名称/主机/端口/用户/远端端口/隧道状态，以及仅由 ssh 配置发现的候选主机名。"
+        ],
+        "en": [
+          "List my saved remote machines and show the Host entries discoverable from ~/.ssh/config.",
+          "Input: includeDiscovered=true (with no saved machine, discovery lists the ssh config hosts)",
+          "Returns one machine table: saved name/host/port/user/remote port/tunnel state, plus candidate host names found only in the ssh config."
+        ],
+        "factoryDigest": "83234c653495c628265fd611396fafbb85c9c19bf5809910df83e9627bfe234c"
       }
     ],
     "sortKeys": {}
@@ -7666,6 +7681,51 @@
             "type": "git",
             "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "4360b57a54566a6d3de754202e617df3a7f79021"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-tauri-remote",
+      "title": {
+        "en": "agh-tauri-remote",
+        "zh-cn": "agh-tauri-remote"
+      },
+      "description": {
+        "en": "SSH remote-host management for AGH: machine records, ~/.ssh/config discovery, connection tests, host-key trust on first use, remote AGH web instance start/restart, loopback tunnels, remote core install and plugin/skill sync.",
+        "zh-cn": "SSH remote-host management for AGH: machine records, ~/.ssh/config discovery, connection tests, host-key trust on first use, remote AGH web instance start/restart, loopback tunnels, remote core install and plugin/skill sync."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "plugin",
+          "remote",
+          "ssh",
+          "tunnel",
+          "host"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.6.7",
+          "publishTimestamp": 1798679707,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "8c16eb92366600d6e305f265bb5f9fd2f39c3aa7"
           },
           "engines": {
             "agh": ">=0.1.0 <0.2.0"

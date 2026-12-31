@@ -1513,6 +1513,21 @@
           "Assessment records",
           "Review report"
         ]
+      },
+      {
+        "id": "ds-harness-remote-p2p",
+        "icon": "globe",
+        "zh": [
+          "检查四个信令服务地址是否会被接受",
+          "输入 wss://signal.example.com、wss://signal2.example.com、ws://127.0.0.1:8787、ws://localhost:8787",
+          "每行给出协议、补齐后的连接路径和接受原因"
+        ],
+        "en": [
+          "Check whether four signaling host addresses are accepted",
+          "Pass wss://signal.example.com, wss://signal2.example.com, ws://127.0.0.1:8787 and ws://localhost:8787",
+          "Each row reports the protocol, the normalized connection target and the accept reason"
+        ],
+        "factoryDigest": "aea089d512178679aba4d61a486ae2a06ca112a2415f0853fa389c6be47e46bd"
       }
     ],
     "sortKeys": {}
@@ -5582,6 +5597,52 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ds-harness-remote-p2p",
+      "title": {
+        "en": "ds-harness-remote-p2p",
+        "zh-cn": "ds-harness-remote-p2p"
+      },
+      "description": {
+        "en": "Ordered binary WebRTC DataChannels with pluggable signaling, bounded chunking and ICE path diagnostics, exposed as AGH tools.",
+        "zh-cn": "Ordered binary WebRTC DataChannels with pluggable signaling, bounded chunking and ICE path diagnostics, exposed as AGH tools."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "webrtc",
+          "p2p",
+          "datachannel",
+          "signaling"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.6.13",
+          "publishTimestamp": 1798667179,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "142af67131d34b3ed035123c740f9c727fa53299"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

@@ -2113,6 +2113,21 @@
           "Tool list"
         ],
         "factoryDigest": "4746a525e9eea35cc3c9ff6fcda89fcb424e3ad9c3d8d13d16136eedf4f2450e"
+      },
+      {
+        "id": "@linxin666/agh-session-archive",
+        "icon": "code",
+        "zh": [
+          "用「@linxin666/agh-session-archive」演示session_archive_stats，说明输入和结果",
+          "session_archive_stats",
+          "会话档案管理：AGH 会话清单、调用宿主归档/取消归档、族级物理删除、归档台账与可选的自动归档/自动清理策略（状态目录 <AGH_HOME>/session-archive）。"
+        ],
+        "en": [
+          "Show how to use @linxin666/agh-session-archive for session_archive_stats with sample input and output",
+          "session_archive_stats",
+          "会话档案管理：AGH 会话清单、调用宿主归档/取消归档、族级物理删除、归档台账与可选的自动归档/自动清理策略（状态目录 <AGH_HOME>/session-archive）。"
+        ],
+        "factoryDigest": "cf0e9a5c5af3e2a21f1b2f04197e12efc6e99d6c9bd5d26d9d6dad837381c254"
       }
     ],
     "sortKeys": {}
@@ -7672,6 +7687,52 @@
           },
           "provides": [
             "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@linxin666/agh-session-archive",
+      "title": {
+        "en": "@linxin666/agh-session-archive",
+        "zh-cn": "@linxin666/agh-session-archive"
+      },
+      "description": {
+        "en": "会话档案管理：AGH 会话清单、调用宿主归档/取消归档、族级物理删除、归档台账与可选的自动归档/自动清理策略（状态目录 <AGH_HOME>/session-archive）。",
+        "zh-cn": "会话档案管理：AGH 会话清单、调用宿主归档/取消归档、族级物理删除、归档台账与可选的自动归档/自动清理策略（状态目录 <AGH_HOME>/session-archive）。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "session",
+          "archive",
+          "retention",
+          "cleanup",
+          "ledger"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.43",
+          "publishTimestamp": 1798628714,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "127d36b9d5903b492951c6ef169e7eaa6421f52b"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "ui"
           ]
         }
       ]

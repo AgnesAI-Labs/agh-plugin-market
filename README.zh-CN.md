@@ -204,5 +204,12 @@
 | [agh&#45;claude&#45;preset](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-claude-preset` | `1.0.4` |
 | [agh&#45;oil&#45;creator](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-oil-creator` | `0.2.1` |
 | [&#64;runzhliu&#47;agh&#45;alertmanager](https://github.com/AgnesAI-Labs/agh-plugins) | `@runzhliu/agh-alertmanager` | `0.1.0` |
+| [agh&#45;token&#45;monitor](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-token-monitor` | `0.1.0` |
+| [perfect&#45;web&#45;clone](https://github.com/AgnesAI-Labs/agh-plugins) | `perfect-web-clone` | `3.0.0` |
+| [agh&#45;agent&#45;compare](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-agent-compare` | `4.1.0` |
+| [agh&#45;live&#45;compact](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-live-compact` | `1.1.22` |
+| [agh&#45;at&#45;file](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-at-file` | `0.7.0` |
+| [pi&#45;working&#45;activity](https://github.com/AgnesAI-Labs/agh-plugins) | `pi-working-activity` | `1.10.0` |
+| [agh&#45;world&#45;core](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-world-core` | `0.9.1` |
 
 <!-- market-catalog:end -->

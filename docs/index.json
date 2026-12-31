@@ -1753,6 +1753,153 @@
           }
         ],
         "factoryDigest": "745947732e82d94ef86cebe7d15a1f9083e9da2766aff9c2a1e1e49c4e8f939c"
+      },
+      {
+        "id": "agh-token-monitor",
+        "icon": "file-text",
+        "zh": [
+          "统计今天会话消耗的词元和费用，看看预算还剩多少",
+          "今日会话",
+          "用量与余额"
+        ],
+        "en": [
+          "Review today's session usage and cost against the budget",
+          "Today's sessions",
+          "Usage and balance"
+        ],
+        "gallery": [
+          {
+            "thumb": "2a7deb814438ebeb180dfcd266042a901d57a002f97361ca80d19751ef7ba1b2",
+            "src": "dc7e79da1f149c916dba60ebe44885f427479022413ca692d0c3b3f5f1a409fa"
+          }
+        ],
+        "factoryDigest": "fce2f709a89621e8a669a5daa3262d56e65e245bdc20cc7b7b0385cd63c8f951"
+      },
+      {
+        "id": "perfect-web-clone",
+        "icon": "code",
+        "zh": [
+          "测量我方产品页的间距和字体并生成 Vite 页面",
+          "产品页地址",
+          "页面工程"
+        ],
+        "en": [
+          "Measure spacing and type on our product page and build a Vite replica",
+          "Product page",
+          "Vite project"
+        ],
+        "gallery": [
+          {
+            "thumb": "7c705ab5fce25d3e04d8f02fc15225ef5125395e2017876116ab1ccd14ea8f42",
+            "src": "9e0dbe0df951a1a2bd74dd3130e83c87aa8ad9c03a4d507d94c1661924b03911"
+          }
+        ],
+        "factoryDigest": "51e86988b333d5e07eb8807b8366611aefb93b2f903e2861a9e046b8c0305f36"
+      },
+      {
+        "id": "agh-agent-compare",
+        "icon": "file-text",
+        "zh": [
+          "对比三份候选答案，列出一致结论和分歧",
+          "三份答案",
+          "对比清单"
+        ],
+        "en": [
+          "Compare three candidate answers and list agreements and differences",
+          "Three answers",
+          "Comparison"
+        ],
+        "gallery": [
+          {
+            "thumb": "2c6ab8d3b08bdd184f73c976ba15722458fa6c293e7e637c0bf111db5334d518",
+            "src": "bdbaa2ea457d36be98d369c4e89c08821b18eea327039dd3f46056e96e90b717"
+          }
+        ],
+        "factoryDigest": "bc1ee0cc66957347d85f15d8cd70436428487f7e67e84eb6c35d515e2b395ee7"
+      },
+      {
+        "id": "agh-live-compact",
+        "icon": "code",
+        "zh": [
+          "压缩过长的构建日志，保留开头和排查所需的信息",
+          "构建日志",
+          "精简输出"
+        ],
+        "en": [
+          "Shorten the build log while keeping its prefix and diagnostic context",
+          "Build log",
+          "Compact output"
+        ],
+        "gallery": [
+          {
+            "thumb": "5d08fa2ffa83be4b09c956d7d4785045ac7a01ab7756ed6edff4102bf12be20d",
+            "src": "a01059bdc7901210adcd108261471872503f7b463a44d9824fa5d745f0fdc60d"
+          }
+        ],
+        "factoryDigest": "7e83d833db098906da928dd9dab6c604e407c14d54c90ad7a0424f6035299148"
+      },
+      {
+        "id": "agh-at-file",
+        "icon": "file-text",
+        "zh": [
+          "用路径片段查找工作区里的配置文件，生成路径引用",
+          "配置文件名",
+          "路径引用"
+        ],
+        "en": [
+          "Find a workspace configuration file by partial name and create a path reference",
+          "Partial filename",
+          "Path reference"
+        ],
+        "gallery": [
+          {
+            "thumb": "caa2b6d3226eb757b89313fbed43a0bee611966ca2e76e986af133b4ab67f420",
+            "src": "9a7899c39df325597775083790adcbcc89143743d7297cb5c72a2ee06a2d8e08"
+          }
+        ],
+        "factoryDigest": "5e404e92ae7f8c27b8d439166d31f0697c3183af663a720ec0a81bccba99b2b6"
+      },
+      {
+        "id": "pi-working-activity",
+        "icon": "message-square",
+        "zh": [
+          "预览助手运行任务时的中英文状态短语",
+          "运行任务",
+          "双语状态行"
+        ],
+        "en": [
+          "Preview bilingual activity phrases while an assistant works on a task",
+          "Running task",
+          "Activity line"
+        ],
+        "gallery": [
+          {
+            "thumb": "bcaea120d97a0f3e0f36480576b9b2b3c2ecd2ee6bd5f746caf7058a2fc97b9d",
+            "src": "b60b1af49a3c2316aaa2bba4611af3f651e16ffcdffac1bc8a274b2dfeac31a9"
+          }
+        ],
+        "factoryDigest": "857211f290c750581a93f872df32af619cc35c76e46ec96b283284ca355705ec"
+      },
+      {
+        "id": "agh-world-core",
+        "icon": "file-text",
+        "zh": [
+          "从跨会话记忆中找出上次约定的项目命名规则",
+          "项目名称",
+          "命名约定"
+        ],
+        "en": [
+          "Recall the project naming rules agreed on in a previous session",
+          "Project name",
+          "Naming rules"
+        ],
+        "gallery": [
+          {
+            "thumb": "e5b24026be1563370d8a9845bcb0f0498ae5d722dd585c344834f27cf2a1d725",
+            "src": "899a32982614c32e7a995bc0538981cfaa8adcc53a99492f9ec15911e2b2d122"
+          }
+        ],
+        "factoryDigest": "63936056e252ccc98ce36d147cb87992a6edb169caf6c7259420a9a81ef778ed"
       }
     ],
     "sortKeys": {}
@@ -6412,6 +6559,320 @@
             "type": "git",
             "url": "https://github.com/AgnesAI-Labs/agh-plugins",
             "commit": "568ff27095acfc80b569ac035e908f062444b055"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-token-monitor",
+      "title": {
+        "en": "agh-token-monitor",
+        "zh-cn": "agh-token-monitor"
+      },
+      "description": {
+        "en": "Token usage, cost and budget monitoring for Agnes sessions: automatic usage capture, per-model billing rules with peak/off-peak periods and tiers, a balance ledger and budget alerts.",
+        "zh-cn": "Token usage, cost and budget monitoring for Agnes sessions: automatic usage capture, per-model billing rules with peak/off-peak periods and tiers, a balance ledger and budget alerts."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "token",
+          "usage",
+          "billing",
+          "budget",
+          "cost"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797889885,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "6ba0d535f7b15b98147b40b10dd3b1667774e326"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "ui"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "perfect-web-clone",
+      "title": {
+        "en": "perfect-web-clone",
+        "zh-cn": "perfect-web-clone"
+      },
+      "description": {
+        "en": "Pixel-perfect clones of any webpage. Paste a URL, get a measured Vite + React replica.",
+        "zh-cn": "Pixel-perfect clones of any webpage. Paste a URL, get a measured Vite + React replica."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "pixel-perfect",
+          "web-clone",
+          "react",
+          "vite"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "3.0.0",
+          "publishTimestamp": 1797880363,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "7d6acb1b1b4a43c4e7ebb0542f54ce576f5d53f1"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-agent-compare",
+      "title": {
+        "en": "agh-agent-compare",
+        "zh-cn": "agh-agent-compare"
+      },
+      "description": {
+        "en": "Compare 2-6 candidate answers, files or directories for one idea: blind or open labels, per-candidate size and digest statistics, then review and adopt a winner.",
+        "zh-cn": "Compare 2-6 candidate answers, files or directories for one idea: blind or open labels, per-candidate size and digest statistics, then review and adopt a winner."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agent-compare",
+          "comparison",
+          "blind-review",
+          "code-comparison",
+          "workflow"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "4.1.0",
+          "publishTimestamp": 1797767718,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "6df9891d1e0a34ea34f6bdeed647ad36a7d75b53"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-live-compact",
+      "title": {
+        "en": "agh-live-compact",
+        "zh-cn": "agh-live-compact"
+      },
+      "description": {
+        "en": "In-place, prefix-preserving shrinking of long tool output in the AGH harness. Back up first, replace one arriving result, never rewrite the cached prefix.",
+        "zh-cn": "In-place, prefix-preserving shrinking of long tool output in the AGH harness. Back up first, replace one arriving result, never rewrite the cached prefix."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "compaction",
+          "context",
+          "tool-output"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.1.22",
+          "publishTimestamp": 1797757580,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "a43933d7602b2404466c368661e70e37d5aa0bc9"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-at-file",
+      "title": {
+        "en": "agh-at-file",
+        "zh-cn": "agh-at-file"
+      },
+      "description": {
+        "en": "工作区 @ 路径引用：按名/按路径片段检索工作区路径，并把已输入的 @path 标记为只含路径与类型的引用，从不读取文件内容。",
+        "zh-cn": "工作区 @ 路径引用：按名/按路径片段检索工作区路径，并把已输入的 @path 标记为只含路径与类型的引用，从不读取文件内容。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "workspace",
+          "path-index",
+          "mentions",
+          "references"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.7.0",
+          "publishTimestamp": 1797698379,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "9f6a1067bf0b6c12929ba4adea4a57d9bff9d72d"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pi-working-activity",
+      "title": {
+        "en": "pi-working-activity",
+        "zh-cn": "pi-working-activity"
+      },
+      "description": {
+        "en": "Live working line for AGH agents: playful bilingual phrases, running tool and elapsed time, a compact context/todo/job HUD, frame presets and persisted settings.",
+        "zh-cn": "Live working line for AGH agents: playful bilingual phrases, running tool and elapsed time, a compact context/todo/job HUD, frame presets and persisted settings."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "working-indicator",
+          "status-line",
+          "activity",
+          "spinner"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.10.0",
+          "publishTimestamp": 1797681812,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "74f77ccb628ec9bc3e443c595df365d67660d1a0"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-world-core",
+      "title": {
+        "en": "agh-world-core",
+        "zh-cn": "agh-world-core"
+      },
+      "description": {
+        "en": "Digital-life core for AGH: durable cross-session memory archive, notes, cognitive wiki, layered persona, world prompt, plan-next daily routine and a seven-tab world console projection.",
+        "zh-cn": "Digital-life core for AGH: durable cross-session memory archive, notes, cognitive wiki, layered persona, world prompt, plan-next daily routine and a seven-tab world console projection."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.9.1",
+          "publishTimestamp": 1797666328,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "b171d5e7c7772935a81bb75e69f7738d77b37f59"
           },
           "engines": {
             "agh": ">=0.1.0 <0.2.0"

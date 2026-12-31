@@ -204,5 +204,6 @@
 | [agh&#45;claude&#45;preset](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-claude-preset` | `1.0.4` |
 | [agh&#45;oil&#45;creator](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-oil-creator` | `0.2.1` |
 | [&#64;runzhliu&#47;agh&#45;alertmanager](https://github.com/AgnesAI-Labs/agh-plugins) | `@runzhliu/agh-alertmanager` | `0.1.0` |
+| [&#64;linxin666&#47;agh&#45;client&#45;ui&#45;diagrams](https://github.com/AgnesAI-Labs/agh-plugins) | `@linxin666/agh-client-ui-diagrams` | `0.4.43` |
 
 <!-- market-catalog:end -->

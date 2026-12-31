@@ -2113,6 +2113,21 @@
           "Tool list"
         ],
         "factoryDigest": "4746a525e9eea35cc3c9ff6fcda89fcb424e3ad9c3d8d13d16136eedf4f2450e"
+      },
+      {
+        "id": "@linxin666/agh-client-ui-market",
+        "icon": "globe",
+        "zh": [
+          "列出皮肤 aurora-dawn 的下载计划",
+          "kind=skin, id=aurora-dawn, files=[theme.css, preview.png, tokens.json]",
+          "返回三行计划表：文件、安装路径、集市相对来源路径"
+        ],
+        "en": [
+          "Plan the download of the aurora-dawn skin",
+          "kind=skin, id=aurora-dawn, files=[theme.css, preview.png, tokens.json]",
+          "Returns a three-row plan: file, install path and catalog-relative source path"
+        ],
+        "factoryDigest": "13c046ffbec13ae20937396d8d32acefb66ea1655a68b3620ffcb985e863d069"
       }
     ],
     "sortKeys": {}
@@ -7672,6 +7687,52 @@
           },
           "provides": [
             "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@linxin666/agh-client-ui-market",
+      "title": {
+        "en": "@linxin666/agh-client-ui-market",
+        "zh-cn": "@linxin666/agh-client-ui-market"
+      },
+      "description": {
+        "en": "Market workshop for Agnes Harness: a profile page that browses skins, pets and presets, plus host tools that build a validated download plan, read the public catalog and install an asset atomically with a provenance file.",
+        "zh-cn": "Market workshop for Agnes Harness: a profile page that browses skins, pets and presets, plus host tools that build a validated download plan, read the public catalog and install an asset atomically with a provenance file."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "market",
+          "workshop",
+          "skins",
+          "assets",
+          "ui"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.43",
+          "publishTimestamp": 1798624451,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "f7b1fc7cd5263418c6fadcac6c6a2fac329e5705"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "ui"
           ]
         }
       ]

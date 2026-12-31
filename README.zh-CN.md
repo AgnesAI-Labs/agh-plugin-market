@@ -197,5 +197,12 @@
 | [&#64;xiaoso&#47;agh&#45;workflow&#45;lite](https://github.com/AgnesAI-Labs/agh-plugins) | `@xiaoso/agh-workflow-lite` | `0.16.2` |
 | [agh&#45;vision&#45;router](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-vision-router` | `3.8.0` |
 | [agh&#45;industry&#45;research](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-industry-research` | `0.3.44` |
+| [&#64;michengai&#47;agh&#45;codex&#45;suite&#45;installer](https://github.com/AgnesAI-Labs/agh-plugins) | `@michengai/agh-codex-suite-installer` | `1.0.140` |
+| [agh&#45;game&#45;material&#45;master](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-game-material-master` | `0.13.1` |
+| [agh&#45;prompt](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-prompt` | `0.4.41` |
+| [agh&#45;mcp&#45;apps&#45;host](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-mcp-apps-host` | `0.2.0` |
+| [agh&#45;claude&#45;preset](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-claude-preset` | `1.0.4` |
+| [agh&#45;oil&#45;creator](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-oil-creator` | `0.2.1` |
+| [&#64;runzhliu&#47;agh&#45;alertmanager](https://github.com/AgnesAI-Labs/agh-plugins) | `@runzhliu/agh-alertmanager` | `0.1.0` |
 
 <!-- market-catalog:end -->

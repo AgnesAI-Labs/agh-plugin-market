@@ -211,5 +211,6 @@
 | [agh&#45;at&#45;file](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-at-file` | `0.7.0` |
 | [pi&#45;working&#45;activity](https://github.com/AgnesAI-Labs/agh-plugins) | `pi-working-activity` | `1.10.0` |
 | [agh&#45;world&#45;core](https://github.com/AgnesAI-Labs/agh-plugins) | `agh-world-core` | `0.9.1` |
+| [&#64;linxin666&#47;agh&#45;agents&#45;kimi&#45;code](https://github.com/AgnesAI-Labs/agh-plugins) | `@linxin666/agh-agents-kimi-code` | `0.4.45` |
 
 <!-- market-catalog:end -->

@@ -1513,6 +1513,21 @@
           "Assessment records",
           "Review report"
         ]
+      },
+      {
+        "id": "agh-liangshen",
+        "icon": "sparkles",
+        "zh": [
+          "切到梁神模式，用锚定纪律跑一个长任务：先钉住硬约束，再按 R5 写派发简报。",
+          "liangshen_dispatch_brief：goal=补齐登录限流,boundary=仅 src/auth/**,acceptance=300 次/分钟限流并有单测",
+          "返回一份可直接发给子 agent 的紧凑增量简报：目标、改动边界、验收标准与证据栏各就各位，缺项会被明确指出。"
+        ],
+        "en": [
+          "Switch to LiangShen mode and run a long task with the anchored standard: pin the hard constraints first, then write the R5 dispatch brief.",
+          "liangshen_dispatch_brief: goal=add login rate limiting, boundary=src/auth/** only, acceptance=300 req/min plus a unit test",
+          "Returns a compact delta brief ready to hand to a subagent, with goal, boundary, acceptance criteria and evidence slots filled in and missing fields named."
+        ],
+        "factoryDigest": "b542b5715fc9c2f3b68c16585583859a8f678da55002e9a7f7b6a32ed3e7a5c2"
       }
     ],
     "sortKeys": {}
@@ -5582,6 +5597,53 @@
             "agh": ">=0.1.0 <0.2.0"
           },
           "provides": [
+            "skills"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-liangshen",
+      "title": {
+        "en": "agh-liangshen",
+        "zh-cn": "agh-liangshen"
+      },
+      "description": {
+        "en": "梁神模式（Anchored Standard）：把「锚定工作纪律 + 派发规则 R0–R9 + 事实台账 + 工作上下文」搬进 Agnes 插件面。三条本地工具承载事实台账与派发简报，一条工作上下文行投影随时可见。",
+        "zh-cn": "梁神模式（Anchored Standard）：把「锚定工作纪律 + 派发规则 R0–R9 + 事实台账 + 工作上下文」搬进 Agnes 插件面。三条本地工具承载事实台账与派发简报，一条工作上下文行投影随时可见。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "liangshen",
+          "anchored-standard",
+          "fact-ledger",
+          "dispatch-brief",
+          "working-context"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.4.45",
+          "publishTimestamp": 1798642487,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "b7cde6e1fed83ec2ee62bebad329aa7d4ede102f"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
             "skills"
           ]
         }

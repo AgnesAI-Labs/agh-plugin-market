@@ -2113,6 +2113,21 @@
           "Tool list"
         ],
         "factoryDigest": "4746a525e9eea35cc3c9ff6fcda89fcb424e3ad9c3d8d13d16136eedf4f2450e"
+      },
+      {
+        "id": "@open-pets/pi",
+        "icon": "sparkles",
+        "zh": [
+          "让桌宠知道我正在跑测试：调用 openpets_react，reaction 设为 testing。",
+          "openpets_react {\"reaction\": \"testing\"}",
+          "OpenPets 桌宠切换到“测试中”动作；若桌面应用未运行，工具会说明连接不可用，而不会中断会话。"
+        ],
+        "en": [
+          "Tell the pet I am running tests: call openpets_react with reaction testing.",
+          "openpets_react {\"reaction\": \"testing\"}",
+          "The OpenPets pet switches to its testing animation; if the desktop app is not running the tool reports the connection is unavailable instead of failing the session."
+        ],
+        "factoryDigest": "7972d6835bdfd886dc2678c2d4ea3e6521b9af98b7a7cb2130204029ad42f628"
       }
     ],
     "sortKeys": {}
@@ -7672,6 +7687,51 @@
           },
           "provides": [
             "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@open-pets/pi",
+      "title": {
+        "en": "@open-pets/pi",
+        "zh-cn": "@open-pets/pi"
+      },
+      "description": {
+        "en": "OpenPets desktop pet integration for Agnes Harness: local socket status, reactions and speech driven by session activity.",
+        "zh-cn": "OpenPets desktop pet integration for Agnes Harness: local socket status, reactions and speech driven by session activity."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "openpets",
+          "desktop-pet",
+          "agent-events",
+          "ipc"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "5.0.0",
+          "publishTimestamp": 1798768304,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "93204eb1ee96b369e36c7751dc19be9c5af0b73f"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
           ]
         }
       ]

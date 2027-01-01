@@ -2113,6 +2113,21 @@
           "Tool list"
         ],
         "factoryDigest": "4746a525e9eea35cc3c9ff6fcda89fcb424e3ad9c3d8d13d16136eedf4f2450e"
+      },
+      {
+        "id": "@open-pets/openclaw",
+        "icon": "message-square",
+        "zh": [
+          "查看 OpenClaw 上 OpenPets 插件的安装状态",
+          "OpenClaw 版本 2026.7.1，plugins list 返回空列表",
+          "判定为未安装，并给出先 install 后 enable 的命令序列"
+        ],
+        "en": [
+          "Check the OpenPets plugin state on an OpenClaw installation",
+          "OpenClaw version 2026.7.1 with an empty plugins list",
+          "Reports not-installed and the install-then-enable command sequence"
+        ],
+        "factoryDigest": "3dbdee297f0a157a954d3e02126f45d8fb501d0f1d821c74869868692223d86c"
       }
     ],
     "sortKeys": {}
@@ -7672,6 +7687,52 @@
           },
           "provides": [
             "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@open-pets/openclaw",
+      "title": {
+        "en": "@open-pets/openclaw",
+        "zh-cn": "@open-pets/openclaw"
+      },
+      "description": {
+        "en": "OpenPets companion helpers for AGH: inspect and repair the OpenPets plugin installed on an OpenClaw gateway, with the upstream command shapes, setup states and mutation plans.",
+        "zh-cn": "OpenPets companion helpers for AGH: inspect and repair the OpenPets plugin installed on an OpenClaw gateway, with the upstream command shapes, setup states and mutation plans."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "openclaw",
+          "openpets",
+          "companion",
+          "setup"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "5.0.0",
+          "publishTimestamp": 1798766159,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "4ba3d227cf9fdee7caba1f9b0a2d99fdcddc08eb"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
           ]
         }
       ]

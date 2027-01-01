@@ -2113,6 +2113,21 @@
           "Tool list"
         ],
         "factoryDigest": "4746a525e9eea35cc3c9ff6fcda89fcb424e3ad9c3d8d13d16136eedf4f2450e"
+      },
+      {
+        "id": "@open-pets/zed",
+        "icon": "code",
+        "zh": [
+          "用「@open-pets/zed」演示zed_mcp_status，说明输入和结果",
+          "zed_mcp_status",
+          "AGH plugin for the OpenPets MCP entry in Zed global settings.json: status, preview, instal"
+        ],
+        "en": [
+          "Show how to use @open-pets/zed for zed_mcp_status with sample input and output",
+          "zed_mcp_status",
+          "AGH plugin for the OpenPets MCP entry in Zed global settings.json: status, preview, instal"
+        ],
+        "factoryDigest": "69ee6fec6f49c0ecaa3f6857a7959ba578cd83e7916993487fed44cd725ea8f2"
       }
     ],
     "sortKeys": {}
@@ -7672,6 +7687,51 @@
           },
           "provides": [
             "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@open-pets/zed",
+      "title": {
+        "en": "@open-pets/zed",
+        "zh-cn": "@open-pets/zed"
+      },
+      "description": {
+        "en": "AGH plugin for the OpenPets MCP entry in Zed global settings.json: status, preview, install/replace and remove while preserving JSONC comments.",
+        "zh-cn": "AGH plugin for the OpenPets MCP entry in Zed global settings.json: status, preview, install/replace and remove while preserving JSONC comments."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "zed",
+          "mcp",
+          "openpets",
+          "settings"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "5.0.0",
+          "publishTimestamp": 1798771082,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "6aac2fad1f667b7fe9dfff73ec5aefbbfab218af"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
           ]
         }
       ]

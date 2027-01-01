@@ -2113,6 +2113,21 @@
           "Tool list"
         ],
         "factoryDigest": "4746a525e9eea35cc3c9ff6fcda89fcb424e3ad9c3d8d13d16136eedf4f2450e"
+      },
+      {
+        "id": "agh-mnemon-provider-byterover",
+        "icon": "code",
+        "zh": [
+          "用「agh-mnemon-provider-byterover」演示byterover_knowledge_dir，说明输入和结果",
+          "byterover_knowledge_dir",
+          "ByteRover 本地知识树适配插件（AGH 版）：通过 brv CLI 提供状态检查、知识查询与记忆归档。"
+        ],
+        "en": [
+          "Show how to use agh-mnemon-provider-byterover for byterover_knowledge_dir with sample input and output",
+          "byterover_knowledge_dir",
+          "ByteRover 本地知识树适配插件（AGH 版）：通过 brv CLI 提供状态检查、知识查询与记忆归档。"
+        ],
+        "factoryDigest": "42e5f891250f4c9165697439ee03cac56d894fd486e64635046be629ec297576"
       }
     ],
     "sortKeys": {}
@@ -7672,6 +7687,53 @@
           },
           "provides": [
             "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-mnemon-provider-byterover",
+      "title": {
+        "en": "agh-mnemon-provider-byterover",
+        "zh-cn": "agh-mnemon-provider-byterover"
+      },
+      "description": {
+        "en": "ByteRover 本地知识树适配插件（AGH 版）：通过 brv CLI 提供状态检查、知识查询与记忆归档。",
+        "zh-cn": "ByteRover 本地知识树适配插件（AGH 版）：通过 brv CLI 提供状态检查、知识查询与记忆归档。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agh",
+          "plugin",
+          "memory",
+          "knowledge-tree",
+          "byterover",
+          "brv"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.5.15",
+          "publishTimestamp": 1798771685,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "57e70b9de2e88b3230ef8aa531bfcff33e28c1ad"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
           ]
         }
       ]

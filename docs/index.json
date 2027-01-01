@@ -2113,6 +2113,21 @@
           "Tool list"
         ],
         "factoryDigest": "4746a525e9eea35cc3c9ff6fcda89fcb424e3ad9c3d8d13d16136eedf4f2450e"
+      },
+      {
+        "id": "@open-pets/agh",
+        "icon": "message-square",
+        "zh": [
+          "看看伴侣反应插件的运行状态和最近的投递记录",
+          "openpets_status，参数留空",
+          "返回启用状态、投递通道、各反应计数，以及最近几次投递的反应、文本与时间"
+        ],
+        "en": [
+          "Check the companion plugin runtime and its latest deliveries",
+          "openpets_status with no arguments",
+          "Returns the enabled flag, delivery channel, per-reaction counters and the most recent deliveries with reaction, text and time"
+        ],
+        "factoryDigest": "e0774a551460de849d89c92d1d34656e5d8d886797a3ad8701b1cde272e2de9f"
       }
     ],
     "sortKeys": {}
@@ -7672,6 +7687,52 @@
           },
           "provides": [
             "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@open-pets/agh",
+      "title": {
+        "en": "@open-pets/agh",
+        "zh-cn": "@open-pets/agh"
+      },
+      "description": {
+        "en": "OpenPets companion reactions for AGH: turns agent lifecycle, approval, error and tool activity into sanitized speech bubbles and companion reactions, with throttling and fail-safe delivery.",
+        "zh-cn": "OpenPets companion reactions for AGH: turns agent lifecycle, approval, error and tool activity into sanitized speech bubbles and companion reactions, with throttling and fail-safe delivery."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "openpets",
+          "companion",
+          "reactions",
+          "hooks",
+          "speech"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "5.0.0",
+          "publishTimestamp": 1798764538,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "cad416bd27fc43ac04fa51a15bf33fb27bd49753"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
           ]
         }
       ]

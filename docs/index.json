@@ -2113,6 +2113,21 @@
           "Tool list"
         ],
         "factoryDigest": "4746a525e9eea35cc3c9ff6fcda89fcb424e3ad9c3d8d13d16136eedf4f2450e"
+      },
+      {
+        "id": "@open-pets/opencode",
+        "icon": "code",
+        "zh": [
+          "检查这个 OpenCode 项目里 OpenPets 是否已经装好",
+          "对项目根目录执行 opencode_status，scope=project",
+          "返回 openpets MCP、指令与插件条目的状态与配置文件路径"
+        ],
+        "en": [
+          "Check whether OpenPets is already installed in this OpenCode project",
+          "Run opencode_status with scope=project on the project root",
+          "Returns the status of the openpets MCP, instruction and plugin entries with their config paths"
+        ],
+        "factoryDigest": "423fa451a6833506c18277fdd0794c81fc8a013265802ee17759b1b2823880a8"
       }
     ],
     "sortKeys": {}
@@ -7672,6 +7687,52 @@
           },
           "provides": [
             "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@open-pets/opencode",
+      "title": {
+        "en": "@open-pets/opencode",
+        "zh-cn": "@open-pets/opencode"
+      },
+      "description": {
+        "en": "OpenCode 集成：为项目或全局 OpenCode 配置写入 openpets MCP 服务器、托管指令块与 @open-pets/opencode 插件条目，并提供体检、预览、应用与移除工具。",
+        "zh-cn": "OpenCode 集成：为项目或全局 OpenCode 配置写入 openpets MCP 服务器、托管指令块与 @open-pets/opencode 插件条目，并提供体检、预览、应用与移除工具。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "opencode",
+          "openpets",
+          "mcp",
+          "editor-integration"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "5.0.0",
+          "publishTimestamp": 1798767131,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "9c1fbfef0c67d37c24bb66098d6fa1cbd41de3ba"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
           ]
         }
       ]

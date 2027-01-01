@@ -2113,6 +2113,21 @@
           "Tool list"
         ],
         "factoryDigest": "4746a525e9eea35cc3c9ff6fcda89fcb424e3ad9c3d8d13d16136eedf4f2450e"
+      },
+      {
+        "id": "@open-pets/plugin-sdk",
+        "icon": "code",
+        "zh": [
+          "帮我检查这个 OpenPets 插件的清单是否对得上源码里的 ctx 调用",
+          "示例输入：清单里只声明了 pet:speak，源码里却调用了 ctx.schedule.daily",
+          "预期结果：给出 Markdown 检查表，指出 schedule 权限缺失，并列出 ctx.schedule.daily 需要的权限"
+        ],
+        "en": [
+          "Check whether this OpenPets plugin manifest matches the ctx calls in its source",
+          "Sample input: a manifest that only declares pet:speak while the source calls ctx.schedule.daily",
+          "Expected: a Markdown findings table that flags the missing schedule permission and shows which permission ctx.schedule.daily needs"
+        ],
+        "factoryDigest": "5f4e3c8a2e04d2628b08bd32fc033ce5dcda30142449a4912b4735f75c22942d"
       }
     ],
     "sortKeys": {}
@@ -7672,6 +7687,53 @@
           },
           "provides": [
             "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@open-pets/plugin-sdk",
+      "title": {
+        "en": "@open-pets/plugin-sdk",
+        "zh-cn": "@open-pets/plugin-sdk"
+      },
+      "description": {
+        "en": "SDK4 reference and static plugin checker for OpenPets desktop pet plugins: look up the injected context contract, permissions and manifest field shapes, and check a plugin's manifest against the ctx calls in its source.",
+        "zh-cn": "SDK4 reference and static plugin checker for OpenPets desktop pet plugins: look up the injected context contract, permissions and manifest field shapes, and check a plugin's manifest against the ctx calls in its source."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "openpets",
+          "plugin-sdk",
+          "desktop-pet",
+          "permissions",
+          "static-analysis"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "5.0.0",
+          "publishTimestamp": 1798769854,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "cbcdf16a901620f427a516291b17275c1687c786"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
           ]
         }
       ]

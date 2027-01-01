@@ -2113,6 +2113,21 @@
           "Tool list"
         ],
         "factoryDigest": "4746a525e9eea35cc3c9ff6fcda89fcb424e3ad9c3d8d13d16136eedf4f2450e"
+      },
+      {
+        "id": "agh-mnemon-provider-holographic",
+        "icon": "sparkles",
+        "zh": [
+          "把“TypeScript 服务用 SQLite 存持久状态”这条决定记下来，以后按实体检索。",
+          "输入：{ content: \"TypeScript service uses SQLite for durable state.\", category: \"decision\", tags: [\"architecture\"], entities: [\"TypeScript\", \"SQLite\"], importance: 4 }",
+          "返回 action=stored、事实 id（holo- 前缀）与 trustScore=0.8，写入 <AGH 状态目录>/holographic/store.json；重复写入同样内容返回 action=skipped。"
+        ],
+        "en": [
+          "Remember the decision that the TypeScript service uses SQLite for durable state, then recall it by entity.",
+          "Input: { content: \"TypeScript service uses SQLite for durable state.\", category: \"decision\", tags: [\"architecture\"], entities: [\"TypeScript\", \"SQLite\"], importance: 4 }",
+          "Returns action=stored with a holo- fact id and trustScore=0.8 in <AGH state dir>/holographic/store.json; remembering identical content again returns action=skipped."
+        ],
+        "factoryDigest": "ff87cb821fbef9b07e99652fa6af2c017a5ed87a18ff5a2d343846ae42eb1a7a"
       }
     ],
     "sortKeys": {}
@@ -7672,6 +7687,53 @@
           },
           "provides": [
             "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "agh-mnemon-provider-holographic",
+      "title": {
+        "en": "agh-mnemon-provider-holographic",
+        "zh-cn": "agh-mnemon-provider-holographic"
+      },
+      "description": {
+        "en": "Holographic 本地结构化事实记忆（AGH 版）：带信任评分、实体解析与组合检索的 JSON 事实库。",
+        "zh-cn": "Holographic 本地结构化事实记忆（AGH 版）：带信任评分、实体解析与组合检索的 JSON 事实库。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agh",
+          "plugin",
+          "memory",
+          "fact-store",
+          "entities",
+          "holographic"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.5.12",
+          "publishTimestamp": 1798774375,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "8509b6f619e501776f7f3a1b397108fd72f68854"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
           ]
         }
       ]

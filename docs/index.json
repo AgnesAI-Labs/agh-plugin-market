@@ -2113,6 +2113,21 @@
           "Tool list"
         ],
         "factoryDigest": "4746a525e9eea35cc3c9ff6fcda89fcb424e3ad9c3d8d13d16136eedf4f2450e"
+      },
+      {
+        "id": "@open-pets/client",
+        "icon": "message-square",
+        "zh": [
+          "让我桌面上的 OpenPets 宠物说一句“构建已通过”，并切换成成功表情",
+          "say 消息=构建已通过，reaction=success",
+          "宠物弹出气泡显示该消息并播放成功表情，返回桌面端确认结果"
+        ],
+        "en": [
+          "Make my OpenPets desktop pet say \"build passed\" and switch to the success reaction",
+          "say message=build passed, reaction=success",
+          "The pet shows the message in a bubble with the success reaction and the app confirms the call"
+        ],
+        "factoryDigest": "4baf3ff6697ba945c305b89391a74e9ae186ae3155f069d03158c283d9062de5"
       }
     ],
     "sortKeys": {}
@@ -7672,6 +7687,52 @@
           },
           "provides": [
             "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@open-pets/client",
+      "title": {
+        "en": "@open-pets/client",
+        "zh-cn": "@open-pets/client"
+      },
+      "description": {
+        "en": "OpenPets desktop companion client: check status, list and install pets, hold leases, react and make your desktop pet speak.",
+        "zh-cn": "OpenPets desktop companion client: check status, list and install pets, hold leases, react and make your desktop pet speak."
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "openpets",
+          "desktop-pet",
+          "companion",
+          "ipc"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "5.0.0",
+          "publishTimestamp": 1798761702,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "2087e627cb290daf266ca06674fe18c53caef6f1"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills"
           ]
         }
       ]

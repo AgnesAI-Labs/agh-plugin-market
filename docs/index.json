@@ -2113,6 +2113,21 @@
           "Tool list"
         ],
         "factoryDigest": "4746a525e9eea35cc3c9ff6fcda89fcb424e3ad9c3d8d13d16136eedf4f2450e"
+      },
+      {
+        "id": "@open-pets/mcp",
+        "icon": "message-square",
+        "zh": [
+          "用「OpenPets 桌宠接入」检查 MCP 连接是否就绪，并让桌宠说一句短消息",
+          "openpets_connection_status 无参数调用",
+          "返回 mcp.json 声明的启动命令、本机 Node 与 npx 就位情况，以及缺失时的修复步骤"
+        ],
+        "en": [
+          "Check that the OpenPets MCP connection is ready and have the desktop pet say a short line",
+          "openpets_connection_status with no arguments",
+          "Reports the declared launch command, local Node and npx availability, and fix steps when something is missing"
+        ],
+        "factoryDigest": "3066b40b1cdbe1c18730b1b8ceb2fc3053cce166a0cb84e8f3eacf7024bb3e7c"
       }
     ],
     "sortKeys": {}
@@ -7672,6 +7687,53 @@
           },
           "provides": [
             "tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "@open-pets/mcp",
+      "title": {
+        "en": "@open-pets/mcp",
+        "zh-cn": "@open-pets/mcp"
+      },
+      "description": {
+        "en": "AGH 社区插件：把 OpenPets 桌宠的 MCP 服务声明为 AGH 连接，并提供启动环境自检与桌宠互动约定技能。",
+        "zh-cn": "AGH 社区插件：把 OpenPets 桌宠的 MCP 服务声明为 AGH 连接，并提供启动环境自检与桌宠互动约定技能。"
+      },
+      "author": "AgnesAI-Labs",
+      "homepage": "https://github.com/AgnesAI-Labs/agh-plugins",
+      "repository": {
+        "url": "https://github.com/AgnesAI-Labs/agh-plugins"
+      },
+      "metadata": {
+        "keywords": [
+          "agh-plugin",
+          "agnes-plugin",
+          "mcp",
+          "openpets",
+          "desktop-pet",
+          "mcp-server"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "5.0.0",
+          "publishTimestamp": 1798765328,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/AgnesAI-Labs/agh-plugins",
+            "commit": "ed80ba9b0a5426a9fdcaafd3720f672622326d61"
+          },
+          "engines": {
+            "agh": ">=0.1.0 <0.2.0"
+          },
+          "provides": [
+            "tool",
+            "skills",
+            "mcp"
           ]
         }
       ]
